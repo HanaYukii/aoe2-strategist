@@ -11630,6 +11630,60 @@
         "id": "tower-rush-defense",
         "label": "Tower-rush defense →"
       }
+    },
+    {
+      "id": "naval-combat",
+      "title": "Naval quick reference",
+      "subtitle": "Feudal ship choices, dock defense and Castle Age upgrades",
+      "civ": "",
+      "map_note_ids": [
+        "nomad",
+        "four-lakes",
+        "scandinavia",
+        "islands",
+        "team-islands",
+        "migration",
+        "northern-isles"
+      ],
+      "build_ids": [
+        "hera-2026-10-21"
+      ],
+      "cards": [
+        {
+          "title": "Budget and protect fish",
+          "body": "Try 3–4 Dark Age fishing ships if docks are close. Dock #2 + 2 Hulks cost 300 wood + 70 gold. Garrison up to 5 fishing ships per dock for up to 3 arrows in Feudal."
+        },
+        {
+          "title": "Fight with the right ship",
+          "body": "Galleys (5 range) kite Hulks (1). Hulks beat Fires (2.5). Flank Galleys with Fires. Group Demolition Rafts separately and hit clustered ships."
+        },
+        {
+          "title": "Upgrade your main ships",
+          "body": "Galleys get Fletching, Bodkin Arrow and Ballistics. Careening adds 1 pierce armor. Forging adds 1 attack to Hulks. With Fires, get more ships first."
+        },
+        {
+          "title": "Upgrade three lines in Castle Age",
+          "body": "Medium Warships (150 wood + 100 gold) upgrades all three main lines. Demos upgrade separately. Get Heavy Warships in Imperial. Add Fishing Lines and Gillnets when fish are safe."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ships and upgrades",
+          "url": "https://www.ageofempires.com/news/age-of-empires-ii-definitive-edition-update-169123/"
+        },
+        {
+          "title": "Dock fire",
+          "url": "https://www.ageofempires.com/news/age-of-empires-ii-definitive-edition-update-177723/"
+        },
+        {
+          "title": "Current ship stats",
+          "url": "https://aoe2techtree.net/#Italians"
+        }
+      ],
+      "shortcut": {
+        "id": "naval-combat",
+        "label": "Naval quick reference →"
+      }
     }
   ]
 }

@@ -46,10 +46,11 @@ class BuildViewTests(unittest.TestCase):
         self.app = self.ui = self.book = self.root = None
         gc.collect()
 
-    def game(self, civ_id, map_id=9, hour=0, live=False):
+    def game(self, civ_id, map_id=9, hour=0, live=False, map_file=''):
         """Show a match where I play `civ_id`: live as a new game, otherwise as browsed history."""
         match = Match(68.9, 1, 1700000000 + hour * 3600, True, True, False,
-                      (Player(1, '自己', civ_id, 2, 0, 10, 2), Player(2, '對手', 1, 3, 1, 20, 2)), map_id=map_id)
+                      (Player(1, '自己', civ_id, 2, 0, 10, 2), Player(2, '對手', 1, 3, 1, 20, 2)),
+                      map_id=map_id, map_file=map_file)
         self.app.show(match, Path(f'{hour}.aoe2record'), .5 if live else None, not live)
         return match
 
@@ -184,7 +185,9 @@ class BuildViewTests(unittest.TestCase):
         library.civ_name.set('羅馬')
         library.refresh(top=True)
         sheet_buttons = [w for w in library.sheet_bar.winfo_children() if isinstance(w, ttk.Button)]
-        self.assertEqual([b.cget('text') for b in sheet_buttons], ['羅馬・封建速查', '羅馬・城堡速查', '羅馬・對弓兵', '羅馬・對馬弓', '羅馬・對騎士', '羅馬・帝王速查', '競技場・壓堡應對'])
+        self.assertEqual([b.cget('text') for b in sheet_buttons], [
+            '羅馬・封建速查', '羅馬・城堡速查', '羅馬・對弓兵', '羅馬・對馬弓', '羅馬・對騎士', '羅馬・帝王速查',
+            '競技場・壓堡應對', '海戰速查'])
         sheet_buttons[0].invoke()
         self.assertEqual(self.ui.sheet, 'romans-feudal')
         self.assertEqual(self.book.select(), str(self.ui.sheet_tab))
@@ -264,6 +267,30 @@ class BuildViewTests(unittest.TestCase):
         self.game(35, 29, hour=4)  # history gets the same map-aware entry
         self.assertEqual(len(bar.winfo_children()), 2)
         self.assertEqual(self.book.select(), str(self.app.rp_frame))
+
+    def test_naval_shortcut_uses_the_recorded_map_and_is_available_in_the_library(self):
+        self.game(43, 33, live=True)  # Nomad is detected even without its localized map label
+        bar = self.app.map_shortcuts
+        self.assertEqual(self.book.select(), str(self.app.rp_frame))
+        self.assertEqual(self.ui.sheet, 'romans-feudal')
+        self.assertEqual([b.cget('text') for b in bar.winfo_children()], ['海戰速查 →'])
+        bar.winfo_children()[0].invoke()
+        self.assertEqual(self.book.select(), str(self.ui.sheet_tab))
+        self.assertEqual(self.ui.sheet, 'naval-combat')
+        self.assertEqual(len(self.ui.sheet_views['naval-combat'].cards), 4)
+
+        self.game(1, 9, hour=1, map_file='Four_Lakes.rms')
+        self.assertEqual([b.cget('text') for b in bar.winfo_children()], ['海戰速查 →'])
+        for hour, (map_id, map_file) in enumerate(((33, 'LandNomad.rms'), (141, ''), (87, ''), (9, ''), (-1, '')), 2):
+            with self.subTest(map_id=map_id, map_file=map_file):
+                self.game(1, map_id, hour=hour, map_file=map_file)
+                self.assertFalse(bar.winfo_children())
+        self.book.select(self.ui.library_tab)
+        button = next(b for b in self.ui.library_tab.sheet_bar.winfo_children() if b.cget('text') == '海戰速查')
+        button.invoke()
+        self.assertEqual(self.ui.sheet, 'naval-combat')
+        self.assertEqual(self.book.select(), str(self.ui.sheet_tab))
+        self.assertFalse(bar.winfo_children())
 
     def test_library_search_add_remove_and_overview(self):
         self.game(35, 9)

@@ -51,7 +51,7 @@ Pushing a `v*` tag triggers tests, packaging and a GitHub Release. A manual work
 - `data/ui.en.json` / `i18n.py`: interface translations and catalog selection.
 - `*.zh-CN.json`, `data/ui.zh-CN.json`, `README.zh-CN.md`: Simplified Chinese, generated from the Traditional files by `make_zh_cn.py` with game terms swapped for the Simplified game's own names. Regenerate after editing the Traditional files: `uv run --with opencc-python-reimplemented python opponent-civ/make_zh_cn.py`.
 - Keep build/sheet IDs stable so personal recommendations survive updates and language changes.
-- `build_ids` links sheets to openings. `civ` restricts a sheet to a civilization; `maps` restricts it by map. Era/navigation labels organize Roman branches.
+- `build_ids` links sheets to openings. `civ` restricts a sheet to a civilization, `maps` matches map names, and `map_note_ids` matches the map recognized by Map tips. Era and navigation labels organize Roman branches.
 - Reference cards use one to three columns, fitting text to available space and scrolling when necessary. Both English technology names and worker allocations are highlighted.
 
 Game civilization and unit text is read directly from the installed language resources. Unit counters use the game's English description patterns; missing counters are not invented. Map matching prefers built-in IDs and exact aliases for custom maps.

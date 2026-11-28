@@ -106,12 +106,14 @@ class ScrollArea(tk.Frame):
 
 
 REFERENCE_TECH = re.compile(
-    r'精銳|精锐|二[級级][箭射]|[一二三][級级](?:步防|弓防|[馬马]防|金|石)|'
+    r'精銳|精锐|[一二三][級级][箭射]|[一二三][級级](?:步防|弓防|[馬马]防|金|石)|'
     r'[一二三](?:木|[農农]|防)|[彈弹]道(?:[學学])?|化[學学]|[織织]布|輪軸|独轮推车|手推[車车]|'
     r'[銀银]冠(?:葡萄[園园])?|金冠|[徵征]兵(?:技[術术])?|步防|弓防|[馬马]防|戟兵|[長长][槍枪]升[級级]|'
     r'Elite Skirmisher|Bodkin Arrow|Fletching|Bracer|Ballistics|Chemistry|Loom|Wheelbarrow|Hand Cart|'
     r'Double-Bit Axe|Bow Saw|Horse Collar|Heavy Plow|Conscription|Halberdier|Pikeman|'
-    r'(?:Scale|Chain|Plate) (?:Mail|Barding) Armor|(?:Padded|Leather|Ring) Archer Armor|Ballistas|Burgundian Vineyards')
+    r'(?:Scale|Chain|Plate) (?:Mail|Barding) Armor|(?:Padded|Leather|Ring) Archer Armor|Ballistas|Burgundian Vineyards|'
+    r'(?:中|重)型(?:戰艦|战船)|航海技術|修船厂|[鍛锻]造|釣線|钓线|刺[網网]|'
+    r'(?:Medium|Heavy) Warships|Careening|Forging|Fishing Lines|Gillnets')
 REFERENCE_ECO = re.compile(r'\d+(?:[–—~～-]\d+)?\s*(?:木村|金村|石村|村|木|食|金|石|villagers?|wood|food|gold|stone)')
 
 
@@ -687,7 +689,9 @@ class BuildLibraryUI:
         self.library_tab.refresh(top)
 
     def refresh_sheet(self):
-        fitting = [s['id'] for s in sheets_for(self.sheets.values(), self.civ, self.build, self.map_label)]
+        note = self.map_tab.current
+        fitting = [s['id'] for s in sheets_for(self.sheets.values(), self.civ, self.build, self.map_label,
+                                               map_note_id=note['id'] if note else None)]
         # Map/civilization eligibility also drives the right-hand shortcuts. A civilization's
         # version wins over the generic sheet with the same action id; no tab is auto-selected.
         bar = self.app.map_shortcuts
@@ -727,7 +731,7 @@ class BuildLibraryUI:
                            command=lambda: self.open_sheet(ident), indicatoron=False, bg=BG, fg=FG,
                            selectcolor=MARKED, activebackground=SURFACE, padx=10, pady=8, wraplength=150, relief='flat').grid(
                                row=row, column=col, sticky='ew', padx=(0, 6), pady=(0, 4))
-        # Era sheets are grouped by civilization; map-specific defenses remain accessible.
+        # Era sheets are grouped by civilization; map-specific sheets remain accessible.
         grouped = [i for i in choices if self.sheets[i].get('era')]
         if grouped:
             selected = self.sheets.get(self.sheet, {})

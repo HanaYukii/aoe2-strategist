@@ -38,8 +38,9 @@ class TranslationTests(unittest.TestCase):
                 self.assertNotRegex(y['task'] + y['age'], r'[\u4e00-\u9fff]')
             for field in ('title', 'notes', 'recommended_civs', 'arrival'):
                 self.assertNotRegex(b[field], r'[\u4e00-\u9fff]')
+        self.assertEqual(len(zh['reference_sheets']), len(en['reference_sheets']))
         for a,b in zip(zh['reference_sheets'], en['reference_sheets']):
-            for field in ('id', 'civ', 'build_ids', 'maps', 'era'):
+            for field in ('id', 'civ', 'build_ids', 'maps', 'map_note_ids', 'era'):
                 self.assertEqual(a.get(field), b.get(field))
             self.assertEqual(len(a['cards']), len(b['cards']))
             self.assertNotRegex(b['title'] + b['subtitle'], r'[\u4e00-\u9fff]')
@@ -147,6 +148,7 @@ class SimplifiedChineseTests(unittest.TestCase):
         for a, b in zip(tw['reference_sheets'], cn['reference_sheets']):
             self.assertEqual(len(a['cards']), len(b['cards']))
             self.assertTrue(set(a['maps']) <= set(b['maps']))  # map matching keeps the Traditional words
+            self.assertEqual(a.get('map_note_ids'), b.get('map_note_ids'))
 
     def test_every_ui_string_has_a_simplified_translation(self):
         table = json.loads((DATA / 'ui.zh-CN.json').read_text(encoding='utf-8'))

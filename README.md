@@ -36,6 +36,7 @@ The window prefers a secondary display and remembers its position. You can keep 
 - **45 build orders** in English, Traditional Chinese and Simplified Chinese, with civilization and map recommendations. Search common strategy names, switch builds and click a step to mark your place.
 - **Tactical cards** for worker allocation, upgrades, army transitions and extra TCs. Roman guides separate Feudal, Castle and Imperial play, with branches against archers, cavalry archers and knights.
 - **Arena defense guides** for castle drops and tower rushes, plus a Burgundian economy reference.
+- **Naval quick reference** for ship counters, dock defense and upgrade priorities. Open it from the match header on supported water maps or from the build library.
 - **28 map guides** covering unusual starts, food sources, fishing, defensive adjustments and team-game coordination.
 - **Nine persistent reminders** for housing, TC uptime, resource balance, walls, minimap checks, stone, control groups, scouting and production capacity.
 

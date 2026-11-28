@@ -36,7 +36,7 @@ GLOSSARY = {
     '軍營': '兵营', '射箭場': '靶场', '兵工廠': '铁匠铺', '攻城器製造所': '攻城武器厂', '市集': '市场',
     '採礦營地': '采矿场', '碼頭': '船坞', '漁船': '捕鱼船', '漁網': '养鱼场', '聚落': '定居点',
     '攻城工程師': '攻城技师',
-    '中型戰艦': '中型战船', '躉船': '趸船',
+    '中型戰艦': '中型战船', '重型戰艦': '重型战船', '躉船': '趸船', '自爆筏': '爆破筏', '航海技術': '修船厂',
     '勃根地': '勃艮第', '馬雅': '玛雅', '朝鮮': '高丽', '馬札爾': '马扎尔', '馬利': '马里',
     '柏柏爾': '柏柏尔', '柏柏': '柏柏尔', '曼帕契': '马普切', '匈牙利': '匈牙利', '匈奴': '匈奴', '匈': '匈奴',
     '阿拉伯沙漠': '阿拉伯沙漠', '阿拉伯': '阿拉伯半岛', '環形要塞': '环形要塞', '要塞': '堡垒', '猶加敦': '尤卡坦', '黃金谷': '金矿谷',
@@ -46,7 +46,7 @@ TERM = re.compile('|'.join(sorted(map(re.escape, GLOSSARY), key=len, reverse=Tru
 # Values copied as they are: ids, file names, numbers and links the code or tests match exactly.
 KEEP = {'id', 'index', 'civs', 'civ', 'recommended_for', 'map_type', 'video_filename', 'video_url', 'build_ids', 'era', 'url',
         'population', 'allocation', 'wood', 'food', 'gold', 'stone', 'edition', 'schema_version',
-        'reviewed_on', 'map_ids', 'page'}
+        'reviewed_on', 'map_ids', 'map_note_ids', 'page'}
 MATCHED = {'aliases', 'maps'}  # matched against map names: keep the original and add the Simplified one
 CC = OpenCC('tw2sp')
 
