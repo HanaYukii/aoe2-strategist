@@ -92,10 +92,14 @@ def read_catalog(data_path=None, *, lang=None):
             if not all(isinstance(sheet.get(k), str) and sheet[k] for k in ('id', 'title', 'subtitle')):
                 raise ValueError('invalid reference sheet')
             maps = sheet.setdefault('maps', [])
-            if not isinstance(sheet.get('civ'), str) or not isinstance(maps, list) or not all(isinstance(m, str) and m for m in maps):
+            note_ids = sheet.get('map_note_ids', [])
+            if not isinstance(sheet.get('civ'), str) or any(
+                    not isinstance(values, list) or not all(isinstance(value, str) and value for value in values)
+                    for values in (maps, note_ids)):
                 raise ValueError('invalid reference sheet')
-            # A sheet for every civilization ('civ' empty) must name the maps it is for.
-            if sheet['id'] in sheet_ids or not sheet.get('cards') or not isinstance(sheet.get('build_ids'), list) or not (sheet['civ'] or maps):
+            # A sheet for every civilization ('civ' empty) needs a map restriction.
+            if (sheet['id'] in sheet_ids or not sheet.get('cards')
+                    or not isinstance(sheet.get('build_ids'), list) or not (sheet['civ'] or maps or note_ids)):
                 raise ValueError('invalid reference sheet')
             if sheet.get('era') not in (None, 'feudal', 'castle', 'imperial'):
                 raise ValueError('invalid reference era')
@@ -209,17 +213,19 @@ def search_builds(builds, civ_key='', query=''):
     return sorted(found, key=lambda b: (b.compatibility(civ_key) in {'other', 'unavailable'}, b.index))
 
 
-def sheets_for(sheets, civ_key='', build=None, map_label=''):
+def sheets_for(sheets, civ_key='', build=None, map_label='', *, map_note_id=None):
     """The sheets for a match: the civilization's own, those for `build` first, then the ones for
-    every civilization on this map. A sheet that lists maps applies only on them. Without a
-    civilization, only a sheet for the build counts as its own."""
+    every civilization on this map. Map restrictions use names or recognized map-note IDs.
+    Without a civilization, only a sheet for the build counts as its own."""
     civ, label = key(civ_key), map_label.casefold()
 
     def linked(sheet):
         return build is not None and build.id in sheet['build_ids']
 
     def on_map(sheet):
-        return not sheet['maps'] or any(word.casefold() in label for word in sheet['maps'])
+        note_ids = sheet.get('map_note_ids', [])
+        return (not note_ids or map_note_id in note_ids) and (
+            not sheet['maps'] or any(word.casefold() in label for word in sheet['maps']))
     own = [s for s in sheets if s['civ'] and (s['civ'] == civ if civ else linked(s)) and on_map(s)]
     return sorted(own, key=lambda s: not linked(s)) + [s for s in sheets if not s['civ'] and on_map(s)]
 

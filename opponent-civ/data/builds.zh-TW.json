@@ -11671,6 +11671,60 @@
         "id": "tower-rush-defense",
         "label": "防塔攻速查 →"
       }
+    },
+    {
+      "id": "naval-combat",
+      "title": "海戰速查",
+      "subtitle": "封建配船、碼頭防守與城堡科技",
+      "civ": "",
+      "map_note_ids": [
+        "nomad",
+        "four-lakes",
+        "scandinavia",
+        "islands",
+        "team-islands",
+        "migration",
+        "northern-isles"
+      ],
+      "build_ids": [
+        "hera-2026-10-21"
+      ],
+      "cards": [
+        {
+          "title": "開局｜備軍費、保漁船",
+          "body": "敵港近，黑暗可先出 3–4 艘漁船。第 2 港＋2 艘躉船共 300 木＋70 金。\n被壓就讓漁船進港。一般港能駐 5 艘，封建駐防最多 3 箭。"
+        },
+        {
+          "title": "配船｜封建克制與操作",
+          "body": "箭船（5 格）拉打躉船（1 格）。躉船克火船，火船（2.5 格）從側面貼箭船。\n自爆筏另編隊，等敵船聚在一起再撞。"
+        },
+        {
+          "title": "攻防｜依主力點科技",
+          "body": "箭船接一級射、二級射，打移動目標補彈道學，互射補航海技術（＋1 遠防）。\n躉船點鍛造（＋1 近攻），火船先補船量。"
+        },
+        {
+          "title": "上城｜三條主力船線一起升",
+          "body": "有船先點中型戰艦（150 木＋100 金），箭船、火船、躉船一起升，自爆線另點。\n帝王續海再升重型戰艦。魚區安全、漁船多再點釣線、刺網。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "船種與科技",
+          "url": "https://www.ageofempires.com/news/age-of-empires-ii-definitive-edition-update-169123/"
+        },
+        {
+          "title": "碼頭火力",
+          "url": "https://www.ageofempires.com/news/age-of-empires-ii-definitive-edition-update-177723/"
+        },
+        {
+          "title": "現版船艦數據",
+          "url": "https://aoe2techtree.net/#Italians"
+        }
+      ],
+      "shortcut": {
+        "id": "naval-combat",
+        "label": "海戰速查 →"
+      }
     }
   ]
 }

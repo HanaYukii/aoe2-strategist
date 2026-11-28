@@ -26,7 +26,7 @@ def sheet_icon(sheet):
         return 'map'
     if 'romans' in ident:
         return 'ram'
-    if 'drop' in ident or 'defense' in ident:
+    if ident == 'naval-combat' or 'drop' in ident or 'defense' in ident:
         return 'combat'
     return 'economy'
 
