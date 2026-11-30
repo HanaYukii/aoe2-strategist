@@ -1,18 +1,21 @@
 # README 截圖
 
-2026-10-29，以目前程式在 macOS 離線預覽中擷取；Windows 的視窗裝飾與字型可能不同。
+2026-11-30，以 main（6d952e2）在 Windows 11 從原始碼啟動、載入本機 RP 後擷取視窗；繁中介面，預設字級。
 
-| 圖片 | 示範內容 | RP 來源 |
+| 圖片 | 示範內容 | 對局 |
 | --- | --- | --- |
-| `opponent-elo.png` | 對手目前 Elo、文明特性 | [516908358](https://www.aoe2insights.com/match/516908358/) |
-| `opening.png` | 羅馬前期流程、最近對局 | [516908358](https://www.aoe2insights.com/match/516908358/) |
-| `roman-reference.png` | 羅馬主線與分支入口 | [516908358](https://www.aoe2insights.com/match/516908358/) |
-| `arena-reference.png` | 勃根地競技場、四 TC 與帝王準備 | [516700174](https://www.aoe2insights.com/match/516700174/) |
+| `opponent-elo.png` | 對手目前 Elo、文明特性、九格提醒 | 2026-11-23 排名 1v1，阿拉伯沙漠，羅馬 vs 中國 |
+| `counters.png` | 特殊兵種應對 | 同上 |
+| `roman-reference.png` | 羅馬城堡速查與分支入口 | 同上 |
+| `opening.png` | 勃根地競技場前期流程、最近對局 | 2026-11-21 排名 1v1，競技場，勃根地 vs 條頓 |
+| `arena-reference.png` | 勃根地競技場防壓堡速查 | 同上 |
+| `map-notes.png` | 競技場地圖注意 | 同上 |
+| `team-bonuses.png` | 團戰雙方團隊加成與平均積分 | 2026-11-28 排名 3v3，競技場 |
+| `naval-reference.png` | 海戰速查 | 2026-11-29 排名 2v2，團隊島嶼 |
+| `opening-en.png` | 英文流程表與提醒（2026-10-29 macOS 離線預覽） | — |
 
-玩家、文明與地圖由已下載 RP 的檔頭載入，流程和戰術卡使用內建資料。這些是工具介面截圖，不是遊戲播放畫面或自動復盤結果；RP 本體未納入儲存庫。
+玩家、文明與地圖由 RP 檔頭載入，流程和戰術卡使用內建資料。這些是工具介面截圖，不是遊戲播放畫面或自動復盤結果；RP 本體未納入儲存庫。畫面中的玩家名稱為對局中的公開暱稱。
 
-更新時使用含 Tk 的 Python 啟動介面，載入同場 RP、切換對應流程／速查，確認文字未截斷後再擷取視窗。一般離線展示可執行 `python opponent-civ/dashboard.py --demo`，但該模式預設使用虛構對局，不能當成上述 RP 的替代資料。
+Elo 由官方排行榜 API 於截圖時查得，非當場歷史積分。文明文字透過 `load_civs` 讀取本機遊戲繁中檔案。
 
-`dashboard.png`、`counters.png` 為舊版介面截圖，首頁已不再使用。
-
-對手資訊圖的 Elo 由官方排行榜 API 於截圖時查得，非當場歷史積分。文明文字透過正式 `load_civs` 讀取本機遊戲繁中檔案，包含缺少說明 ID 的新版索引格式。
+`dashboard.png` 為舊版介面截圖，首頁已不再使用。

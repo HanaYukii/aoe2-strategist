@@ -18,6 +18,14 @@ Windows 64 比特，免安装 Python。目前以 Windows Steam 版测试。
 
 ![对手 Elo 与文明特性](docs/images/opponent-elo.png)
 
+团战时先看两队的团队加成与平均积分：
+
+![团战：双方团队加成与平均积分（繁中示例）](docs/images/team-bonuses.png)
+
+「兵种应对」列出对手特殊兵种该用什么打：
+
+![特殊兵种应对（繁中示例）](docs/images/counters.png)
+
 ## 开始使用
 
 1. 下载 EXE 并打开，确认游戏与录像位置，选择自己的玩家。
@@ -32,7 +40,7 @@ Windows 64 比特，免安装 Python。目前以 Windows Steam 版测试。
 
 内置 45 套流程，支持繁中、简中与英文，依自己的文明与地图选择。同打法集成为一套，可搜索常用简称、随时换流程、点步骤标记进度。
 
-![罗马前期流程与最近对局](docs/images/opening.png)
+![勃艮第竞技场前期流程与最近对局](docs/images/opening.png)
 
 ## 战术速查
 
@@ -42,7 +50,9 @@ Windows 64 比特，免安装 Python。目前以 Windows Steam 版测试。
 
 ![罗马战术速查与分支切换](docs/images/roman-reference.png)
 
-![勃艮第竞技场：四 TC 与帝王准备](docs/images/arena-reference.png)
+![勃艮第竞技场：防压堡速查](docs/images/arena-reference.png)
+
+![海战速查（繁中示例）](docs/images/naval-reference.png)
 
 ## 文明与流程库
 
@@ -51,6 +61,8 @@ Windows 64 比特，免安装 Python。目前以 Windows Steam 版测试。
 - **地图注意**：依本场地图显示开局资源、配工、防守与团战提醒；也能选图预习，已整理 28 张。
 - **流程库**：搜索全部流程，调整各文明的推荐顺序，查开局资源配置。
 - **九格常驻提醒**：房子、TC 闲置、资源调配、围家、小地图、采石、分队、侦查转兵与产兵建筑。
+
+![竞技场地图注意与九格常驻提醒（繁中示例）](docs/images/map-notes.png)
 
 流程与速查随程序内置，换电脑不必搬教材。视频为选用的本机文件，未附视频或 PDF。
 

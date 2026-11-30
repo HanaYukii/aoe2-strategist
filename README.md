@@ -22,6 +22,8 @@ In team games a **Team bonuses** tab opens first: your team and the opponents si
 
 ![Opponent ratings and civilization bonuses — Traditional Chinese example](docs/images/opponent-elo.png)
 
+![Team bonuses and average ratings side by side — Traditional Chinese example](docs/images/team-bonuses.png)
+
 ## Get started
 
 1. Open the app, confirm your game and recording folders, and select your player identity.
@@ -45,6 +47,8 @@ Counts and timings are practical starting points, not mandatory thresholds. Adap
 ![English opening table and gameplay reminders](docs/images/opening-en.png)
 
 ![Roman tactical branches — Traditional Chinese example](docs/images/roman-reference.png)
+
+![Naval quick reference — Traditional Chinese example](docs/images/naval-reference.png)
 
 Guides are bundled for offline use. Optional local videos/PDFs are not included or required.
 
