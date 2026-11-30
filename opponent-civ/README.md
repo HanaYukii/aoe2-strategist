@@ -33,7 +33,7 @@ python -m pip install pyinstaller==6.22.3
 python opponent-civ/build_exe.py
 ```
 
-產物為 `opponent-civ/build/release/aoe2-opponent-dashboard.exe` 與 `SHA256SUMS.txt`。打包使用自製圖示，不需要安裝遊戲。加上 `--desktop` 才會另外複製 EXE 到本機桌面。
+產物為 `opponent-civ/build/release/aoe2-strategist.exe` 與 `SHA256SUMS.txt`。打包使用自製圖示，不需要安裝遊戲。加上 `--desktop` 才會另外複製 EXE 到本機桌面。
 
 推送 `v*` tag 會觸發 GitHub Actions：測試 → Windows x64 打包 → 建立 Release。也可手動執行 workflow 取得測試產物；手動執行不會建立 Release。
 

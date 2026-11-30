@@ -15,8 +15,8 @@ from ui_icons import CIVILIZATIONS
 
 HERE = Path(__file__).parent
 BUILD = HERE / 'build'
-EXE_NAME = 'aoe2-opponent-dashboard'
-DESKTOP_NAME = 'AoE2 對局筆記.exe'
+EXE_NAME = 'aoe2-strategist'
+DESKTOP_NAME = 'AoE2 軍師.exe'
 
 
 def desktop_dir():

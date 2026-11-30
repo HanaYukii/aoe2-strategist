@@ -40,7 +40,7 @@ python -m pip install pyinstaller==6.22.3
 python opponent-civ/build_exe.py
 ```
 
-Build the Windows executable on Windows. Output: `opponent-civ/build/release/aoe2-opponent-dashboard.exe` and `SHA256SUMS.txt`. The packaging check runs the actual EXE from an empty directory and validates all three language catalogs. Add `--desktop` to copy it to the Windows desktop.
+Build the Windows executable on Windows. Output: `opponent-civ/build/release/aoe2-strategist.exe` and `SHA256SUMS.txt`. The packaging check runs the actual EXE from an empty directory and validates all three language catalogs. Add `--desktop` to copy it to the Windows desktop.
 
 Pushing a `v*` tag triggers tests, packaging and a GitHub Release. A manual workflow run produces a build artifact without publishing a release.
 

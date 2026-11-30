@@ -27,4 +27,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         shell: pwsh
         run: |
-          gh release create $env:GITHUB_REF_NAME --verify-tag --title "AoE2 對局筆記 $env:GITHUB_REF_NAME" --generate-notes opponent-civ/build/release/aoe2-opponent-dashboard.exe opponent-civ/build/release/SHA256SUMS.txt
+          gh release create $env:GITHUB_REF_NAME --verify-tag --title "AoE2 軍師 $env:GITHUB_REF_NAME" --generate-notes opponent-civ/build/release/aoe2-strategist.exe opponent-civ/build/release/SHA256SUMS.txt

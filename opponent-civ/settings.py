@@ -69,7 +69,7 @@ class SetupDialog:
         self.result = None
         initial = initial or {}
         self.window = window = tk.Toplevel(parent)
-        window.title(tr('AoE2 對局筆記 · 首次設定') if first_run else tr('AoE2 對局筆記 · 設定'))
+        window.title(tr('AoE2 軍師 · 首次設定') if first_run else tr('AoE2 軍師 · 設定'))
         window.geometry('820x800')
         window.minsize(820, 800)
         window.configure(bg='#10141e')
@@ -77,7 +77,7 @@ class SetupDialog:
         area.pack(fill='both', expand=True)
         def label(text, size=11, color='#9caac2'):
             tk.Label(area, text=text, bg='#10141e', fg=color, font=('Microsoft JhengHei UI', size), anchor='w', justify='left', wraplength=660).pack(fill='x', pady=(5, 7))
-        label(tr('歡迎使用對局筆記') if first_run else tr('設定'), 21, '#65d9c2')
+        label(tr('歡迎使用軍師') if first_run else tr('設定'), 21, '#65d9c2')
         label(tr('確認遊戲位置與玩家身分即可開始。設定只儲存在這台電腦，不需要登入。'))
         label(tr('01  遊戲安裝資料夾'), color='#e8edf7')
         self.game = tk.StringVar(value=initial.get('game_dir') or str(find_game_dir()))

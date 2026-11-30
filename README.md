@@ -1,16 +1,18 @@
-# AoE2 Match Notes
+# AoE2 Strategist
 
 English | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md)
+
+*Know your opponent, know yourself.*
 
 **See your opponents' Elo and civilization bonuses on a second screen while you play.**
 
 A desktop companion for Age of Empires II: Definitive Edition. It detects matches from local replay headers and puts build orders, unit counters and tactical reminders beside the game.
 
-### [Download for Windows](https://github.com/HanaYukii/aoe2-tools/releases/latest/download/aoe2-opponent-dashboard.exe)
+### [Download for Windows](https://github.com/HanaYukii/aoe2-strategist/releases/latest/download/aoe2-strategist.exe)
 
 Windows 64-bit. No Python installation required. Primarily tested with the Steam version of AoE2 DE.
 
-[Release notes](https://github.com/HanaYukii/aoe2-tools/releases) · [Report an issue](https://github.com/HanaYukii/aoe2-tools/issues)
+[Release notes](https://github.com/HanaYukii/aoe2-strategist/releases) · [Report an issue](https://github.com/HanaYukii/aoe2-strategist/issues)
 
 English and Traditional Chinese are included from v0.4.0.
 
