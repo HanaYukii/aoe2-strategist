@@ -1,16 +1,18 @@
-# AoE2 对局笔记
+# AoE2 军师
 
 [English](README.md) | [繁體中文](README.zh-TW.md) | 简体中文
+
+*知己知彼。*
 
 **游戏进行中，在第二屏幕直接查看对手 Elo 与文明特性。**
 
 从本机 RP 自动辨识对局，也能查前期流程、切换战术提醒。适用《世纪帝国 II：决定版》。
 
-### [下载 Windows EXE](https://github.com/HanaYukii/aoe2-tools/releases/latest/download/aoe2-opponent-dashboard.exe)
+### [下载 Windows EXE](https://github.com/HanaYukii/aoe2-strategist/releases/latest/download/aoe2-strategist.exe)
 
 Windows 64 比特，免安装 Python。目前以 Windows Steam 版测试。
 
-[版本与更新说明](https://github.com/HanaYukii/aoe2-tools/releases) · [问题回报](https://github.com/HanaYukii/aoe2-tools/issues)
+[版本与更新说明](https://github.com/HanaYukii/aoe2-strategist/releases) · [问题回报](https://github.com/HanaYukii/aoe2-strategist/issues)
 
 ## 开局就看对手
 

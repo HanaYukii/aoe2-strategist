@@ -63,7 +63,7 @@ class Dashboard:
         self.history_window = None
         self.history_request = 0
         self.history_rows, self.history_skipped = [], 0
-        root.title(tr('AoE2 · 對局筆記'))
+        root.title(tr('AoE2 · 軍師'))
         install_window_icon(root)
         place(root, 1220, 860)
         root.minsize(960, 650)
@@ -93,8 +93,8 @@ class Dashboard:
         tk.Label(bar, image=icon(root, 'town-center', 64), bg=BG).pack(side='left', padx=(0, 14))
         brand = tk.Frame(bar, bg=BG)
         brand.pack(side='left')
-        tk.Label(brand, text=tr('對局筆記'), font=(self.display_font, 20, 'bold'), bg=BG, fg=FG, anchor='w').pack(anchor='w')
-        tk.Label(brand, text='AGE OF EMPIRES II   /   FIELD NOTES', font=('Segoe UI', 9), bg=BG, fg=MUTED).pack(anchor='w')
+        tk.Label(brand, text=tr('軍師'), font=(self.display_font, 20, 'bold'), bg=BG, fg=FG, anchor='w').pack(anchor='w')
+        tk.Label(brand, text='AGE OF EMPIRES II   /   STRATEGIST', font=('Segoe UI', 9), bg=BG, fg=MUTED).pack(anchor='w')
         self.pin = tk.BooleanVar()
         tk.Checkbutton(bar, text=tr('保持置頂'), variable=self.pin, command=lambda: root.attributes('-topmost', self.pin.get()), bg=BG, fg=MUTED, selectcolor=PANEL, activebackground=BG).pack(side='right', padx=(20, 0))
         for label, delta in [('＋', 1), ('－', -1)]:

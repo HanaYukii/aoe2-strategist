@@ -8,7 +8,7 @@ from rec_header import Match, Player
 
 
 def populate(app):
-    app.root.title(tr('AoE2 · 對局筆記 — 範例資料'))
+    app.root.title(tr('AoE2 · 軍師 — 範例資料'))
     if app.args.game_dir:
         app.civs = load_civs(app.args.game_dir, app.args.lang)
         app.units = load_unique_units(app.args.game_dir, app.args.lang)
