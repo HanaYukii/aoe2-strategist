@@ -18,6 +18,14 @@ Windows 64 位元，免安裝 Python。目前以 Windows Steam 版測試。
 
 ![對手 Elo 與文明特性](docs/images/opponent-elo.png)
 
+團戰時先看兩隊的團隊加成與平均積分：
+
+![團戰：雙方團隊加成與平均積分](docs/images/team-bonuses.png)
+
+「兵種應對」列出對手特殊兵種該用什麼打：
+
+![特殊兵種應對](docs/images/counters.png)
+
 ## 開始使用
 
 1. 下載 EXE 並開啟，確認遊戲與錄影位置，選擇自己的玩家。
@@ -32,7 +40,7 @@ Windows 64 位元，免安裝 Python。目前以 Windows Steam 版測試。
 
 內建 45 套流程，支援繁中、簡中與英文，依自己的文明與地圖選擇。同打法整合為一套，可搜尋常用簡稱、隨時換流程、點步驟標記進度。
 
-![羅馬前期流程與最近對局](docs/images/opening.png)
+![勃根地競技場前期流程與最近對局](docs/images/opening.png)
 
 ## 戰術速查
 
@@ -42,7 +50,9 @@ Windows 64 位元，免安裝 Python。目前以 Windows Steam 版測試。
 
 ![羅馬戰術速查與分支切換](docs/images/roman-reference.png)
 
-![勃根地競技場：四 TC 與帝王準備](docs/images/arena-reference.png)
+![勃根地競技場：防壓堡速查](docs/images/arena-reference.png)
+
+![海戰速查](docs/images/naval-reference.png)
 
 ## 文明與流程庫
 
@@ -51,6 +61,8 @@ Windows 64 位元，免安裝 Python。目前以 Windows Steam 版測試。
 - **地圖注意**：依本場地圖顯示開局資源、配工、防守與團戰提醒；也能選圖預習，已整理 28 張。
 - **流程庫**：搜尋全部流程，調整各文明的推薦順序，查開局資源配置。
 - **九格常駐提醒**：房子、TC 閒置、資源調配、圍家、小地圖、採石、分隊、偵查轉兵與產兵建築。
+
+![競技場地圖注意與九格常駐提醒](docs/images/map-notes.png)
 
 流程與速查隨程式內建，換電腦不必搬教材。影片為選用的本機檔案，未附影片或 PDF。
 
