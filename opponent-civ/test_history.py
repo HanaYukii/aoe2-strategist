@@ -4,7 +4,7 @@ import unittest
 from dataclasses import replace
 from pathlib import Path
 from unittest.mock import patch
-from history import match_results, recent_matches
+from history import awaiting_result, match_results, recent_matches
 from ratings import fetch_results
 from rec_header import Match, NotReady, Player
 
@@ -42,6 +42,16 @@ class HistoryTests(unittest.TestCase):
                  (17001, {me: (4, 1299, 1299), rival: (4, 1, 1)})]       # no clear outcome
         self.assertEqual(match_results(rows, games, me), [(True, 16), None, (False, None), None, None])
         self.assertEqual(match_results(rows, games, 99), [None] * 5)  # spectated: not my game
+
+    def test_awaiting_result_only_for_recent_online_games(self):
+        now = 100000
+        base = Match(68.9, 1, now - 600, True, True, False, ())
+        rows = [(Path('new'), base), (Path('old'), replace(base, timestamp=now - 4 * 3600))]
+        self.assertTrue(awaiting_result(rows, [None, (True, 16)], now))  # just played: the result is on its way
+        self.assertFalse(awaiting_result(rows, [(False, -15), None], now))  # only an old game is missing: it will not come
+        self.assertTrue(awaiting_result(rows, None, now))  # the lookup failed: try again
+        self.assertFalse(awaiting_result([(Path('ai'), replace(base, multiplayer=False))], [None], now))  # single player
+        self.assertFalse(awaiting_result(rows, [], now))  # ratings off: nothing was looked up
 
     def test_fetch_results_reads_each_member(self):
         body = {'result': {'code': 0}, 'matchHistoryStats': [{'startgametime': 100, 'matchhistorymember': [

@@ -19,7 +19,7 @@ from civdata import heading_kind, load_civs, team_bonus
 from build_views import BuildLibraryUI, button
 from settings import SetupDialog, read_settings, validate_settings
 from collections import Counter
-from history import match_results, recent_matches
+from history import awaiting_result, match_results, recent_matches
 from launcher import claim_single_instance, place, remember, start_game
 from ratings import RM_1V1, RM_TEAM, fetch_ratings, fetch_results, team_average
 from rec_header import read_match, split_sides
@@ -38,6 +38,7 @@ AMBER = '#f0bf79'
 BLUE = '#80b9fa'
 SURFACE = '#242e42'
 COLORS = (ACCENT, VIOLET, AMBER, BLUE)
+RECHECK_SECONDS = 60  # how often to ask the official history again while a recent game has no result
 
 
 class Dashboard:
@@ -63,6 +64,7 @@ class Dashboard:
         self.history_window = None
         self.history_request = 0
         self.history_rows, self.history_skipped = [], 0
+        self.results_timer = None
         root.title(tr('AoE2 · 軍師'))
         install_window_icon(root)
         place(root, 1220, 860)
@@ -188,6 +190,9 @@ class Dashboard:
         if self.team_fit_job is not None:
             self.root.after_cancel(self.team_fit_job)
             self.team_fit_job = None
+        if self.results_timer is not None:
+            self.root.after_cancel(self.results_timer)
+            self.results_timer = None
         self.pool.shutdown(wait=False, cancel_futures=True)
         if not getattr(self.args, 'demo', False):
             remember(self.root)
@@ -359,6 +364,7 @@ class Dashboard:
         it failed; () when ratings are off. Rows are rewritten in place, so the selection stays."""
         if request != self.history_request or self.history_window is None or not self.history_window.winfo_exists():
             return
+        self.schedule_results_recheck(request, results)
         rows = self.history_rows
         counts, record = Counter(), Counter()
         outcomes = (list(results) if isinstance(results, list) else []) + [None] * len(rows)
@@ -398,6 +404,25 @@ class Dashboard:
         elif results is None:
             summary += tr(' · 勝敗暫時讀不到')
         self.history_summary.configure(text=summary)
+
+    def schedule_results_recheck(self, request, results):
+        """Ask the official history again in a minute while a recent game has no result.
+
+        Nothing else refreshes the list when a game ends, so without this a result showed only at the next game."""
+        if self.results_timer is not None:
+            self.root.after_cancel(self.results_timer)
+            self.results_timer = None
+        if results == 'pending' or results == () or not awaiting_result(self.history_rows, results, time.time()):
+            return
+        self.results_timer = self.root.after(RECHECK_SECONDS * 1000, lambda: self.recheck_results(request))
+
+    def recheck_results(self, request):
+        self.results_timer = None
+        if request != self.history_request:
+            return
+        rows = self.history_rows
+        # Only the results are looked up again: the rows stay and the list does not flash 正在查詢.
+        self.pool.submit(lambda: self.events.put(('history_results', (request, self.history_results(rows)))))
 
     def select_history(self):
         selected = self.history_tree.selection()

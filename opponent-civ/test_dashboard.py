@@ -84,6 +84,23 @@ class DashboardTests(unittest.TestCase):
             fetch.side_effect = OSError('offline')
             self.assertIsNone(self.app.history_results(rows))
 
+    def test_results_are_looked_up_again_until_the_game_ends(self):
+        rows = [(Path('a.aoe2record'), replace(self.match, timestamp=1700000000))]
+        self.app.args.no_elo = False
+        with patch('dashboard.time.time', return_value=1700000600):
+            self.app.render_history(self.app.history_request, rows, 0, None, 'pending')
+            self.assertIsNone(self.app.results_timer)  # the first lookup is still running
+            self.app.show_history_results(self.app.history_request, [None])  # still playing: not in the history yet
+            self.assertIsNotNone(self.app.results_timer)
+            with patch('dashboard.fetch_results', return_value=[(1700000000, {10: (1, 1200, 1216), 20: (0, 1, 1)})]), \
+                    patch.object(self.app.pool, 'submit', side_effect=lambda work: work()):
+                self.app.recheck_results(self.app.history_request)
+            kind, value = self.app.events.get_nowait()
+            self.assertEqual((kind, value[1]), ('history_results', [(True, 16)]))
+            self.app.show_history_results(*value)
+            self.assertEqual(self.app.history_tree.item('0', 'tags')[0], 'win')
+            self.assertIsNone(self.app.results_timer)  # found: no more lookups
+
     def test_history_lists_local_matches_first_and_survives_a_failed_lookup(self):
         rows = [(Path('a.aoe2record'), self.match)]
         self.app.dirs, self.app.args.no_elo = [], False
