@@ -20,6 +20,18 @@ def recent_matches(dirs, mode='多人', limit=10):
     return matches[:limit], skipped
 
 
+RECHECK_WINDOW = 3 * 3600  # long enough for any game; after that a missing result is not coming
+
+
+def awaiting_result(rows, results, now, window=RECHECK_WINDOW):
+    """True while a recent online game in `rows` has no result: the official history lists a game only once it ends.
+
+    `results` is `match_results` output, or None when the lookup failed (every row counts as unknown)."""
+    outcomes = results if isinstance(results, list) else [None] * len(rows)
+    return any(match.multiplayer and outcome is None and now - match.timestamp < window
+               for (_, match), outcome in zip(rows, outcomes))
+
+
 def match_results(rows, games, my_id, slack=120):
     """Per row, `my_id`'s (won, rating change or None) from `fetch_results` games; None when the game is not there.
 
