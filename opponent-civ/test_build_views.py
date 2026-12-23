@@ -33,8 +33,8 @@ class BuildViewTests(unittest.TestCase):
             self.app = Dashboard(self.root, args)
         self.app.my_id = 10
         self.app.civs = {43: Civ(43, 'Romans', '羅馬', '展示'), 35: Civ(35, 'Burgundians', '勃根地', '展示'),
-                         1: Civ(1, 'Britons', '不列顛', '展示')}
-        self.app.maps = {9: '阿拉伯', 29: '競技場'}
+                         1: Civ(1, 'Britons', '不列顛', '展示'), 19: Civ(19, 'Italians', '義大利', '展示')}
+        self.app.maps = {9: '阿拉伯', 29: '競技場', 33: '游牧'}
         self.ui = self.app.library
         self.book = self.app.workspace_book
 
@@ -228,13 +228,16 @@ class BuildViewTests(unittest.TestCase):
     def test_opening_card_follows_the_civilization(self):
         def shown():
             return self.app.opening_title.cget('text')
-        self.assertEqual([c['civ'] for c in self.ui.openings], ['romans', 'burgundians', 'chinese', 'spanish', 'vietnamese', 'khmer', 'italians'])
+        self.assertEqual([c['civ'] for c in self.ui.openings], ['romans', 'burgundians', 'chinese', 'spanish', 'vietnamese', 'khmer', 'italians', 'italians'])
         self.game(35, 29)
         self.assertEqual(shown(), '勃根地競技場・26+2 肉馬')
         self.game(43, 9, hour=1, live=True)
         self.assertEqual(shown(), '羅馬・裝甲開')
         self.assertEqual([label.cget('text') for label in self.app.reminders[::2]], ['重要時機', '撒田', '前期升級'])
         self.assertTrue(all(len(label.cget('text').splitlines()) == 4 for label in self.app.reminders[1::2]))
+        for hour, (map_id, title) in enumerate(((33, '義大利游牧・直城'), (29, '義大利競技場・直城雙 TC')), 3):
+            self.game(19, map_id, hour=hour)
+            self.assertEqual(shown(), title)
         self.game(1, 9, hour=2)  # Britons have none of their own
         self.assertEqual(shown(), '羅馬・裝甲開')
 

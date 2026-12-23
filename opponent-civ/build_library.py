@@ -119,7 +119,8 @@ def read_catalog(data_path=None, *, lang=None):
         for card in data.get('opening_cards', []):
             if (not all(isinstance(card.get(k), str) and card[k] for k in ('civ', 'title')) or len(card['columns']) != 3
                     or not all(column['title'] and column['lines'] and all(isinstance(line, str) and line for line in column['lines'])
-                               for column in card['columns'])):
+                               for column in card['columns'])
+                    or not all(isinstance(name, str) and name for name in card.get('maps', []))):
                 raise ValueError('invalid opening card')
         return data
     except (OSError, ValueError, AttributeError, KeyError, TypeError) as exc:

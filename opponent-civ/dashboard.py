@@ -166,9 +166,11 @@ class Dashboard:
             threading.Thread(target=self.monitor, daemon=True).start()
         self.drain_timer = root.after(100, self.drain)
 
-    def show_opening(self, cards, civ_key=''):
+    def show_opening(self, cards, civ_key='', map_label=''):
         """The default opening of the player's civilization, always in sight; the first card stands in for the rest."""
-        card = next((c for c in cards if c['civ'] == civ_key), cards[0] if cards else None)
+        own = [c for c in cards if c['civ'] == civ_key]
+        here = [c for c in own if any(name.casefold() in map_label.casefold() for name in c.get('maps', []))]
+        card = next(iter(here or own or cards), None)
         if card is None:
             self.reminder_bar.pack_forget()
             return

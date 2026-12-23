@@ -658,8 +658,8 @@ class BuildLibraryUI:
         me = split_sides(match, self.app.my_id)[0] if match else None
         civ = self.app.civs.get(me.civ_id) if me else None
         self.match, self.civ = match, civ.key if civ else ''
-        self.app.show_opening(self.openings, self.civ.casefold())
         self.map_label = map_label(match, self.app.maps) if match else ''
+        self.app.show_opening(self.openings, self.civ.casefold(), self.map_label)
         self.map_tab.set_match(match, self.map_label)
         if live:
             for reader in self.readers.values():

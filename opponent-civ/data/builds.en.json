@@ -11282,6 +11282,48 @@
     },
     {
       "civ": "italians",
+      "maps": [
+        "競技場",
+        "arena"
+      ],
+      "title": "Italians Arena · FC 2 TC",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            "8:00 click Feudal (22 villagers)",
+            "10:30 Feudal: market + blacksmith",
+            "11:40 click Castle",
+            "14:25 Castle: 2nd TC at once"
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            "None before Feudal, 3 at the Castle click",
+            "About 5 on reaching Castle",
+            "Mass farms only after the second TC",
+            "13 three minutes into Castle, 22 at five"
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            "11:35 Double-Bit Axe",
+            "12:05 Horse Collar",
+            "Loom around reaching Castle",
+            "14:55 Bow Saw"
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "italians",
+      "maps": [
+        "游牧",
+        "遊牧",
+        "nomad"
+      ],
       "title": "Italians Nomad · FC",
       "columns": [
         {
