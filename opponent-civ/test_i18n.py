@@ -89,7 +89,7 @@ class TranslationTests(unittest.TestCase):
                 app=Dashboard(root,args);populate(app)
                 self.assertEqual(app.workspace_book.tab(app.rp_frame,'text'),'Match')
                 self.assertEqual(app.civs[43].name,'Romans')
-                self.assertEqual(len({str(w.cget('image')) for w in app.reminders[::2]}),3)
+                self.assertEqual(len({str(w.cget('image')) for w,_,_ in app.opening_columns}),3)
                 for b in app.library.builds:
                     app.library.pick(b)
                     self.assertEqual(len(app.library.readers[b.id].rows),len(b.steps))

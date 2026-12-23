@@ -125,20 +125,22 @@ class Dashboard:
         self.status.pack(fill='x', expand=True)
         info_row.bind('<Configure>', lambda e: self.status.configure(wraplength=max(180, e.width)))
         # Outside the notebook and its scroll areas: visible on every page.
-        self.reminder_bar = reminders = tk.Frame(detail, bg=SURFACE)
-        reminders.pack(fill='x', padx=22, pady=(2, 6))
-        self.reminders = []
+        self.reminder_bar = reminders = tk.Frame(detail, bg=PANEL)
+        reminders.pack(fill='x', padx=22, pady=(2, 8))
         self.opening_fit = None
-        self.opening_title = tk.Label(reminders, font=(self.font, 13), bg=SURFACE, fg=MUTED, anchor='w')
-        self.opening_title.grid(row=0, column=0, columnspan=3, sticky='ew', padx=10, pady=(4, 0))
-        for column, artwork in enumerate(('hourglass', 'economy', 'barracks')):
-            title = tk.Label(reminders, image=icon(root, artwork, 32), compound='left', padx=6,
-                font=(self.font, 14, 'bold'), bg=SURFACE, fg=(AMBER, ACCENT, BLUE)[column], anchor='w')
-            body = tk.Label(reminders, font=(self.font, 14, 'bold'), bg=SURFACE, fg=FG, justify='left', anchor='nw')
-            title.grid(row=1, column=column, sticky='ew', padx=10)
-            body.grid(row=2, column=column, sticky='nsew', padx=10, pady=(0, 6))
-            body.bind('<Configure>', lambda e, label=body: label.configure(wraplength=max(80, e.width - 4)))
-            self.reminders += [title, body]
+        self.opening_title = tk.Label(reminders, bg=PANEL, fg=FG, anchor='w')
+        self.opening_title.grid(row=0, column=0, columnspan=3, sticky='ew', pady=(0, 6))
+        self.opening_columns = []  # (heading, body, colour) of each small card
+        for column, (artwork, colour) in enumerate((('hourglass', AMBER), ('economy', ACCENT), ('barracks', BLUE))):
+            small = tk.Frame(reminders, bg=SURFACE)
+            small.grid(row=1, column=column, sticky='nsew', padx=(0 if column == 0 else 5, 0 if column == 2 else 5))
+            heading = tk.Label(small, image=icon(root, artwork, 24), compound='left', padx=8, bg=SURFACE, fg=colour, anchor='w')
+            heading.pack(fill='x', padx=8, pady=(8, 6))
+            tk.Frame(small, bg='#344563', height=1).pack(fill='x', padx=16)
+            body = tk.Frame(small, bg=SURFACE)
+            body.pack(fill='both', expand=True, padx=16, pady=(6, 10))
+            body.columnconfigure(1, weight=1)
+            self.opening_columns.append((heading, body, colour))
             reminders.columnconfigure(column, weight=1, uniform='reminders')
         reminders.bind('<Configure>', lambda e: self.fit_opening())
         meta_row = tk.Frame(detail, bg=PANEL)
@@ -177,29 +179,37 @@ class Dashboard:
             self.reminder_bar.pack_forget()
             return
         self.opening_title.configure(text=card['title'])
-        for column, title, body in zip(card['columns'], self.reminders[::2], self.reminders[1::2]):
-            title.configure(text=column['title'])
-            body.configure(text='\n'.join(column['lines']))
+        for column, (heading, body, colour) in zip(card['columns'], self.opening_columns):
+            heading.configure(text=column['title'])
+            for child in body.winfo_children():
+                child.destroy()
+            for row, (when, what) in enumerate(column['lines']):
+                tk.Label(body, text=when, bg=SURFACE, fg=colour, anchor='w').grid(row=row, column=0, sticky='nw', padx=(0, 14), pady=1)
+                tk.Label(body, text=what, bg=SURFACE, fg=FG, anchor='w', justify='left').grid(row=row, column=1, sticky='ew', pady=1)
         self.opening_fit = None
         self.fit_opening()
 
     def fit_opening(self):
-        """Grow the opening card's text until its longest line fills a column or the card takes 40% of the window."""
-        room = (self.reminder_bar.winfo_width() // 3 - 28, self.root.winfo_height() * 2 // 5, self.font_size)
-        if room[0] < 100 or room == self.opening_fit:  # not laid out yet, or only the card's own height changed
+        """Let the opening cards' text grow a little with the window: 字級 is the floor, 字級 + 5 the ceiling."""
+        room = (self.reminder_bar.winfo_width() // 3 - 60, self.root.winfo_height() * 3 // 10, self.font_size)
+        if room == self.opening_fit:  # only the cards' own height changed
             return
         self.opening_fit = room
-        lines = [label.cget('text').splitlines() for label in self.reminders[1::2]]
-        size = self.font_size + 1
-        while size < self.font_size + 16:
-            font = tkfont.Font(root=self.root, family=self.font, size=size + 1, weight='bold')
-            wide = max((font.measure(line) for column in lines for line in column), default=0)
-            tall = font.metrics('linespace') * (2 + max(map(len, lines), default=0)) + 24
-            if wide > room[0] or tall > room[1]:
+        rows = [[(body.grid_slaves(row, 0)[0], body.grid_slaves(row, 1)[0]) for row in range(body.grid_size()[1])]
+                for _, body, _ in self.opening_columns]
+        for size in range(self.font_size + 5, self.font_size - 1, -1):
+            strong = tkfont.Font(root=self.root, family=self.font, size=size, weight='bold')
+            plain = tkfont.Font(root=self.root, family=self.font, size=size)
+            first = [max((strong.measure(when.cget('text')) for when, _ in column), default=0) for column in rows]
+            wide = max(key + max((plain.measure(what.cget('text')) for _, what in column), default=0) for key, column in zip(first, rows))
+            if wide <= room[0] and (plain.metrics('linespace') + 2) * (2 + max(map(len, rows))) <= room[1]:
                 break
-            size += 1
-        for label in self.reminders:
-            label.configure(font=(self.font, size, 'bold'))
+        self.opening_title.configure(font=(self.display_font, size + 3, 'bold'))
+        for (heading, _, _), key, column in zip(self.opening_columns, first, rows):
+            heading.configure(font=(self.font, size, 'bold'))
+            for when, what in column:
+                when.configure(font=(self.font, size, 'bold'))
+                what.configure(font=(self.font, size), wraplength=max(80, room[0] - key))
 
     def toggle_sidebar(self):
         if self.sidebar.winfo_manager():
