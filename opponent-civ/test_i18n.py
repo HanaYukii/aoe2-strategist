@@ -39,6 +39,8 @@ class TranslationTests(unittest.TestCase):
             for field in ('title', 'notes', 'recommended_civs', 'arrival'):
                 self.assertNotRegex(b[field], r'[\u4e00-\u9fff]')
         self.assertEqual(len(zh['reference_sheets']), len(en['reference_sheets']))
+        self.assertEqual([(c['civ'],[len(x['lines']) for x in c['columns']]) for c in zh['opening_cards']],
+                         [(c['civ'],[len(x['lines']) for x in c['columns']]) for c in en['opening_cards']])
         for a,b in zip(zh['reference_sheets'], en['reference_sheets']):
             for field in ('id', 'civ', 'build_ids', 'maps', 'map_note_ids', 'era'):
                 self.assertEqual(a.get(field), b.get(field))
@@ -87,7 +89,7 @@ class TranslationTests(unittest.TestCase):
                 app=Dashboard(root,args);populate(app)
                 self.assertEqual(app.workspace_book.tab(app.rp_frame,'text'),'Match')
                 self.assertEqual(app.civs[43].name,'Romans')
-                self.assertEqual(len({str(w.cget('image')) for w in app.reminders}),9)
+                self.assertEqual(len({str(w.cget('image')) for w in app.reminders[::2]}),3)
                 for b in app.library.builds:
                     app.library.pick(b)
                     self.assertEqual(len(app.library.readers[b.id].rows),len(b.steps))

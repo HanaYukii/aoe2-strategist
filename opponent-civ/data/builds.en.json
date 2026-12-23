@@ -7797,7 +7797,7 @@
         {
           "age": "Dark Age",
           "allocation": "-",
-          "task": "Push at least two deer; delay berries and the mill through Dark Age, reserving wood for barracks and the mining camp.",
+          "task": "Push at least two deer. Without small game, delay berries and the mill through Dark Age, reserving wood for barracks and the mining camp.",
           "wood": "",
           "food": "",
           "gold": "",
@@ -7907,7 +7907,7 @@
         {
           "age": "Feudal Age",
           "allocation": "-",
-          "task": "After starting Man-at-Arms, add the 100-wood mill at safe chickens or berries; once hunt runs out, move those villagers to straggler trees, then work toward five farms.",
+          "task": "After starting Man-at-Arms, add the 100-wood mill at safe chickens or berries; once hunt runs out, move those villagers to straggler trees. No farms yet.",
           "wood": "",
           "food": "",
           "gold": "",
@@ -7927,7 +7927,7 @@
         {
           "age": "Feudal Age",
           "allocation": "-",
-          "task": "Build a blacksmith after reaching 5 farms.",
+          "task": "Reserve house wood; build the range at 175 wood (about 10:10) before farms. Add 2–3 skirmishers to target repair villagers and more under archer pressure. Against scouts, build the blacksmith first and add spears.",
           "wood": "",
           "food": "",
           "gold": "",
@@ -7937,7 +7937,17 @@
         {
           "age": "Feudal Age",
           "allocation": "-",
-          "task": "Research Scale Mail Armor to strengthen your MAA frontline.",
+          "task": "With the range down, work up to 5 farms, then build a blacksmith (about 12:45).",
+          "wood": "",
+          "food": "",
+          "gold": "",
+          "stone": "",
+          "population": ""
+        },
+        {
+          "age": "Feudal Age",
+          "allocation": "-",
+          "task": "Research Scale Mail Armor to strengthen your MAA frontline, then Fletching.",
           "wood": "",
           "food": "",
           "gold": "",
@@ -7948,16 +7958,6 @@
           "age": "Feudal Age",
           "allocation": "-",
           "task": "Use MAA and the scout to force repairs and disrupt gathering. Switch targets if blocked; avoid chasing archers or diving the TC.",
-          "wood": "",
-          "food": "",
-          "gold": "",
-          "stone": "",
-          "population": ""
-        },
-        {
-          "age": "Feudal Age",
-          "allocation": "-",
-          "task": "Reserve house wood; build a range at 175 wood. Add 2–3 skirmishers to target repair villagers, then Fletching. Prioritize the range against archers; add spears against scouts.",
           "wood": "",
           "food": "",
           "gold": "",
@@ -11081,6 +11081,239 @@
       ]
     }
   ],
+  "opening_cards": [
+    {
+      "civ": "romans",
+      "title": "Romans · MAA",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            "5:20 barracks (small game: mill first)",
+            "7:00 click Feudal, queue Militia",
+            "8:20 start walling wood and gold",
+            "10:10 range (vs scouts: blacksmith)"
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            "Range first: hold 175 wood for it",
+            "11:15 third farm, 1–2 at a time",
+            "Farms = villagers − 23",
+            "First 8 go around the TC"
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            "6:10 Loom",
+            "9:00 Man-at-Arms on reaching Feudal",
+            "10:10 Double-Bit Axe",
+            "13:10 Scale Mail, then Fletching"
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "burgundians",
+      "title": "Burgundians Arena · 26+2 scouts",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            "9:10 click Feudal, 9:55 barracks",
+            "11:20 Feudal: stable + blacksmith",
+            "12:15 click Castle, 12:50 scouts",
+            "14:55 Castle: monastery, then 2nd TC"
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            "One each at 21, 22 and 23 population",
+            "Only 1 more before the Castle click",
+            "Then 1 per 40 s: 8 on reaching Castle",
+            "More after the 2nd TC: 20 at five minutes"
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            "3:00 Double-Bit Axe",
+            "6:55 Horse Collar",
+            "12:50 Bow Saw",
+            "13:10 Heavy Plow"
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "chinese",
+      "title": "Chinese · Scouts",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            "6:40 click Feudal, 7:45 barracks",
+            "9:00 stable, about 5 scouts",
+            "13:30 add a range if needed",
+            "Castle at 41 villagers, 2nd TC 2 min in"
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            "9:50 first farm, 10:30 third",
+            "1–2 at a time",
+            "9 at 30 villagers, 14 at 35",
+            "16 at 40; slow down after 38"
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            "Loom at the very start",
+            "9:15 Double-Bit Axe",
+            "11:35 Horse Collar",
+            "14:40 blacksmith, 16:45 Scale Barding"
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "spanish",
+      "title": "Spanish Arena · FC castle",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            "8:25 click Feudal (22 villagers)",
+            "10:55 Feudal: market + blacksmith",
+            "12:10 click Castle, 3 on stone",
+            "14:50 Castle Age: castle, 2nd TC 5 min later"
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            "2 at the Feudal click, 3 at the Castle click",
+            "About 5 on reaching Castle",
+            "Castle first, farms gradually",
+            "9 three minutes into Castle, 12 at five"
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            "12:30 Double-Bit Axe",
+            "12:45 Horse Collar",
+            "Loom after the Castle click",
+            "15:00 Bow Saw can wait"
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "vietnamese",
+      "title": "Vietnamese Arena · FC 2 TC",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            "8:20 click Feudal (22 villagers)",
+            "10:40 Feudal: blacksmith + market",
+            "11:45 click Castle",
+            "14:25 Castle: 2nd TC at once"
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            "1 at the Feudal click, 3 at the Castle click",
+            "About 5 on reaching Castle",
+            "Mass farms only after the second TC",
+            "15 three minutes into Castle, 22 at five"
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            "12:00 Double-Bit Axe",
+            "12:15 Horse Collar",
+            "Loom around reaching Castle",
+            "14:55 Bow Saw"
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "khmer",
+      "title": "Khmer Arena · FC 2 TC",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            "8:10 click Feudal (22 villagers)",
+            "10:30 Feudal: click Castle at once",
+            "No Feudal buildings needed",
+            "13:15 Castle: 2nd TC at once"
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            "1 at the Feudal click, 3 at the Castle click",
+            "About 5 on reaching Castle",
+            "Mass farms only after the second TC",
+            "12 three minutes into Castle, 19 at five"
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            "11:10 Double-Bit Axe",
+            "11:30 Horse Collar",
+            "13:50 Bow Saw",
+            "15:50 Wheelbarrow"
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "italians",
+      "title": "Italians Nomad · FC",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            "11:15 click Feudal (22 villagers)",
+            "13:40 Feudal: market + blacksmith",
+            "14:55 click Castle",
+            "17:35 Castle: 2nd TC, 18:30 castle"
+          ]
+        },
+        {
+          "title": "Food from boats",
+          "lines": [
+            "No early farms: 12 boats by Feudal click",
+            "Castle click: 13 wood, 4 food, 3–4 gold",
+            "5 on stone on reaching Castle",
+            "18 on wood five minutes in"
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            "5:45 Loom",
+            "18:00 Double-Bit Axe",
+            "18:10 Fletching",
+            "19:10 Bow Saw"
+          ]
+        }
+      ]
+    }
+  ],
   "reference_sheets": [
     {
       "id": "burgundians-arena-castle",
@@ -11182,6 +11415,88 @@
       ]
     },
     {
+      "id": "burgundians-arena-opening",
+      "civ": "burgundians",
+      "maps": [
+        "競技場",
+        "arena"
+      ],
+      "title": "Burgundians Arena · 26+2 opening",
+      "subtitle": "Scouts into Castle. Game-clock times are typical of 1600+ 1v1s with the same opening. The opponent barely affects this part, so it can be drilled.",
+      "build_ids": [
+        "burgundians-arena-relics"
+      ],
+      "cards": [
+        {
+          "title": "1 · About 6:55: Horse Collar, then 3 farms",
+          "body": "Lay one each at 21, 22 and 23 population, worked by new villagers.\nThree before the Feudal click is enough."
+        },
+        {
+          "title": "2 · About 8:40: 2 on gold",
+          "body": "Castle needs 200 gold and you start with 100.\nKeep the TC running and skip Loom for now; the walls allow it later."
+        },
+        {
+          "title": "3 · About 9:10: click Feudal at 26 population",
+          "body": "Barracks at about 9:55. It must be finished before Feudal arrives."
+        },
+        {
+          "title": "4 · About 11:20: stable and blacksmith together",
+          "body": "Place both the moment Feudal arrives and queue 2 villagers.\nClick Castle at about 12:15. Add only 1 farm here; save the food."
+        },
+        {
+          "title": "5 · After the click: scouts, Heavy Plow, 8 farms",
+          "body": "Queue scouts from about 12:50 as food allows; do not wait for Castle.\nAdd a farm about every 40 seconds and raise gold to 3."
+        },
+        {
+          "title": "6 · About 14:55 in Castle: buildings before farms",
+          "body": "Monastery first, second TC about 40 seconds later with no new farms before it.\nThird TC 1–3 minutes in, never later than 4. Then about 3 farms a minute: 20 at five minutes.\nLeave stone alone until you see villagers coming or a castle going up, then send 5 or more at once."
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "romans-opening",
+      "civ": "romans",
+      "maps": [
+        "阿拉伯",
+        "arabia"
+      ],
+      "title": "Romans · MAA opening",
+      "subtitle": "Game-clock times are typical of 89 Roman MAA 1v1s rated 1600+. Follow the order first; a few seconds do not matter.",
+      "build_ids": [
+        "hera-2026-10-33"
+      ],
+      "cards": [
+        {
+          "title": "1 · Check for small game near home",
+          "body": "No small game: barracks first at about 5:20; the berry mill waits until after the Feudal click.\nWild chickens, hares or pheasants: mill beside them first at about 4:20, barracks at about 6:50.\nPush deer to the TC with the scout. Never build a mill for deer."
+        },
+        {
+          "title": "2 · Key timings",
+          "body": "7:00 click Feudal and queue Militia at once; the first batch is 3.\n8:20 send 1 villager to wall outside the wood and gold.\n9:00 reach Feudal with 175 wood kept in hand.\n10:10 range. Click Castle at about 41 villagers."
+        },
+        {
+          "title": "3 · Where villagers go",
+          "body": "Before the click keep 3 on wood and the rest on sheep, boar and deer. Pick two of lumber camp, mill and barracks; all three usually delays the barracks by a minute.\nAfter it: 2 on gold, 3–4 on berries, wood up to 6, then about 8 by 13:00.\nRaise gold to 5 before the Castle click, taken from wood."
+        },
+        {
+          "title": "4 · Farm details",
+          "body": "Range before farms: with 175 wood and no range, hold the farms.\nThird farm at 11:15, then 1–2 at a time. The first 8 go around the TC, worked by villagers done with sheep and boar.\nFarms = villagers − 23. 25 villagers: 3. 30: 8. 35: 12. 40: 16."
+        },
+        {
+          "title": "5 · Early upgrade order",
+          "body": "6:10 Loom.\n9:00 Man-at-Arms on reaching Feudal, no later than about 9:30.\n10:10 Double-Bit Axe, only 50 wood.\n13:10 Scale Mail Armor; Fletching at about 15:20.\nHorse Collar mostly after 15:00; leave Gold Mining and Wheelbarrow until after the Castle click."
+        },
+        {
+          "title": "6 · Range or blacksmith first",
+          "body": "Against archers: range first at about 10:10, blacksmith at about 12:45.\nAgainst scouts: blacksmith first at about 10:00 for Scale Mail, then Spearmen.\nShort on wood, buy in this order: houses > range > skirmishers > farms > blacksmith."
+        }
+      ],
+      "sources": [],
+      "era": "feudal",
+      "nav_label": "MAA opening"
+    },
+    {
       "id": "romans-feudal",
       "civ": "romans",
       "title": "Romans · Feudal",
@@ -11195,8 +11510,8 @@
           "body": "Open at 19 population with three Dark Age lumberjacks, at least two deer and no berries. Start two gold miners at the age-up and send three Militia early.\nTake Man-at-Arms immediately: 8:50→9:30 is a clean reference. The mill and Double-Bit Axe must not delay it."
         },
         {
-          "title": "2 · Blacksmith → range",
-          "body": "At about 5 farms, build a blacksmith and get Scale Mail Armor. Reserve house wood, then use the next 175 wood for a range.\nStart with 2–3 skirmishers to target repair villagers, then Fletching. Add Horse Collar once defense and resources allow."
+          "title": "2 · Range → blacksmith",
+          "body": "Against archers, build a range at about 10:10 before farms, then a blacksmith at about 12:45. Against scouts, go blacksmith first for Scale Mail Armor.\nStart with 2–3 skirmishers to target repair villagers, then Fletching. Add Horse Collar once defense and resources allow."
         },
         {
           "title": "3 · Respond to immediate pressure",
@@ -11208,7 +11523,7 @@
         },
         {
           "title": "5 · Save for Castle",
-          "body": "After the opening MAA, keep 2 on gold. If stopping MAA, upgrades are covered and 200 gold is banked, temporarily reduce to 1. Check gold at roughly 400 food.\nReference: 20–24 food / 12–14 wood / 2–4 gold. At 39 villagers: 22 food / 14 wood / 3 gold. Choose allocations that fit your total villager count."
+          "body": "After the opening MAA, keep 2 on gold. If stopping MAA, upgrades are covered and 200 gold is banked, temporarily reduce to 1. Check gold at roughly 400 food.\nReference: 20–24 food / 12–14 wood / 4–6 gold. At 40 villagers: 22 food / 13 wood / 5 gold. Choose allocations that fit your total villager count."
         },
         {
           "title": "6 · Choose the Castle branch",
@@ -11518,6 +11833,44 @@
       }
     },
     {
+      "id": "chinese-arabia",
+      "civ": "chinese",
+      "maps": [
+        "阿拉伯",
+        "arabia"
+      ],
+      "title": "Chinese · Arabia",
+      "subtitle": "Scouts and archers both work. Typical of about 80 high-rated Chinese 1v1s; a reference, not a requirement.",
+      "build_ids": [],
+      "cards": [
+        {
+          "title": "1 · Choose the opening by position",
+          "body": "Team games: archers on the flank, scouts in the pocket.\nBoth work in 1v1, with about the same win rate."
+        },
+        {
+          "title": "2 · Farms: more for scouts, fewer for archers",
+          "body": "Scouts: 9 at 30 villagers, 14 at 35, 16 at 40.\nArchers: 5 at 30 villagers, 9 at 35, 14 at 40.\nSlow down after 38; click Castle at about 42."
+        },
+        {
+          "title": "3 · Gold: 6–8 before the Castle click",
+          "body": "Archers: 3 from the start, 8 at the click.\nScouts: none early, 4 at 35 villagers, 6–7 at the click."
+        },
+        {
+          "title": "4 · How many Feudal units",
+          "body": "Archers: about 16 archers and 8 skirmishers by the Castle click, Fletching first.\nScouts: about 5, then archers or skirmishers as needed. Most skip cavalry upgrades and save food for Castle."
+        },
+        {
+          "title": "5 · Castle: Crossbows, skirmishers or Knights",
+          "body": "Archers usually go Crossbowman and Bodkin Arrow.\nScouts need not stay on cavalry: Elite Skirmishers, Knights and Crossbowmen are all common.\nSecond TC about 1:40 after reaching Castle, third at about 4:30."
+        },
+        {
+          "title": "6 · No rush for Chu Ko Nu",
+          "body": "Usually around 100 villagers: castle about 10 minutes after reaching Castle Age, first unit at about 14, some 20 in total.\nUse the main army from card 5 until then."
+        }
+      ],
+      "sources": []
+    },
+    {
       "id": "arena-castle-drop",
       "civ": "",
       "maps": [
@@ -11630,6 +11983,46 @@
         "id": "tower-rush-defense",
         "label": "Tower-rush defense →"
       }
+    },
+    {
+      "id": "arabia-numbers",
+      "civ": "",
+      "maps": [
+        "阿拉伯",
+        "arabia"
+      ],
+      "title": "Arabia · Early numbers",
+      "subtitle": "Fits most civilizations; villager counts travel better than times. Typical of about 1,600 high-rated 1v1 games. Special openings follow their own build.",
+      "build_ids": [],
+      "cards": [
+        {
+          "title": "1 · On wood: 3, 6, 9, 12",
+          "body": "Dark Age 3 → reaching Feudal 6 → 28 villagers 9 → Castle click 12–13.\nMove 2–3 villagers from food to wood right after the Feudal click.\nSend anyone beyond 13 to gold."
+        },
+        {
+          "title": "2 · Farms = villagers − 23",
+          "body": "25 villagers: 2–3. 30: 7–8. 35: 12. 40: 16. Slow down after 38.\nArchers need 1–2 fewer, scouts 1–2 more.\nAdd 1–2 at a time, not 5 at once."
+        },
+        {
+          "title": "3 · Gold: 5–6 before the Castle click",
+          "body": "At 30 villagers: archers 4, MAA 3, skirmishers 2; scouts can wait.\nStart adding at 35 villagers instead of waiting for the click."
+        },
+        {
+          "title": "4 · Mill: small game first",
+          "body": "4 villagers on berries are enough.\nPush deer to the TC with the scout; do not build a mill for them."
+        },
+        {
+          "title": "5 · Walls: start 1 minute after the click",
+          "body": "At about 7:50 send 1 villager. Close the outside of wood and gold first, tree to tree.\nUse houses and military buildings as wall. No walls before the Feudal click."
+        },
+        {
+          "title": "6 · Scout: your base, then theirs",
+          "body": "Circle your base by 1:40 and reach the enemy by 5:30.\nCount their ranges as they reach Feudal: two means fast archers, so build your own range now.\nShift-queue waypoints to keep the scout moving."
+        }
+      ],
+      "sources": [],
+      "era": "feudal",
+      "nav_label": "Early numbers"
     },
     {
       "id": "naval-combat",

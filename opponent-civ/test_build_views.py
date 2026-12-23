@@ -173,7 +173,9 @@ class BuildViewTests(unittest.TestCase):
         next(w for w in header.winfo_children() if w.cget('text') == '測試流程 16').invoke()
         self.assertEqual(self.ui.build.index, 16)
         self.assertEqual(self.book.select(), str(self.ui.plan_tab))
-        self.game(1, 9, hour=1)  # Britons on Arabia: no sheet of theirs and none for the map
+        self.game(1, 9, hour=1)  # Britons on Arabia: the sheet for every civilization there
+        self.assertEqual(self.ui.sheet, 'arabia-numbers')
+        self.game(1, -1, hour=5)  # no sheet of theirs and none for the map
         self.assertIsNone(self.ui.sheet)
         self.assertEqual(str(self.book.tab(self.ui.sheet_tab, 'state')), 'disabled')
         self.assertFalse(self.ui.next_button.winfo_manager())
@@ -186,16 +188,16 @@ class BuildViewTests(unittest.TestCase):
         library.refresh(top=True)
         sheet_buttons = [w for w in library.sheet_bar.winfo_children() if isinstance(w, ttk.Button)]
         self.assertEqual([b.cget('text') for b in sheet_buttons], [
-            '羅馬・封建速查', '羅馬・城堡速查', '羅馬・對弓兵', '羅馬・對馬弓', '羅馬・對騎士', '羅馬・帝王速查',
-            '競技場・壓堡應對', '海戰速查'])
-        sheet_buttons[0].invoke()
+            '羅馬・裝甲開局', '羅馬・封建速查', '羅馬・城堡速查', '羅馬・對弓兵', '羅馬・對馬弓', '羅馬・對騎士', '羅馬・帝王速查',
+            '競技場・壓堡應對', '阿拉伯・前期數字', '海戰速查'])
+        sheet_buttons[1].invoke()
         self.assertEqual(self.ui.sheet, 'romans-feudal')
         self.assertEqual(self.book.select(), str(self.ui.sheet_tab))
         self.assertEqual([b.cget('text') for b in self.ui.sheet_bar.winfo_children()],
                          ['封建速查', '競技場・壓堡應對'])
         self.game(43, 9, hour=3)
-        self.assertEqual(self.ui.sheet, 'romans-feudal')
-        self.assertEqual(len(self.ui.sheet_views), 3)
+        self.assertEqual(self.ui.sheet, 'romans-opening')
+        self.assertEqual(len(self.ui.sheet_views), 5)
 
     def test_roman_branches_switch_manually_and_keep_the_match_choice(self):
         self.game(43, 9, live=True)
@@ -203,8 +205,8 @@ class BuildViewTests(unittest.TestCase):
             return [b.cget('text') for b in self.ui.sheet_bar.winfo_children()]
         def choose(label):
             next(b for b in self.ui.sheet_bar.winfo_children() if b.cget('text') == label).invoke()
-        self.assertEqual(labels(), ['封建速查', '城堡速查', '帝王速查'])
-        self.assertEqual(self.ui.sheet, 'romans-feudal')
+        self.assertEqual(labels(), ['封建速查', '城堡速查', '帝王速查', '裝甲開局', '羅馬・封建速查', '前期數字'])
+        self.assertEqual(self.ui.sheet, 'romans-opening')
         choose('城堡速查')
         self.assertEqual(labels(), ['封建速查', '城堡速查', '帝王速查', '主線運營', '對弓兵', '對馬弓', '對騎士'])
         for label, ident in [('對弓兵', 'romans-vs-archers'), ('對馬弓', 'romans-vs-cavalry-archers'), ('對騎士', 'romans-vs-knights')]:
@@ -221,18 +223,31 @@ class BuildViewTests(unittest.TestCase):
         self.assertEqual(self.ui.sheet, 'romans-imperial')
         self.assertEqual(labels(), ['封建速查', '城堡速查', '帝王速查'])
         self.game(43, 9, hour=1, live=True)
-        self.assertEqual(self.ui.sheet, 'romans-feudal')
+        self.assertEqual(self.ui.sheet, 'romans-opening')
+
+    def test_opening_card_follows_the_civilization(self):
+        def shown():
+            return self.app.opening_title.cget('text')
+        self.assertEqual([c['civ'] for c in self.ui.openings], ['romans', 'burgundians', 'chinese', 'spanish', 'vietnamese', 'khmer', 'italians'])
+        self.game(35, 29)
+        self.assertEqual(shown(), '勃根地競技場・26+2 肉馬')
+        self.game(43, 9, hour=1, live=True)
+        self.assertEqual(shown(), '羅馬・裝甲開')
+        self.assertEqual([label.cget('text') for label in self.app.reminders[::2]], ['重要時機', '撒田', '前期升級'])
+        self.assertTrue(all(len(label.cget('text').splitlines()) == 4 for label in self.app.reminders[1::2]))
+        self.game(1, 9, hour=2)  # Britons have none of their own
+        self.assertEqual(shown(), '羅馬・裝甲開')
 
     def test_arena_adds_the_castle_drop_sheet_beside_the_civilization_sheet(self):
         self.game(35, 29)
         self.assertEqual(self.ui.sheet, 'burgundians-arena-castle')
         self.assertEqual(self.ui.sheet_bar.winfo_manager(), 'pack')
         choices = self.ui.sheet_bar.winfo_children()
-        self.assertEqual([c.cget('text') for c in choices], ['勃根地競技場・運營速查', '勃根地競技場・防壓堡速查', '勃根地競技場・防塔攻保直城', '競技場・壓堡應對'])
-        choices[1].invoke()
+        self.assertEqual([c.cget('text') for c in choices], ['勃根地競技場・運營速查', '勃根地競技場・26+2 前期', '勃根地競技場・防壓堡速查', '勃根地競技場・防塔攻保直城', '競技場・壓堡應對'])
+        choices[2].invoke()
         self.assertEqual(self.ui.sheet, 'burgundians-arena-defense')
         self.assertEqual(self.ui.sheet_views['burgundians-arena-defense'].winfo_manager(), 'pack')
-        self.ui.sheet_bar.winfo_children()[3].invoke()
+        self.ui.sheet_bar.winfo_children()[4].invoke()
         self.assertEqual(self.ui.sheet, 'arena-castle-drop')
         view = self.ui.sheet_views['arena-castle-drop']
         self.assertEqual(view.winfo_manager(), 'pack')
@@ -360,10 +375,6 @@ class BuildViewTests(unittest.TestCase):
             self.assertEqual(str(body.cget('state')), 'disabled')
         self.assertTrue(any(body.tag_ranges('tech') for body in sheet.texts))
         self.assertTrue(any(body.tag_ranges('eco') for body in sheet.texts))
-        self.assertEqual([label.cget('text') for label in self.app.reminders],
-                         ['記得蓋房子', '注意 TC 閒置', '資源記得調配',
-                          '記得圍家', '看小地圖', '記得挖堡',
-                          '前後排分隊', '偵查對手轉兵', '產兵建築充足'])
         roomy = sheet.fitted_size
         self.assertGreater(roomy, sheet.size - 1)           # text grows past the floor to use the room
         lay_out(1600, 700)

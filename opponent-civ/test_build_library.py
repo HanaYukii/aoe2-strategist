@@ -127,10 +127,13 @@ class LibraryTests(unittest.TestCase):
             return [s['id'] for s in sheets_for(sheets, civ, build, map_label)]
         self.assertEqual(ids('Britons', 1, '競技場'), ['arena-castle-drop'])  # every civilization, on Arena only
         self.assertEqual(ids('Britons', 1, 'Arena 2'), ['arena-castle-drop'])
-        self.assertEqual(ids('Britons', 15, '阿拉伯'), [])  # the Burgundian sheet for build 15 is not theirs
-        self.assertEqual(ids('Burgundians', 15, '競技場'), ['burgundians-arena-castle', 'burgundians-arena-defense', 'burgundians-arena-tower-defense', 'arena-castle-drop'])
+        self.assertEqual(ids('Britons', 15, '阿拉伯'), ['arabia-numbers'])  # the Burgundian sheet for build 15 is not theirs
+        self.assertEqual(ids('Britons', 15, '遊牧'), [])
+        self.assertEqual(ids('Romans', 33, '阿拉伯')[:2], ['romans-opening', 'romans-feudal'])  # what comes first in the game opens first
+        self.assertEqual(ids('Chinese', 7, '阿拉伯沙漠'), ['chinese-arabia', 'arabia-numbers'])
+        self.assertEqual(ids('Burgundians', 15, '競技場'), ['burgundians-arena-castle', 'burgundians-arena-opening', 'burgundians-arena-defense', 'burgundians-arena-tower-defense', 'arena-castle-drop'])
         self.assertEqual(ids('Romans', 1, ''), ['romans-feudal', 'romans-castle-push', 'romans-vs-archers', 'romans-vs-cavalry-archers', 'romans-vs-knights', 'romans-imperial'])
-        self.assertEqual(ids('', 16, '阿拉伯'), ['burgundians-arena-castle'])  # no civilization: the build's own
+        self.assertEqual(ids('', 16, '阿拉伯'), ['burgundians-arena-castle', 'arabia-numbers'])  # no civilization: the build's own
         data = read_catalog(self.catalog)
         next(s for s in data['reference_sheets'] if s['id'] == 'arena-castle-drop')['maps'] = []  # a sheet for every civilization must name its maps
         self.catalog.write_text(json.dumps(data), encoding='utf-8')

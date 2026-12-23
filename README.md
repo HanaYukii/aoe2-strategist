@@ -42,7 +42,7 @@ The window prefers a secondary display and remembers its position. You can keep 
 - **Arena defense guides** for castle drops and tower rushes, plus a Burgundian economy reference.
 - **Naval quick reference** for ship counters, dock defense and upgrade priorities. Open it from the match header on supported water maps or from the build library.
 - **28 map guides** covering unusual starts, food sources, fishing, defensive adjustments and team-game coordination.
-- **Nine persistent reminders** for housing, TC uptime, resource balance, walls, minimap checks, stone, control groups, scouting and production capacity.
+- **Default opening card** on every page, matched to your civilization: key timings, farm rules and early upgrades. Civilizations without their own show the men-at-arms opening.
 
 Counts and timings are practical starting points, not mandatory thresholds. Adapt to scouting, pressure and your economy.
 

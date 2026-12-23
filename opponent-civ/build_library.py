@@ -116,6 +116,11 @@ def read_catalog(data_path=None, *, lang=None):
             for source in sheet.get('sources', []):
                 if not isinstance(source.get('title'), str) or urlparse(source.get('url', '')).scheme != 'https':
                     raise ValueError('invalid reference source')
+        for card in data.get('opening_cards', []):
+            if (not all(isinstance(card.get(k), str) and card[k] for k in ('civ', 'title')) or len(card['columns']) != 3
+                    or not all(column['title'] and column['lines'] and all(isinstance(line, str) and line for line in column['lines'])
+                               for column in card['columns'])):
+                raise ValueError('invalid opening card')
         return data
     except (OSError, ValueError, AttributeError, KeyError, TypeError) as exc:
         raise LibraryError(tr('內建流程資料無法讀取，請重新下載完整版本。')) from exc

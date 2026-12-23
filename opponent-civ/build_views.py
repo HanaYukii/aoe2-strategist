@@ -644,9 +644,10 @@ class BuildLibraryUI:
             self.builds = load_library(self.directory)
             catalog = read_catalog()
             self.sheets = {s['id']: s for s in catalog.get('reference_sheets', [])}
+            self.openings = catalog.get('opening_cards', [])
             self.overview, self.error = catalog['overview'], ''
         except (OSError, ValueError, TypeError, KeyError) as exc:
-            self.builds, self.sheets, self.overview, self.error = [], {}, '', str(exc)
+            self.builds, self.sheets, self.openings, self.overview, self.error = [], {}, [], '', str(exc)
         self.by_id = {b.id: b for b in self.builds}
 
     def recommended(self):
@@ -657,6 +658,7 @@ class BuildLibraryUI:
         me = split_sides(match, self.app.my_id)[0] if match else None
         civ = self.app.civs.get(me.civ_id) if me else None
         self.match, self.civ = match, civ.key if civ else ''
+        self.app.show_opening(self.openings, self.civ.casefold())
         self.map_label = map_label(match, self.app.maps) if match else ''
         self.map_tab.set_match(match, self.map_label)
         if live:

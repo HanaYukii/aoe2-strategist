@@ -128,21 +128,17 @@ class Dashboard:
         self.reminder_bar = reminders = tk.Frame(detail, bg=SURFACE)
         reminders.pack(fill='x', padx=22, pady=(2, 6))
         self.reminders = []
-        items = (
-            (tr('記得蓋房子'), 'town-center'), (tr('注意 TC 閒置'), 'hourglass'), (tr('資源記得調配'), 'economy'),
-            (tr('記得圍家'), 'wall'), (tr('看小地圖'), 'map'), (tr('記得挖堡'), 'stone-mining'),
-            (tr('前後排分隊'), 'combat'), (tr('偵查對手轉兵'), 'scouting'), (tr('產兵建築充足'), 'barracks'),
-        )
-        for index, (text, artwork) in enumerate(items):
-            reminder = tk.Label(reminders, text=text, image=icon(root, artwork, 24),
-                compound='left', padx=6, font=(self.font, 14, 'bold'), bg=SURFACE,
-                fg=(AMBER, BLUE, ACCENT)[index // 3], anchor='center')
-            reminder.grid(row=index // 3, column=index % 3, sticky='ew', padx=6, pady=3)
-            self.reminders.append(reminder)
-            reminder.bind('<Configure>', lambda e, label=reminder: label.configure(wraplength=max(80, e.width - 48)))
-        for column in range(3):
+        self.opening_title = tk.Label(reminders, font=(self.font, 11), bg=SURFACE, fg=MUTED, anchor='w')
+        self.opening_title.grid(row=0, column=0, columnspan=3, sticky='ew', padx=10, pady=(4, 0))
+        for column, artwork in enumerate(('hourglass', 'economy', 'barracks')):
+            title = tk.Label(reminders, image=icon(root, artwork, 24), compound='left', padx=6,
+                font=(self.font, 14, 'bold'), bg=SURFACE, fg=(AMBER, ACCENT, BLUE)[column], anchor='w')
+            body = tk.Label(reminders, font=(self.font, 14, 'bold'), bg=SURFACE, fg=FG, justify='left', anchor='nw')
+            title.grid(row=1, column=column, sticky='ew', padx=10)
+            body.grid(row=2, column=column, sticky='nsew', padx=10, pady=(0, 6))
+            body.bind('<Configure>', lambda e, label=body: label.configure(wraplength=max(80, e.width - 4)))
+            self.reminders += [title, body]
             reminders.columnconfigure(column, weight=1, uniform='reminders')
-        self.house_reminder = self.reminders[0]
         meta_row = tk.Frame(detail, bg=PANEL)
         meta_row.pack(fill='x', padx=22, pady=(0, 12))
         self.map_shortcuts = tk.Frame(meta_row, bg=PANEL)
@@ -169,6 +165,17 @@ class Dashboard:
         if not getattr(args, 'demo', False):
             threading.Thread(target=self.monitor, daemon=True).start()
         self.drain_timer = root.after(100, self.drain)
+
+    def show_opening(self, cards, civ_key=''):
+        """The default opening of the player's civilization, always in sight; the first card stands in for the rest."""
+        card = next((c for c in cards if c['civ'] == civ_key), cards[0] if cards else None)
+        if card is None:
+            self.reminder_bar.pack_forget()
+            return
+        self.opening_title.configure(text=card['title'])
+        for column, title, body in zip(card['columns'], self.reminders[::2], self.reminders[1::2]):
+            title.configure(text=column['title'])
+            body.configure(text='\n'.join(column['lines']))
 
     def toggle_sidebar(self):
         if self.sidebar.winfo_manager():
