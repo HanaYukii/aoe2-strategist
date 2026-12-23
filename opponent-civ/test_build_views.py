@@ -234,10 +234,18 @@ class BuildViewTests(unittest.TestCase):
         self.game(43, 9, hour=1, live=True)
         self.assertEqual(shown(), '羅馬・裝甲開')
         self.assertEqual([label.cget('text') for label in self.app.reminders[::2]], ['重要時機', '撒田', '前期升級'])
-        self.assertTrue(all(len(label.cget('text').splitlines()) == 4 for label in self.app.reminders[1::2]))
+        self.assertTrue(all(len(label.cget('text').splitlines()) == 6 for label in self.app.reminders[1::2]))
         for hour, (map_id, title) in enumerate(((33, '義大利游牧・直城'), (29, '義大利競技場・直城雙 TC')), 3):
             self.game(19, map_id, hour=hour)
             self.assertEqual(shown(), title)
+        def size_at(width, height):
+            with patch.object(self.app.reminder_bar, 'winfo_width', return_value=width), patch.object(self.app.root, 'winfo_height', return_value=height):
+                self.app.fit_opening()
+            return int(str(self.app.reminders[1].cget('font')).split()[-2])
+        small, large = size_at(900, 800), size_at(3200, 2000)
+        self.assertGreaterEqual(small, self.app.font_size)  # never below the chosen text size
+        self.assertGreater(large, small + 5)  # a large window gets large text
+        self.assertLess(size_at(3200, 800), large)  # a low window keeps room for the pages below
         self.game(1, 9, hour=2)  # Britons have none of their own
         self.assertEqual(shown(), '羅馬・裝甲開')
 

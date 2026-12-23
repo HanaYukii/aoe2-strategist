@@ -11090,9 +11090,11 @@
           "title": "Timings",
           "lines": [
             "5:20 barracks (small game: mill first)",
-            "7:00 click Feudal, queue Militia",
+            "7:00 click Feudal, queue 3 Militia",
+            "7:45 berry mill, 2 on gold",
             "8:20 start walling wood and gold",
-            "10:10 range (vs scouts: blacksmith)"
+            "10:10 range (vs scouts: blacksmith)",
+            "Castle at 41 villagers, 5 on gold"
           ]
         },
         {
@@ -11100,8 +11102,10 @@
           "lines": [
             "Range first: hold 175 wood for it",
             "11:15 third farm, 1–2 at a time",
+            "First 8 go around the TC",
+            "Sheep and boar villagers move to farms",
             "Farms = villagers − 23",
-            "First 8 go around the TC"
+            "30 vils: 8, 35: 12, 40: 16"
           ]
         },
         {
@@ -11110,7 +11114,9 @@
             "6:10 Loom",
             "9:00 Man-at-Arms on reaching Feudal",
             "10:10 Double-Bit Axe",
-            "13:10 Scale Mail, then Fletching"
+            "13:10 Scale Mail Armor",
+            "15:20 Fletching",
+            "15:30 Horse Collar; rest after Castle"
           ]
         }
       ]
@@ -11122,10 +11128,12 @@
         {
           "title": "Timings",
           "lines": [
+            "8:40 mining camp, 2 on gold",
             "9:10 click Feudal, 9:55 barracks",
             "11:20 Feudal: stable + blacksmith",
             "12:15 click Castle, 12:50 scouts",
-            "14:55 Castle: monastery, then 2nd TC"
+            "14:55 Castle: monastery, then 2nd TC",
+            "3rd TC about 3 minutes in"
           ]
         },
         {
@@ -11133,8 +11141,10 @@
           "lines": [
             "One each at 21, 22 and 23 population",
             "Only 1 more before the Castle click",
-            "Then 1 per 40 s: 8 on reaching Castle",
-            "More after the 2nd TC: 20 at five minutes"
+            "Then 1 every 40 seconds",
+            "8 on reaching Castle",
+            "Pause until the 2nd TC is down",
+            "20 five minutes into Castle"
           ]
         },
         {
@@ -11143,7 +11153,9 @@
             "3:00 Double-Bit Axe",
             "6:55 Horse Collar",
             "12:50 Bow Saw",
-            "13:10 Heavy Plow"
+            "14:00 Heavy Plow",
+            "Loom can wait behind walls",
+            "20:15 Wheelbarrow"
           ]
         }
       ]
@@ -11158,7 +11170,9 @@
             "6:40 click Feudal, 7:45 barracks",
             "9:00 stable, about 5 scouts",
             "13:30 add a range if needed",
-            "Castle at 41 villagers, 2nd TC 2 min in"
+            "14:40 blacksmith",
+            "Castle at 41 villagers, 6 on gold",
+            "2nd TC 2 min in, 3rd at 4:30"
           ]
         },
         {
@@ -11166,8 +11180,10 @@
           "lines": [
             "9:50 first farm, 10:30 third",
             "1–2 at a time",
+            "Sheep and boar villagers move to farms",
             "9 at 30 villagers, 14 at 35",
-            "16 at 40; slow down after 38"
+            "16 at 40 villagers",
+            "Slow after 38, save food for Castle"
           ]
         },
         {
@@ -11175,8 +11191,10 @@
           "lines": [
             "Loom at the very start",
             "9:15 Double-Bit Axe",
-            "11:35 Horse Collar",
-            "14:40 blacksmith, 16:45 Scale Barding"
+            "12:00 Horse Collar",
+            "16:45 Scale Barding",
+            "18:30 Bloodlines",
+            "20:00 Wheelbarrow, 22:20 Bow Saw"
           ]
         }
       ]
@@ -11191,16 +11209,20 @@
             "8:25 click Feudal (22 villagers)",
             "10:55 Feudal: market + blacksmith",
             "12:10 click Castle, 3 on stone",
-            "14:50 Castle Age: castle, 2nd TC 5 min later"
+            "15:00 castle on reaching Castle Age",
+            "16:00 monastery",
+            "2nd TC five minutes in"
           ]
         },
         {
           "title": "Farms",
           "lines": [
-            "2 at the Feudal click, 3 at the Castle click",
+            "2 at the Feudal click, 3 at Castle",
+            "4 on berries, then to farms",
             "About 5 on reaching Castle",
             "Castle first, farms gradually",
-            "9 three minutes into Castle, 12 at five"
+            "9 three minutes into Castle",
+            "12 five minutes into Castle"
           ]
         },
         {
@@ -11208,8 +11230,10 @@
           "lines": [
             "12:30 Double-Bit Axe",
             "12:45 Horse Collar",
-            "Loom after the Castle click",
-            "15:00 Bow Saw can wait"
+            "13:40 Loom, after the Castle click",
+            "15:00 Bow Saw",
+            "20:15 Padded Archer Armor if needed",
+            "20:50 Wheelbarrow"
           ]
         }
       ]
@@ -11224,25 +11248,31 @@
             "8:20 click Feudal (22 villagers)",
             "10:40 Feudal: blacksmith + market",
             "11:45 click Castle",
-            "14:25 Castle: 2nd TC at once"
+            "14:25 Castle: 2nd TC at once",
+            "3rd TC 20 seconds later",
+            "22:50 castle"
           ]
         },
         {
           "title": "Farms",
           "lines": [
-            "1 at the Feudal click, 3 at the Castle click",
+            "1 at the Feudal click, 3 at Castle",
+            "4 on berries, then to farms",
             "About 5 on reaching Castle",
-            "Mass farms only after the second TC",
-            "15 three minutes into Castle, 22 at five"
+            "Mass farms once the TCs are down",
+            "15 three minutes into Castle",
+            "22 five minutes into Castle"
           ]
         },
         {
           "title": "Early upgrades",
           "lines": [
             "12:00 Double-Bit Axe",
-            "12:15 Horse Collar",
-            "Loom around reaching Castle",
-            "14:55 Bow Saw"
+            "12:20 Horse Collar",
+            "14:55 Bow Saw",
+            "17:20 Loom",
+            "19:20 Wheelbarrow",
+            "19:50 Heavy Plow, 20:20 Gold Mining"
           ]
         }
       ]
@@ -11257,16 +11287,20 @@
             "8:10 click Feudal (22 villagers)",
             "10:30 Feudal: click Castle at once",
             "No Feudal buildings needed",
-            "13:15 Castle: 2nd TC at once"
+            "13:15 Castle: 2nd TC at once",
+            "3rd TC 40 seconds later",
+            "16 wood, 21 food five minutes in"
           ]
         },
         {
           "title": "Farms",
           "lines": [
-            "1 at the Feudal click, 3 at the Castle click",
+            "1 at the Feudal click, 3 at Castle",
+            "4 on berries, then to farms",
             "About 5 on reaching Castle",
-            "Mass farms only after the second TC",
-            "12 three minutes into Castle, 19 at five"
+            "Mass farms once the TCs are down",
+            "12 three minutes into Castle",
+            "19 five minutes into Castle"
           ]
         },
         {
@@ -11274,8 +11308,10 @@
           "lines": [
             "11:10 Double-Bit Axe",
             "11:30 Horse Collar",
-            "13:50 Bow Saw",
-            "15:50 Wheelbarrow"
+            "13:55 Bow Saw",
+            "18:45 Wheelbarrow",
+            "19:15 Heavy Plow",
+            "21:10 Gold Mining"
           ]
         }
       ]
@@ -11294,25 +11330,31 @@
             "8:00 click Feudal (22 villagers)",
             "10:30 Feudal: market + blacksmith",
             "11:40 click Castle",
-            "14:25 Castle: 2nd TC at once"
+            "14:25 Castle: 2nd TC at once",
+            "3rd TC 20 seconds later",
+            "20:40 castle"
           ]
         },
         {
           "title": "Farms",
           "lines": [
-            "None before Feudal, 3 at the Castle click",
+            "None before Feudal, 3 at Castle click",
+            "4 on berries, then to farms",
             "About 5 on reaching Castle",
-            "Mass farms only after the second TC",
-            "13 three minutes into Castle, 22 at five"
+            "Mass farms once the TCs are down",
+            "13 three minutes into Castle",
+            "22 five minutes into Castle"
           ]
         },
         {
           "title": "Early upgrades",
           "lines": [
             "11:35 Double-Bit Axe",
-            "12:05 Horse Collar",
-            "Loom around reaching Castle",
-            "14:55 Bow Saw"
+            "12:10 Horse Collar",
+            "15:00 Bow Saw",
+            "17:00 Loom",
+            "20:00 Wheelbarrow",
+            "21:00 Fletching"
           ]
         }
       ]
@@ -11332,14 +11374,18 @@
             "11:15 click Feudal (22 villagers)",
             "13:40 Feudal: market + blacksmith",
             "14:55 click Castle",
-            "17:35 Castle: 2nd TC, 18:30 castle"
+            "17:35 Castle: 2nd TC at once",
+            "18:30 castle",
+            "3rd TC can wait 4 minutes"
           ]
         },
         {
           "title": "Food from boats",
           "lines": [
-            "No early farms: 12 boats by Feudal click",
-            "Castle click: 13 wood, 4 food, 3–4 gold",
+            "No early farms",
+            "12 boats, 1–2 docks by Feudal click",
+            "14 boats, 2 docks by Castle click",
+            "Then 13 wood, 4 food, 3–4 gold",
             "5 on stone on reaching Castle",
             "18 on wood five minutes in"
           ]
@@ -11348,9 +11394,11 @@
           "title": "Early upgrades",
           "lines": [
             "5:45 Loom",
+            "17:05 Gold Mining",
             "18:00 Double-Bit Axe",
-            "18:10 Fletching",
-            "19:10 Bow Saw"
+            "18:40 Fletching",
+            "19:10 Bow Saw",
+            "22:00 Bodkin Arrow"
           ]
         }
       ]

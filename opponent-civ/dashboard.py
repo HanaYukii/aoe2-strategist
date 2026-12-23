@@ -128,10 +128,11 @@ class Dashboard:
         self.reminder_bar = reminders = tk.Frame(detail, bg=SURFACE)
         reminders.pack(fill='x', padx=22, pady=(2, 6))
         self.reminders = []
-        self.opening_title = tk.Label(reminders, font=(self.font, 11), bg=SURFACE, fg=MUTED, anchor='w')
+        self.opening_fit = None
+        self.opening_title = tk.Label(reminders, font=(self.font, 13), bg=SURFACE, fg=MUTED, anchor='w')
         self.opening_title.grid(row=0, column=0, columnspan=3, sticky='ew', padx=10, pady=(4, 0))
         for column, artwork in enumerate(('hourglass', 'economy', 'barracks')):
-            title = tk.Label(reminders, image=icon(root, artwork, 24), compound='left', padx=6,
+            title = tk.Label(reminders, image=icon(root, artwork, 32), compound='left', padx=6,
                 font=(self.font, 14, 'bold'), bg=SURFACE, fg=(AMBER, ACCENT, BLUE)[column], anchor='w')
             body = tk.Label(reminders, font=(self.font, 14, 'bold'), bg=SURFACE, fg=FG, justify='left', anchor='nw')
             title.grid(row=1, column=column, sticky='ew', padx=10)
@@ -139,6 +140,7 @@ class Dashboard:
             body.bind('<Configure>', lambda e, label=body: label.configure(wraplength=max(80, e.width - 4)))
             self.reminders += [title, body]
             reminders.columnconfigure(column, weight=1, uniform='reminders')
+        reminders.bind('<Configure>', lambda e: self.fit_opening())
         meta_row = tk.Frame(detail, bg=PANEL)
         meta_row.pack(fill='x', padx=22, pady=(0, 12))
         self.map_shortcuts = tk.Frame(meta_row, bg=PANEL)
@@ -178,6 +180,26 @@ class Dashboard:
         for column, title, body in zip(card['columns'], self.reminders[::2], self.reminders[1::2]):
             title.configure(text=column['title'])
             body.configure(text='\n'.join(column['lines']))
+        self.opening_fit = None
+        self.fit_opening()
+
+    def fit_opening(self):
+        """Grow the opening card's text until its longest line fills a column or the card takes 40% of the window."""
+        room = (self.reminder_bar.winfo_width() // 3 - 28, self.root.winfo_height() * 2 // 5, self.font_size)
+        if room[0] < 100 or room == self.opening_fit:  # not laid out yet, or only the card's own height changed
+            return
+        self.opening_fit = room
+        lines = [label.cget('text').splitlines() for label in self.reminders[1::2]]
+        size = self.font_size + 1
+        while size < self.font_size + 16:
+            font = tkfont.Font(root=self.root, family=self.font, size=size + 1, weight='bold')
+            wide = max((font.measure(line) for column in lines for line in column), default=0)
+            tall = font.metrics('linespace') * (2 + max(map(len, lines), default=0)) + 24
+            if wide > room[0] or tall > room[1]:
+                break
+            size += 1
+        for label in self.reminders:
+            label.configure(font=(self.font, size, 'bold'))
 
     def toggle_sidebar(self):
         if self.sidebar.winfo_manager():
@@ -214,8 +236,7 @@ class Dashboard:
     def resize(self, delta):
         self.font_size = max(11, min(24, self.font_size + delta))
         self.library.resize(self.font_size)
-        for reminder in self.reminders:
-            reminder.configure(font=(self.font, self.font_size + 2, 'bold'))
+        self.fit_opening()
         for _, rating, _ in self.tabs:
             rating.configure(font=(self.font, self.font_size + 6, 'bold'))
         for text in [text for _, _, text in self.tabs] + self.counter_texts + [text for text, _ in self.team_sides]:
