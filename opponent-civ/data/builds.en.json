@@ -11221,19 +11221,19 @@
             ],
             [
               "After click",
-              "1 every 40 seconds"
+              "2 at once, 2 after the scouts"
             ],
             [
               "Castle Age",
-              "8"
+              "8, then wait for the 3rd TC"
             ],
             [
-              "2nd TC",
-              "Pause until it is down"
-            ],
-            [
-              "19:55",
+              "20:00",
               "20"
+            ],
+            [
+              "Pre-Imperial",
+              "About 35"
             ]
           ]
         },
@@ -11257,12 +11257,12 @@
               "Heavy Plow"
             ],
             [
-              "20:15",
-              "Loom and Wheelbarrow, no rush"
+              "15:30",
+              "With 3 scouts: Light Cavalry, Husbandry"
             ],
             [
-              "22:25",
-              "Gold Mining"
+              "Imp click",
+              "Cavalier first if going knights"
             ]
           ]
         }
@@ -11967,11 +11967,11 @@
         },
         {
           "title": "5 · After the click: scouts, Heavy Plow, 8 farms",
-          "body": "Queue scouts from about 12:50 as food allows; do not wait for Castle.\nAdd a farm about every 40 seconds and raise gold to 3."
+          "body": "Queue scouts from about 12:50 as food allows; do not wait for Castle.\nAdd 2 farms right after the click and 2 more once the scouts are queued; raise gold to 3."
         },
         {
           "title": "6 · About 14:55 in Castle: buildings before farms",
-          "body": "Monastery first, second TC about 40 seconds later with no new farms before it.\nThird TC 1–3 minutes in, never later than 4. Then about 3 farms a minute: 20 at five minutes.\nLeave stone alone until you see villagers coming or a castle going up, then send 5 or more at once."
+          "body": "Monastery first, second TC about 40 seconds later, third about 3 minutes in. Add 2–3 farms at most until then; the wood is for the TCs.\nFarms again once the third TC is placed: about 20 by 20:00, about 35 before clicking Imperial.\nLeave stone alone until you see villagers coming or a castle going up, then send 5 or more at once."
         }
       ],
       "sources": []
