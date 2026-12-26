@@ -128,22 +128,37 @@ class Dashboard:
         self.reminder_bar = reminders = tk.Frame(detail, bg=PANEL)
         reminders.pack(fill='x', padx=22, pady=(2, 8))
         self.opening_fit = None
-        self.opening_title = tk.Label(reminders, bg=PANEL, fg=FG, anchor='w')
-        self.opening_title.grid(row=0, column=0, columnspan=3, sticky='ew', pady=(0, 6))
-        self.opening_columns = []  # (heading, body, colour) of each small card
-        self.opening_cards, self.opening_rows = [], False
-        for column, (artwork, colour) in enumerate((('hourglass', AMBER), ('economy', ACCENT), ('barracks', BLUE))):
-            small = tk.Frame(reminders, bg=SURFACE)
-            small.grid(row=1, column=column, sticky='nsew', padx=(0 if column == 0 else 5, 0 if column == 2 else 5))
-            self.opening_cards.append(small)
-            heading = tk.Label(small, image=icon(root, artwork, 24), compound='left', padx=8, bg=SURFACE, fg=colour, anchor='w')
-            heading.pack(fill='x', padx=8, pady=(8, 6))
-            tk.Frame(small, bg='#344563', height=1).pack(fill='x', padx=16)
-            body = tk.Frame(small, bg=SURFACE)
-            body.pack(fill='both', expand=True, padx=16, pady=(6, 10))
-            body.columnconfigure(1, weight=1)
-            self.opening_columns.append((heading, body, colour))
-            reminders.columnconfigure(column, weight=1, uniform='reminders')
+        # One place, four pages: the opening, then the usual armies of each age. The wheel turns them, so the
+        # armies cost no height.
+        top = tk.Frame(reminders, bg=PANEL)
+        top.grid(row=0, column=0, sticky='ew', pady=(0, 6))
+        self.opening_title = tk.Label(top, bg=PANEL, fg=FG, anchor='w')
+        self.opening_title.pack(side='left', fill='x', expand=True)
+        self.stage_bar = tk.Frame(top, bg=PANEL)
+        self.stage_labels = []
+        self.stage, self.armies, self.wheel_turn = 0, [], 0
+        self.opening_columns, self.army_columns = [], []  # (heading, body, colour) of each small card
+        self.opening_cards, self.army_cards, self.opening_rows = [], [], False
+        reminders.columnconfigure(0, weight=1)
+        for cards, columns, looks in (
+                (self.opening_cards, self.opening_columns, (('hourglass', AMBER), ('economy', ACCENT), ('barracks', BLUE))),
+                (self.army_cards, self.army_columns, (('combat', AMBER), ('combat', BLUE)))):
+            row = tk.Frame(reminders, bg=PANEL)
+            row.grid(row=1, column=0, sticky='nsew')
+            row.rowconfigure(0, weight=1)
+            for column, (artwork, colour) in enumerate(looks):
+                row.columnconfigure(column, weight=1, uniform='cards')
+                small = tk.Frame(row, bg=SURFACE)
+                small.grid(row=0, column=column, sticky='nsew',
+                           padx=(0 if column == 0 else 5, 0 if column == len(looks) - 1 else 5))
+                cards.append(small)
+                heading = tk.Label(small, image=icon(root, artwork, 24), compound='left', padx=8, bg=SURFACE, fg=colour, anchor='w')
+                heading.pack(fill='x', padx=8, pady=(8, 6))
+                tk.Frame(small, bg='#344563', height=1).pack(fill='x', padx=16)
+                body = tk.Frame(small, bg=SURFACE)
+                body.pack(fill='both', expand=True, padx=16, pady=(6, 10))
+                body.columnconfigure(1, weight=1)
+                columns.append((heading, body, colour))
         reminders.bind('<Configure>', lambda e: self.fit_opening())
         meta_row = tk.Frame(detail, bg=PANEL)
         meta_row.pack(fill='x', padx=22, pady=(0, 12))
@@ -172,37 +187,82 @@ class Dashboard:
             threading.Thread(target=self.monitor, daemon=True).start()
         self.drain_timer = root.after(100, self.drain)
 
-    def show_opening(self, card, exact=True, map_label=''):
+    def show_opening(self, card, exact=True, map_label='', armies=()):
         """The default opening for this civilization and map, always in sight. A map without one says so
-        instead of borrowing numbers that do not belong to it."""
-        for small in self.opening_cards:
-            small.grid() if card else small.grid_remove()
-        self.opening_rows, self.opening_fit = bool(card), None
+        instead of borrowing numbers that do not belong to it. `armies` are the civilization's pages by age."""
         if card is None:
-            self.opening_title.configure(text=tr('「{0}」還沒有預設流程' ,f'{map_label}') if map_label else tr('選一場對局，這裡會顯示預設流程'))
-            self.fit_opening()
-            return
-        self.opening_title.configure(text=card['title'] if exact else tr('「{0}」先照{1}' ,f'{map_label}', f"{card['title']}"))
-        for column, (heading, body, colour) in zip(card['columns'], self.opening_columns):
+            title = tr('「{0}」還沒有預設流程' ,f'{map_label}') if map_label else tr('選一場對局，這裡會顯示預設流程')
+        else:
+            title = card['title'] if exact else tr('「{0}」先照{1}' ,f'{map_label}', f"{card['title']}")
+        self.armies = [{'title': title, 'columns': card['columns'] if card else []}, *armies]
+        for child in self.stage_bar.winfo_children():
+            child.destroy()
+        self.stage_labels = []
+        for n, name in enumerate([tr('開局'), *(page['age'] for page in armies)] if armies else []):
+            label = tk.Label(self.stage_bar, text=name, bg=PANEL, cursor='hand2', padx=10)
+            label.bind('<Button-1>', lambda e, n=n: self.show_stage(n))
+            label.pack(side='left')
+            self.stage_labels.append(label)
+        if armies:
+            self.stage_bar.pack(side='right')
+        else:
+            self.stage_bar.pack_forget()
+        self.show_stage(0)
+
+    def show_stage(self, n):
+        """Turn to one page: 0 is the opening, then one per age."""
+        self.stage = n = max(0, min(n, len(self.armies) - 1))
+        page = self.armies[n]
+        shown = (self.army_cards if n else self.opening_cards) if page['columns'] else []
+        columns = self.army_columns if n else self.opening_columns
+        for small in (*self.opening_cards, *self.army_cards):
+            small.grid() if small in shown else small.grid_remove()
+        for cards in (self.opening_cards, self.army_cards):
+            cards[0].master.grid() if cards is shown else cards[0].master.grid_remove()
+        self.opening_rows, self.opening_fit = bool(shown), None
+        self.opening_title.configure(text=page['title'])
+        for k, label in enumerate(self.stage_labels):
+            label.configure(fg=ACCENT if k == n else MUTED)
+        for column, (heading, body, colour) in zip(page['columns'], columns):
             heading.configure(text=column['title'])
             for child in body.winfo_children():
                 child.destroy()
             for row, (when, what) in enumerate(column['lines']):
                 tk.Label(body, text=when, bg=SURFACE, fg=colour, anchor='w').grid(row=row, column=0, sticky='nw', padx=(0, 14), pady=1)
                 tk.Label(body, text=what, bg=SURFACE, fg=FG, anchor='w', justify='left').grid(row=row, column=1, sticky='ew', pady=1)
+        self.bind_stage_wheel(self.reminder_bar)
         self.fit_opening()
 
+    def bind_stage_wheel(self, widget):
+        widget.bind('<MouseWheel>', lambda e: self.turn_stage(-e.delta))
+        widget.bind('<Button-4>', lambda e: self.turn_stage(-120))
+        widget.bind('<Button-5>', lambda e: self.turn_stage(120))
+        for child in widget.winfo_children():
+            self.bind_stage_wheel(child)
+
+    def turn_stage(self, delta):
+        """One wheel notch turns one page; a touchpad's small steps add up to a notch first."""
+        self.wheel_turn = self.wheel_turn + delta if self.wheel_turn * delta >= 0 else delta
+        if abs(self.wheel_turn) >= 120:
+            step, self.wheel_turn = (1 if self.wheel_turn > 0 else -1), 0
+            if 0 <= self.stage + step < len(self.armies):
+                self.show_stage(self.stage + step)
+        return 'break'
+
     def fit_opening(self):
-        """Let the opening cards' text grow a little with the window: 字級 is the floor, 字級 + 5 the ceiling."""
-        room = (self.reminder_bar.winfo_width() // 3 - 60, self.root.winfo_height() * 3 // 10, self.font_size)
+        """Let the cards' text grow a little with the window: 字級 is the floor, 字級 + 5 the ceiling."""
+        columns = self.army_columns if self.stage else self.opening_columns
+        room = (self.reminder_bar.winfo_width() // len(columns) - 60, self.root.winfo_height() * 3 // 10, self.font_size)
         if room == self.opening_fit:  # only the cards' own height changed
             return
         self.opening_fit = room
+        for label in self.stage_labels:
+            label.configure(font=(self.font, self.font_size, 'bold'))
         if not self.opening_rows:
             self.opening_title.configure(font=(self.display_font, self.font_size + 3, 'bold'))
             return
         rows = [[(body.grid_slaves(row, 0)[0], body.grid_slaves(row, 1)[0]) for row in range(body.grid_size()[1])]
-                for _, body, _ in self.opening_columns]
+                for _, body, _ in columns]
         for size in range(self.font_size + 5, self.font_size - 1, -1):
             strong = tkfont.Font(root=self.root, family=self.font, size=size, weight='bold')
             plain = tkfont.Font(root=self.root, family=self.font, size=size)
@@ -211,11 +271,15 @@ class Dashboard:
             if wide <= room[0] and (plain.metrics('linespace') + 2) * (2 + max(map(len, rows))) <= room[1]:
                 break
         self.opening_title.configure(font=(self.display_font, size + 3, 'bold'))
-        for (heading, _, _), key, column in zip(self.opening_columns, first, rows):
+        for (heading, _, _), key, column in zip(columns, first, rows):
             heading.configure(font=(self.font, size, 'bold'))
             for when, what in column:
                 when.configure(font=(self.font, size, 'bold'))
                 what.configure(font=(self.font, size), wraplength=max(80, room[0] - key))
+        if self.stage == 0:  # the armies keep the opening's height, so nothing below moves when the page turns
+            self.reminder_bar.rowconfigure(1, minsize=0)
+            self.root.update_idletasks()
+            self.reminder_bar.rowconfigure(1, minsize=max(small.winfo_reqheight() for small in self.opening_cards))
 
     def toggle_sidebar(self):
         if self.sidebar.winfo_manager():
