@@ -11869,40 +11869,41 @@
     },
     {
       "civ": "vietnamese",
+      "mode": "solo",
       "map_ids": [
         9,
         190,
         216
       ],
       "build_id": "hera-2026-10-01",
-      "title": "Vietnamese Arabia · Archers",
+      "title": "Vietnamese Arabia, 1v1 · One-range archers",
       "columns": [
         {
-          "title": "Timings",
+          "title": "Key timings",
           "lines": [
             [
               "7:00",
-              "Click Feudal (18 vils), 7:40 barracks"
+              "Click Feudal (19 vils), Barracks 7:30"
             ],
             [
-              "8:30",
-              "Mining camp, 9:35 range"
+              "8:40",
+              "Mining camp, first range 9:25"
             ],
             [
-              "10:30",
-              "First archer, never stop"
+              "10:25",
+              "First archer; keep making them and attack"
             ],
             [
-              "13:05",
+              "12:50",
               "Blacksmith"
             ],
             [
-              "41 vils",
-              "Click Castle: ~14 archers, 6 on gold"
+              "18:35",
+              "Click Castle (40 vils), ~10 archers, 6 on gold"
             ],
             [
-              "Castle Age",
-              "2nd TC in 30 s, then Crossbow"
+              "Castle",
+              "2nd TC within 45 s, 3rd TC at 2½ min"
             ]
           ]
         },
@@ -11911,27 +11912,27 @@
           "lines": [
             [
               "11:10",
-              "First farm, 1–2 at a time"
+              "1st farm, one or two at a time"
             ],
             [
               "12:15",
-              "Third farm"
+              "3rd farm"
             ],
             [
               "30 vils",
-              "6"
+              "6 farms"
             ],
             [
               "35 vils",
-              "11"
+              "11 farms"
             ],
             [
               "40 vils",
-              "16"
+              "15 farms"
             ],
             [
               "50 vils",
-              "23"
+              "20 farms"
             ]
           ]
         },
@@ -11939,28 +11940,127 @@
           "title": "Early upgrades",
           "lines": [
             [
-              "5:55",
+              "6:15",
               "Loom"
             ],
             [
-              "9:30",
+              "9:40",
               "Double-Bit Axe"
             ],
             [
-              "13:50",
+              "13:40",
               "Horse Collar"
             ],
             [
-              "15:10",
-              "Fletching"
+              "14:35",
+              "Fletching; before farms vs men-at-arms"
             ],
             [
-              "18:40",
+              "18:50",
               "Wheelbarrow"
             ],
             [
-              "Castle Age",
-              "Bodkin + Crossbow (23:30)"
+              "Castle",
+              "Bodkin + Crossbow (21:45)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "vietnamese",
+      "mode": "team",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "title": "Vietnamese Arabia, team flank · Two-range archers",
+      "columns": [
+        {
+          "title": "Key timings",
+          "lines": [
+            [
+              "6:50",
+              "Click Feudal (18 vils), mining camp 6:55"
+            ],
+            [
+              "8:00",
+              "Barracks"
+            ],
+            [
+              "9:15",
+              "First range, second at 9:40"
+            ],
+            [
+              "12:05",
+              "Blacksmith"
+            ],
+            [
+              "21:10",
+              "Click Castle (43 vils), ~30 archers, 8 on gold"
+            ],
+            [
+              "22:00",
+              "Third range, Crossbow on arrival"
+            ]
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            [
+              "12:45",
+              "1st farm; wood and gold come first"
+            ],
+            [
+              "13:40",
+              "3rd farm"
+            ],
+            [
+              "30 vils",
+              "4 farms"
+            ],
+            [
+              "35 vils",
+              "8 farms"
+            ],
+            [
+              "40 vils",
+              "12 farms"
+            ],
+            [
+              "50 vils",
+              "17 farms"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "5:50",
+              "Loom"
+            ],
+            [
+              "10:05",
+              "Double-Bit Axe"
+            ],
+            [
+              "13:55",
+              "Fletching"
+            ],
+            [
+              "20:00",
+              "Archer armor I, Wheelbarrow 20:25"
+            ],
+            [
+              "22:30",
+              "Gold Mining + Horse Collar"
+            ],
+            [
+              "Castle",
+              "Crossbow + Bodkin (24:00)"
             ]
           ]
         }
@@ -16432,6 +16532,7 @@
     },
     {
       "civ": "vietnamese",
+      "mode": "solo",
       "map_ids": [
         9,
         190,
@@ -16460,59 +16561,369 @@
       "pages": [
         {
           "age": "Feudal",
-          "title": "Vietnamese Arabia · Feudal Age armies",
+          "title": "Vietnamese Arabia, 1v1 · One range, by their opening",
           "columns": [
             {
-              "title": "Archers + scouts",
+              "title": "They open archers or skirmishers",
               "lines": [
                 [
                   "Games",
-                  "36 of 57, won 19"
+                  "25 of 44, won 15"
                 ],
                 [
-                  "Best when",
-                  "They go MAA or spears; vs archers add skirms"
+                  "Archers",
+                  "10 before Castle, first at 10:25"
                 ],
                 [
-                  "Trained",
-                  "18 archers, 5 scouts"
+                  "Add",
+                  "4 skirmishers only against many archers"
                 ],
                 [
                   "Upgrades",
-                  "Double-Bit Axe → Horse Collar → Fletching → archer armor I → Gold Mining"
+                  "Blacksmith 13:00 → Fletching 14:45"
                 ],
                 [
-                  "Villagers",
-                  "13 food, 10 wood, 4 gold"
+                  "Army",
+                  "Attack from 10:00, at their base after 14:00"
                 ],
                 [
-                  "Weak to",
-                  "Massed skirmishers, scouts on your archers"
+                  "Watch",
+                  "Many skirmishers: click Castle instead"
                 ]
               ]
             },
             {
-              "title": "Scouts + spears",
+              "title": "They upgrade men-at-arms early",
               "lines": [
                 [
                   "Games",
-                  "10 of 57, won 4"
+                  "11 of 44, won 8"
                 ],
                 [
-                  "Best when",
-                  "They open archers or skirmishers"
+                  "Archers",
+                  "10 before Castle, first at 10:15"
                 ],
                 [
-                  "Trained",
-                  "12 scouts, 3 spears"
+                  "Add",
+                  "Skirmishers only once they add archers"
                 ],
                 [
                   "Upgrades",
-                  "Double-Bit Axe → Horse Collar → Wheelbarrow → Bloodlines"
+                  "Blacksmith 11:45 → Fletching 14:10"
+                ],
+                [
+                  "Army",
+                  "Kite at home until 14:00, then attack"
+                ],
+                [
+                  "Watch",
+                  "Most add archers or skirmishers by 12:00"
+                ]
+              ]
+            },
+            {
+              "title": "They open scouts",
+              "lines": [
+                [
+                  "Games",
+                  "Only 2; other civs 39, won 16"
+                ],
+                [
+                  "Archers",
+                  "10 before Castle, first at 10:55"
+                ],
+                [
+                  "Add",
+                  "2–4 spearmen first (10:25), no scouts"
+                ],
+                [
+                  "Upgrades",
+                  "Blacksmith 13:30 → Fletching 16:00"
+                ],
+                [
+                  "Army",
+                  "Mostly at home 12:00–18:00"
+                ],
+                [
+                  "Watch",
+                  "Walled by 13:00, spearmen by the wood line"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Vietnamese Arabia, 1v1 · After one-range archers",
+          "columns": [
+            {
+              "title": "Stay on crossbows",
+              "lines": [
+                [
+                  "Games",
+                  "15 of 44, won 9"
+                ],
+                [
+                  "Best when",
+                  "Your archers lived: about 20 on arrival"
+                ],
+                [
+                  "Town Centers",
+                  "2nd TC at 45 s, 3rd TC at 2½ min"
+                ],
+                [
+                  "Trained",
+                  "20 more crossbows, 2nd range at 3½ min"
+                ],
+                [
+                  "Upgrades",
+                  "Bodkin + Crossbow → Bow Saw → Ballistics (23:50)"
                 ],
                 [
                   "Villagers",
-                  "16 food, 8 wood"
+                  "At 5 min: 25 food, 18 wood, 7 gold"
+                ]
+              ]
+            },
+            {
+              "title": "Switch to cavalry archers",
+              "lines": [
+                [
+                  "Games",
+                  "8 of 44, won 5 · few games"
+                ],
+                [
+                  "Best when",
+                  "Open map to hit and run"
+                ],
+                [
+                  "Town Centers",
+                  "2nd TC at 20 s, 3rd TC after 2 min"
+                ],
+                [
+                  "Trained",
+                  "37 cavalry archers, 4 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Bodkin → Bow Saw → Ballistics → Husbandry"
+                ],
+                [
+                  "Villagers",
+                  "At 5 min: 23 food, 18 wood, 12 gold"
+                ]
+              ]
+            },
+            {
+              "title": "Switch to skirmishers + mangonels",
+              "lines": [
+                [
+                  "Games",
+                  "7 of 44, won 6 · few games"
+                ],
+                [
+                  "Best when",
+                  "They mass archers or cavalry archers"
+                ],
+                [
+                  "Town Centers",
+                  "2nd TC at 1:45, University at 3 min"
+                ],
+                [
+                  "Trained",
+                  "25 skirmishers, 13 crossbows, 3 mangonels"
+                ],
+                [
+                  "Upgrades",
+                  "Bodkin + Crossbow → Bow Saw → Elite Skirmisher (26:45)"
+                ],
+                [
+                  "Villagers",
+                  "At 5 min: 23 food, 16 wood, 7 gold"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Vietnamese Arabia, 1v1 · Imperial Age armies (any opening)",
+          "columns": [
+            {
+              "title": "Battle Elephants + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "9 of 63, won 8 · few games"
+                ],
+                [
+                  "Best when",
+                  "You can afford a frontal push"
+                ],
+                [
+                  "Trained",
+                  "39 elephants, 5 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → cavalry armor II → Elite Battle Elephant"
+                ],
+                [
+                  "Villagers",
+                  "53 food, 47 wood, 30 gold, 10 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and monks; clear their ranged units"
+                ]
+              ]
+            },
+            {
+              "title": "Light Cavalry + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "12 of 63, won 8"
+                ],
+                [
+                  "Best when",
+                  "Short on gold; to hit siege, monks and villagers"
+                ],
+                [
+                  "Trained",
+                  "91 Light Cavalry, 4 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → cavalry armor III → Iron Casting"
+                ],
+                [
+                  "Villagers",
+                  "52 food, 40 wood, 28 gold, 15 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and camels"
+                ]
+              ]
+            },
+            {
+              "title": "Imperial Skirmishers + cannons + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "10 of 63, won 6"
+                ],
+                [
+                  "Best when",
+                  "They have archers or cavalry archers, or you lack gold"
+                ],
+                [
+                  "Trained",
+                  "57 Imperial Skirmishers, 3 cannons, 3 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → Imperial Skirmisher → archer armor III"
+                ],
+                [
+                  "Villagers",
+                  "44 food, 52 wood, 12 gold, 14 stone"
+                ],
+                [
+                  "Weak to",
+                  "Cavalry and onagers"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "vietnamese",
+      "mode": "team",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "similar_ids": [
+        26,
+        27,
+        42,
+        71,
+        73,
+        75,
+        84,
+        103,
+        150,
+        157,
+        161,
+        163,
+        167,
+        170,
+        177,
+        188,
+        192
+      ],
+      "map": "Arabia",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Vietnamese Arabia, team games · Feudal Age armies",
+          "columns": [
+            {
+              "title": "Flank: archers",
+              "lines": [
+                [
+                  "Games",
+                  "30 of 32, won 15"
+                ],
+                [
+                  "Best when",
+                  "On the flank: never stop, pressure their flank"
+                ],
+                [
+                  "Trained",
+                  "36 archers"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Fletching → archer armor I → Gold Mining"
+                ],
+                [
+                  "Villagers",
+                  "12 food, 9 wood, 6 gold"
+                ],
+                [
+                  "Weak to",
+                  "Massed skirmishers; call your pocket when their scouts come"
+                ]
+              ]
+            },
+            {
+              "title": "Pocket: scouts",
+              "lines": [
+                [
+                  "Games",
+                  "13 of 14, won 4"
+                ],
+                [
+                  "Best when",
+                  "If you are the pocket"
+                ],
+                [
+                  "Trained",
+                  "22 scouts"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → cavalry armor I → Wheelbarrow → Bloodlines"
+                ],
+                [
+                  "Villagers",
+                  "16 food, 10 wood"
                 ],
                 [
                   "Weak to",
@@ -16524,30 +16935,30 @@
         },
         {
           "age": "Castle",
-          "title": "Vietnamese Arabia · Castle Age armies",
+          "title": "Vietnamese Arabia, team flank · Castle Age armies",
           "columns": [
             {
-              "title": "Crossbows + mangonels",
+              "title": "Crossbows, Town Center at once",
               "lines": [
                 [
                   "Games",
-                  "13 of 49, won 8"
+                  "14 of 31, won 9"
                 ],
                 [
                   "Best when",
-                  "You already have archers from Feudal"
+                  "They are not pushing you: pressure and boom"
                 ],
                 [
                   "Trained",
-                  "26 crossbows, 2 mangonels"
+                  "36 archers on arrival, 45 after 5 min; 3 ranges"
                 ],
                 [
                   "Upgrades",
-                  "Crossbow + Bodkin → Bow Saw → Ballistics → Wheelbarrow"
+                  "Crossbow + Bodkin → Ballistics → Bow Saw"
                 ],
                 [
                   "Villagers",
-                  "22 food, 19 wood, 7 gold"
+                  "20 food, 18 wood, 8 gold"
                 ],
                 [
                   "Weak to",
@@ -16556,60 +16967,31 @@
               ]
             },
             {
-              "title": "Cavalry archers + mangonels + monks",
+              "title": "Crossbows, one Town Center",
               "lines": [
                 [
                   "Games",
-                  "15 of 49, won 5"
+                  "12 of 31, won 6"
                 ],
                 [
                   "Best when",
-                  "Open ground to hit and run; vs infantry"
+                  "Their flank is about to fall: finish it"
                 ],
                 [
                   "Trained",
-                  "43 cavalry archers, 5 mangonels, 2 monks"
+                  "34 archers on arrival, 53 after 5 min; 3 ranges"
                 ],
                 [
                   "Upgrades",
-                  "Bodkin → Bow Saw → Bloodlines → Husbandry → Ballistics"
+                  "Crossbow + Bodkin → Ballistics, TC only after 6½ min"
                 ],
                 [
                   "Villagers",
-                  "19 food, 19 wood, 10 gold"
+                  "16 food, 19 wood, 10 gold"
                 ],
                 [
                   "Weak to",
-                  "Massed Elite Skirmishers and camels"
-                ]
-              ]
-            },
-            {
-              "title": "Knights + skirmishers",
-              "lines": [
-                [
-                  "Games",
-                  "8 of 49, won 6 · few games"
-                ],
-                [
-                  "Best when",
-                  "They have crossbows or mangonels, or to raid"
-                ],
-                [
-                  "Trained",
-                  "22 knights, 11 skirmishers"
-                ],
-                [
-                  "Upgrades",
-                  "Bodkin → Bow Saw → Husbandry → cavalry armor II"
-                ],
-                [
-                  "Villagers",
-                  "26 food, 12 wood, 10 gold"
-                ],
-                [
-                  "Weak to",
-                  "Pikes, camels and monks"
+                  "No kill means falling behind"
                 ]
               ]
             }
@@ -16617,14 +16999,43 @@
         },
         {
           "age": "Imperial",
-          "title": "Vietnamese Arabia · Imperial Age armies",
+          "title": "Vietnamese Arabia, team games · Imperial Age armies (2v2 included)",
           "columns": [
             {
-              "title": "Battle Elephants + light cav + trebuchets",
+              "title": "Rattans + trebuchets",
               "lines": [
                 [
                   "Games",
-                  "5 of 25, won 4 · few games"
+                  "4 of 13, won 3 · few games"
+                ],
+                [
+                  "Best when",
+                  "You have crossbows; they have archers"
+                ],
+                [
+                  "Trained",
+                  "35 Rattans, 2 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → archer armor III → Elite Rattan Archer"
+                ],
+                [
+                  "Villagers",
+                  "58 food, 39 wood, 22 gold, 17 stone"
+                ],
+                [
+                  "Weak to",
+                  "Massed cavalry: your pocket or halbs in front"
+                ]
+              ]
+            },
+            {
+              "title": "Battle Elephants",
+              "lines": [
+                [
+                  "Games",
+                  "3 of 13, won 1 · few games"
                 ],
                 [
                   "Best when",
@@ -16632,77 +17043,19 @@
                 ],
                 [
                   "Trained",
-                  "33 Battle Elephants, 85 light cav, 4 trebuchets"
+                  "41 elephants"
                 ],
                 [
                   "Upgrades",
-                  "Chemistry → Bracer → Iron Casting → cavalry armor II → Elite Battle Elephant"
+                  "cavalry armor III → Two-Man Saw → Elite Battle Elephant"
                 ],
                 [
                   "Villagers",
-                  "49 food, 47 wood, 33 gold, 10 stone"
+                  "44 food, 33 wood, 35 gold, 12 stone"
                 ],
                 [
                   "Weak to",
-                  "Halbs and monks: ranged units kill them first"
-                ]
-              ]
-            },
-            {
-              "title": "Imperial Skirmishers + bombard cannons + trebuchets",
-              "lines": [
-                [
-                  "Games",
-                  "6 of 25, won 3 · few games"
-                ],
-                [
-                  "Best when",
-                  "They have archers, or you are low on gold"
-                ],
-                [
-                  "Trained",
-                  "72 Imperial Skirmishers, 3 bombard cannons, 3 trebuchets"
-                ],
-                [
-                  "Upgrades",
-                  "Bracer → Chemistry → Imperial Skirmisher → archer armor III"
-                ],
-                [
-                  "Villagers",
-                  "46 food, 58 wood, 12 gold, 16 stone"
-                ],
-                [
-                  "Weak to",
-                  "Cavalry and onagers"
-                ]
-              ]
-            },
-            {
-              "title": "Light cav + Rattans + trebuchets",
-              "lines": [
-                [
-                  "Games",
-                  "6 of 25, won 2 · few games"
-                ],
-                [
-                  "Best when",
-                  "Low on gold; hit siege, monks and stray villagers"
-                ],
-                [
-                  "Trained",
-                  "98 light cav, 73 Rattans, 4 trebuchets"
-                ],
-                [
-                  "Upgrades",
-                  "Bracer → Chemistry → cavalry armor III → Iron Casting"
-                ],
-                [
-                  "Villagers",
-                  "48 food, 43 wood, 25 gold, 15 stone"
-                ],
-                [
-                  "Weak to",
-                  "Halberdiers and camels"
+                  "Halberdiers and monks"
                 ]
               ]
             }
