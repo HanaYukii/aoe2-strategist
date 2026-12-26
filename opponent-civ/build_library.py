@@ -17,7 +17,21 @@ def key(value):
     return re.sub(r'[^a-z]', '', value.lower())
 
 
-def map_kind(label):
+# What the game's own maps play like, by the id in the recording. Maps left out suit no guide in the library.
+MAP_KINDS = {
+    **dict.fromkeys((9, 26, 27, 42, 71, 73, 74, 75, 84, 103, 150, 157, 161, 163, 167, 170, 177, 188, 190, 192, 216), 'open'),
+    **dict.fromkeys((12, 29, 72, 154, 169, 189, 191, 195, 196, 206), 'closed'),
+    **dict.fromkeys((10, 11, 19, 20, 23, 97, 98, 140, 165), 'water'),
+    16: 'fortress',
+}
+# Guides written for one map only.
+ONE_MAP = {'black-forest-fish-boom': (12, 196), 'lithuanians-four-lakes-fast-castle': (140,), 'burgundians-arena-relics': (29, 195)}
+
+
+def map_kind(label, map_id=None):
+    """The kind of map: by its id when the game's own map was played, by its name for a custom script."""
+    if map_id is not None and map_id >= 0:
+        return MAP_KINDS.get(map_id)
     label = label.lower()
     # Map names as each game language spells them: Hideout is 藏身之處／藏身之处, Fortress 要塞／堡垒.
     if any(s in label for s in ('競技場', '竞技场', 'arena', '黑森林', 'black forest', '避難所', '藏身之處', '藏身之处', 'hideout')):
@@ -117,10 +131,10 @@ def read_catalog(data_path=None, *, lang=None):
                 if not isinstance(source.get('title'), str) or urlparse(source.get('url', '')).scheme != 'https':
                     raise ValueError('invalid reference source')
         for card in data.get('opening_cards', []):
-            if (not all(isinstance(card.get(k), str) and card[k] for k in ('civ', 'title')) or len(card['columns']) != 3
+            if (not isinstance(card.get('civ'), str) or not isinstance(card.get('title'), str) or not card['title'] or len(card['columns']) != 3
                     or not all(column['title'] and column['lines'] and all(len(line) == 2 and all(isinstance(part, str) and part for part in line) for line in column['lines'])
                                for column in card['columns'])
-                    or not all(isinstance(name, str) and name for name in card.get('maps', []))):
+                    or not card['map_ids'] or not all(type(i) is int for i in card['map_ids'] + card.get('similar_ids', []))):
                 raise ValueError('invalid opening card')
         return data
     except (OSError, ValueError, AttributeError, KeyError, TypeError) as exc:
@@ -236,17 +250,39 @@ def sheets_for(sheets, civ_key='', build=None, map_label='', *, map_note_id=None
     return sorted(own, key=lambda s: not linked(s)) + [s for s in sheets if not s['civ'] and on_map(s)]
 
 
-def opening_for(builds, map_label=''):
-    """Prefer Burgundian relic control on Arena, otherwise use the first matching build.
+def opening_card(cards, civ_key='', map_id=None):
+    """(card, exact): the civilization's own opening on this map, else the map's default for everyone, else the
+    default of a map that plays alike (exact is False). Never another civilization's card or one for another
+    kind of map: (None, False) when nothing fits."""
+    if map_id is None:
+        return None, False
+    civ = key(civ_key)
+    for owner in filter(None, (civ, '*')):
+        for card in cards:
+            if (key(card['civ']) or '*') == owner and map_id in card['map_ids']:
+                return card, True
+    return next((c for c in cards if not c['civ'] and map_id in c.get('similar_ids', [])), None), False
 
+
+def opening_for(builds, map_label='', map_id=None, *, everything=(), first=None):
+    """The build to open for a match, or None when no guide suits the map.
+
+    `builds` are the recommended ones in order; `first` is the id the opening card goes with. When the recommended
+    list has nothing for this kind of map, `everything` playable is searched, a civilization's own builds first.
     Explicit per-match picks are handled by the caller before this fallback.
     """
-    kind = map_kind(map_label)
-    if any(word in map_label.casefold() for word in ('arena', '競技場', '竞技场')):
-        relics = next((b for b in builds if b.id == 'burgundians-arena-relics'), None)
-        if relics is not None:
-            return relics
-    return next((b for b in builds if b.map_type == kind), builds[0] if builds else None)
+    kind = map_kind(map_label, map_id)
+    arena = map_id in ONE_MAP['burgundians-arena-relics'] if map_id is not None else any(
+        word in map_label.casefold() for word in ('arena', '競技場', '竞技场'))
+    named = first or ('burgundians-arena-relics' if arena else None)
+    found = next((b for b in (*builds, *everything) if b.id == named), None)
+    if found is not None:
+        return found
+
+    def suits(build):
+        return kind is not None and build.map_type == kind and (build.id not in ONE_MAP or map_id in ONE_MAP[build.id])
+    spare = sorted((b for b in everything if not b.advanced), key=lambda b: not b.civs)
+    return next((b for b in (*builds, *spare) if suits(b)), None)
 
 
 class LibraryState:

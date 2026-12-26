@@ -131,9 +131,11 @@ class Dashboard:
         self.opening_title = tk.Label(reminders, bg=PANEL, fg=FG, anchor='w')
         self.opening_title.grid(row=0, column=0, columnspan=3, sticky='ew', pady=(0, 6))
         self.opening_columns = []  # (heading, body, colour) of each small card
+        self.opening_cards, self.opening_rows = [], False
         for column, (artwork, colour) in enumerate((('hourglass', AMBER), ('economy', ACCENT), ('barracks', BLUE))):
             small = tk.Frame(reminders, bg=SURFACE)
             small.grid(row=1, column=column, sticky='nsew', padx=(0 if column == 0 else 5, 0 if column == 2 else 5))
+            self.opening_cards.append(small)
             heading = tk.Label(small, image=icon(root, artwork, 24), compound='left', padx=8, bg=SURFACE, fg=colour, anchor='w')
             heading.pack(fill='x', padx=8, pady=(8, 6))
             tk.Frame(small, bg='#344563', height=1).pack(fill='x', padx=16)
@@ -170,15 +172,17 @@ class Dashboard:
             threading.Thread(target=self.monitor, daemon=True).start()
         self.drain_timer = root.after(100, self.drain)
 
-    def show_opening(self, cards, civ_key='', map_label=''):
-        """The default opening of the player's civilization, always in sight; the first card stands in for the rest."""
-        own = [c for c in cards if c['civ'] == civ_key]
-        here = [c for c in own if any(name.casefold() in map_label.casefold() for name in c.get('maps', []))]
-        card = next(iter(here or own or cards), None)
+    def show_opening(self, card, exact=True, map_label=''):
+        """The default opening for this civilization and map, always in sight. A map without one says so
+        instead of borrowing numbers that do not belong to it."""
+        for small in self.opening_cards:
+            small.grid() if card else small.grid_remove()
+        self.opening_rows, self.opening_fit = bool(card), None
         if card is None:
-            self.reminder_bar.pack_forget()
+            self.opening_title.configure(text=tr('「{0}」還沒有預設流程' ,f'{map_label}') if map_label else tr('選一場對局，這裡會顯示預設流程'))
+            self.fit_opening()
             return
-        self.opening_title.configure(text=card['title'])
+        self.opening_title.configure(text=card['title'] if exact else tr('「{0}」先照{1}' ,f'{map_label}', f"{card['title']}"))
         for column, (heading, body, colour) in zip(card['columns'], self.opening_columns):
             heading.configure(text=column['title'])
             for child in body.winfo_children():
@@ -186,7 +190,6 @@ class Dashboard:
             for row, (when, what) in enumerate(column['lines']):
                 tk.Label(body, text=when, bg=SURFACE, fg=colour, anchor='w').grid(row=row, column=0, sticky='nw', padx=(0, 14), pady=1)
                 tk.Label(body, text=what, bg=SURFACE, fg=FG, anchor='w', justify='left').grid(row=row, column=1, sticky='ew', pady=1)
-        self.opening_fit = None
         self.fit_opening()
 
     def fit_opening(self):
@@ -195,6 +198,9 @@ class Dashboard:
         if room == self.opening_fit:  # only the cards' own height changed
             return
         self.opening_fit = room
+        if not self.opening_rows:
+            self.opening_title.configure(font=(self.display_font, self.font_size + 3, 'bold'))
+            return
         rows = [[(body.grid_slaves(row, 0)[0], body.grid_slaves(row, 1)[0]) for row in range(body.grid_size()[1])]
                 for _, body, _ in self.opening_columns]
         for size in range(self.font_size + 5, self.font_size - 1, -1):

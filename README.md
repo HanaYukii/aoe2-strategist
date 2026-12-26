@@ -42,7 +42,7 @@ The window prefers a secondary display and remembers its position. You can keep 
 - **Arena defense guides** for castle drops and tower rushes, plus a Burgundian economy reference.
 - **Naval quick reference** for ship counters, dock defense and upgrade priorities. Open it from the match header on supported water maps or from the build library.
 - **28 map guides** covering unusual starts, food sources, fishing, defensive adjustments and team-game coordination.
-- **Default opening card** on every page, matched to your civilization: key timings, farm rules and early upgrades. Civilizations without their own show the men-at-arms opening.
+- **Default opening card** on every page, matched to your civilization and map: key timings, farm rules and early upgrades. Without a card of its own, a civilization gets the map's default, taken from the most common opening of strong players there. A map without data says so.
 
 Counts and timings are practical starting points, not mandatory thresholds. Adapt to scouting, pressure and your economy.
 

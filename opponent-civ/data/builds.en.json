@@ -11084,6 +11084,12 @@
   "opening_cards": [
     {
       "civ": "romans",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "build_id": "hera-2026-10-33",
       "title": "Romans · MAA",
       "columns": [
         {
@@ -11177,6 +11183,11 @@
     },
     {
       "civ": "burgundians",
+      "map_ids": [
+        29,
+        195
+      ],
+      "build_id": "burgundians-arena-relics",
       "title": "Burgundians Arena · 26+2 scouts",
       "columns": [
         {
@@ -11270,6 +11281,12 @@
     },
     {
       "civ": "chinese",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "build_id": "hera-2026-10-02",
       "title": "Chinese · Scouts",
       "columns": [
         {
@@ -11363,6 +11380,11 @@
     },
     {
       "civ": "spanish",
+      "map_ids": [
+        29,
+        195
+      ],
+      "build_id": "hera-2026-10-15",
       "title": "Spanish Arena · FC castle",
       "columns": [
         {
@@ -11456,6 +11478,11 @@
     },
     {
       "civ": "vietnamese",
+      "map_ids": [
+        29,
+        195
+      ],
+      "build_id": "hera-2026-10-15",
       "title": "Vietnamese Arena · FC 2 TC",
       "columns": [
         {
@@ -11549,6 +11576,11 @@
     },
     {
       "civ": "khmer",
+      "map_ids": [
+        29,
+        195
+      ],
+      "build_id": "hera-2026-10-15",
       "title": "Khmer Arena · FC 2 TC",
       "columns": [
         {
@@ -11642,10 +11674,11 @@
     },
     {
       "civ": "italians",
-      "maps": [
-        "競技場",
-        "arena"
+      "map_ids": [
+        29,
+        195
       ],
+      "build_id": "hera-2026-10-15",
       "title": "Italians Arena · FC 2 TC",
       "columns": [
         {
@@ -11739,10 +11772,9 @@
     },
     {
       "civ": "italians",
-      "maps": [
-        "游牧",
-        "遊牧",
-        "nomad"
+      "map_ids": [
+        33,
+        193
       ],
       "title": "Italians Nomad · FC",
       "columns": [
@@ -11834,6 +11866,1588 @@
           ]
         }
       ]
+    },
+    {
+      "civ": "vietnamese",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "build_id": "hera-2026-10-01",
+      "title": "Vietnamese Arabia · Archers",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "7:00",
+              "Click Feudal (18 vils), 7:40 barracks"
+            ],
+            [
+              "8:30",
+              "Mining camp, 9:35 range"
+            ],
+            [
+              "10:30",
+              "First archer, never stop"
+            ],
+            [
+              "13:05",
+              "Blacksmith"
+            ],
+            [
+              "41 vils",
+              "Click Castle: ~14 archers, 6 on gold"
+            ],
+            [
+              "Castle Age",
+              "2nd TC in 30 s, then Crossbow"
+            ]
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            [
+              "11:10",
+              "First farm, 1–2 at a time"
+            ],
+            [
+              "12:15",
+              "Third farm"
+            ],
+            [
+              "30 vils",
+              "6"
+            ],
+            [
+              "35 vils",
+              "11"
+            ],
+            [
+              "40 vils",
+              "16"
+            ],
+            [
+              "50 vils",
+              "23"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "5:55",
+              "Loom"
+            ],
+            [
+              "9:30",
+              "Double-Bit Axe"
+            ],
+            [
+              "13:50",
+              "Horse Collar"
+            ],
+            [
+              "15:10",
+              "Fletching"
+            ],
+            [
+              "18:40",
+              "Wheelbarrow"
+            ],
+            [
+              "Castle Age",
+              "Bodkin + Crossbow (23:30)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "khmer",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "build_id": "hera-2026-10-02",
+      "title": "Khmer Arabia · Scouts",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "6:20",
+              "Click Feudal (17 villagers)"
+            ],
+            [
+              "8:40",
+              "Stable, no barracks needed"
+            ],
+            [
+              "9:35",
+              "First scout, 11 by the Castle click"
+            ],
+            [
+              "14:20",
+              "Mining camp, 15:10 blacksmith"
+            ],
+            [
+              "18:45",
+              "2nd stable, click Castle at 40"
+            ],
+            [
+              "Castle Age",
+              "Knights, 2nd TC within a minute"
+            ]
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            [
+              "9:30",
+              "First farm, earlier than others"
+            ],
+            [
+              "10:10",
+              "Third farm"
+            ],
+            [
+              "25 vils",
+              "6"
+            ],
+            [
+              "30 vils",
+              "10"
+            ],
+            [
+              "35 vils",
+              "15"
+            ],
+            [
+              "40 vils",
+              "17"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "5:50",
+              "Loom"
+            ],
+            [
+              "8:45",
+              "Double-Bit Axe"
+            ],
+            [
+              "9:10",
+              "Horse Collar"
+            ],
+            [
+              "17:20",
+              "Scale Barding"
+            ],
+            [
+              "18:10",
+              "Bloodlines + Forging"
+            ],
+            [
+              "22:00",
+              "Bow Saw + Gold Mining"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "similar_ids": [
+        26,
+        27,
+        42,
+        71,
+        73,
+        75,
+        84,
+        103,
+        150,
+        157,
+        161,
+        163,
+        167,
+        170,
+        177,
+        188,
+        192
+      ],
+      "build_id": "hera-2026-10-01",
+      "title": "Arabia · Archers",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "6:50",
+              "Click Feudal (19 vils), barracks"
+            ],
+            [
+              "8:30",
+              "Mining camp, 9:50 range"
+            ],
+            [
+              "11:00",
+              "First archer, never stop"
+            ],
+            [
+              "13:20",
+              "Blacksmith"
+            ],
+            [
+              "41 vils",
+              "Click Castle: ~11 archers, 7 on gold"
+            ],
+            [
+              "Castle Age",
+              "2nd TC after 30 seconds"
+            ]
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            [
+              "11:05",
+              "First farm, 1–2 at a time"
+            ],
+            [
+              "11:50",
+              "Third farm"
+            ],
+            [
+              "30 vils",
+              "7"
+            ],
+            [
+              "35 vils",
+              "11"
+            ],
+            [
+              "40 vils",
+              "14"
+            ],
+            [
+              "50 vils",
+              "19"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "5:55",
+              "Loom"
+            ],
+            [
+              "9:45",
+              "Double-Bit Axe"
+            ],
+            [
+              "15:00",
+              "Fletching"
+            ],
+            [
+              "18:50",
+              "Horse Collar"
+            ],
+            [
+              "Castle Age",
+              "Crossbow + Bodkin Arrow"
+            ],
+            [
+              "23:35",
+              "Bow Saw, then Wheelbarrow"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "",
+      "map_ids": [
+        29,
+        195
+      ],
+      "similar_ids": [
+        189,
+        191
+      ],
+      "build_id": "hera-2026-10-15",
+      "title": "Arena · FC 2 TC",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "8:10",
+              "Click Feudal (22 villagers)"
+            ],
+            [
+              "11:00",
+              "Blacksmith + market"
+            ],
+            [
+              "11:45",
+              "Click Castle (25 villagers)"
+            ],
+            [
+              "14:25",
+              "Castle Age, 2nd TC at once"
+            ],
+            [
+              "14:45",
+              "3rd TC"
+            ],
+            [
+              "25:00",
+              "Click Imperial (95 villagers)"
+            ]
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            [
+              "Feudal click",
+              "2"
+            ],
+            [
+              "Berries",
+              "4 villagers, then farms"
+            ],
+            [
+              "Castle click",
+              "3"
+            ],
+            [
+              "Castle Age",
+              "about 5, more once TCs are down"
+            ],
+            [
+              "+3 min",
+              "15"
+            ],
+            [
+              "+5 min",
+              "23"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "11:40",
+              "Double-Bit Axe"
+            ],
+            [
+              "12:10",
+              "Horse Collar"
+            ],
+            [
+              "15:00",
+              "Bow Saw"
+            ],
+            [
+              "19:35",
+              "Wheelbarrow"
+            ],
+            [
+              "20:45",
+              "Heavy Plow"
+            ],
+            [
+              "21:20",
+              "Loom"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "",
+      "map_ids": [
+        16
+      ],
+      "build_id": "hera-2026-10-18",
+      "title": "Fortress · FC 2 TC",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "5:05",
+              "Click Feudal (21 villagers)"
+            ],
+            [
+              "7:40",
+              "Blacksmith + market"
+            ],
+            [
+              "8:25",
+              "Click Castle (24 villagers)"
+            ],
+            [
+              "11:05",
+              "Castle Age, 2nd TC at once"
+            ],
+            [
+              "11:30",
+              "3rd TC"
+            ],
+            [
+              "14:35",
+              "Monastery"
+            ]
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            [
+              "Feudal click",
+              "3"
+            ],
+            [
+              "Berries",
+              "4–5 villagers, then farms"
+            ],
+            [
+              "Castle click",
+              "still 3"
+            ],
+            [
+              "Castle Age",
+              "about 4, more once TCs are down"
+            ],
+            [
+              "+3 min",
+              "13"
+            ],
+            [
+              "+5 min",
+              "23"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "8:40",
+              "Double-Bit Axe"
+            ],
+            [
+              "8:55",
+              "Horse Collar"
+            ],
+            [
+              "11:30",
+              "Bow Saw"
+            ],
+            [
+              "13:30",
+              "Heavy Plow"
+            ],
+            [
+              "16:35",
+              "Wheelbarrow"
+            ],
+            [
+              "18:40",
+              "Loom + Gold Mining"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "",
+      "map_ids": [
+        12,
+        196
+      ],
+      "similar_ids": [
+        206
+      ],
+      "build_id": "black-forest-fish-boom",
+      "title": "Black Forest · FC 2 TC",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "9:10",
+              "Click Feudal (24 villagers)"
+            ],
+            [
+              "11:50",
+              "Blacksmith + market"
+            ],
+            [
+              "12:40",
+              "Click Castle (27 villagers)"
+            ],
+            [
+              "15:20",
+              "Castle Age, 2nd TC at once"
+            ],
+            [
+              "16:45",
+              "3rd TC"
+            ],
+            [
+              "26:15",
+              "Click Imperial (94 villagers)"
+            ]
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            [
+              "Castle click",
+              "none yet"
+            ],
+            [
+              "Berries",
+              "4 villagers, then farms"
+            ],
+            [
+              "14:30",
+              "First farm"
+            ],
+            [
+              "Castle Age",
+              "about 2, more once TCs are down"
+            ],
+            [
+              "+3 min",
+              "9"
+            ],
+            [
+              "+5 min",
+              "20"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "7:05",
+              "Loom"
+            ],
+            [
+              "13:25",
+              "Double-Bit Axe"
+            ],
+            [
+              "14:55",
+              "Horse Collar"
+            ],
+            [
+              "16:30",
+              "Bow Saw"
+            ],
+            [
+              "20:10",
+              "Wheelbarrow"
+            ],
+            [
+              "24:00",
+              "Gold Mining"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "",
+      "map_ids": [
+        33,
+        193
+      ],
+      "title": "Nomad · FC 2 TC",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "1:00",
+              "Dock right after the TC"
+            ],
+            [
+              "10:25",
+              "2nd dock, mining camp"
+            ],
+            [
+              "10:50",
+              "Click Feudal (21 villagers)"
+            ],
+            [
+              "14:30",
+              "Blacksmith, 16:10 market"
+            ],
+            [
+              "16:40",
+              "Click Castle (29 villagers)"
+            ],
+            [
+              "19:20",
+              "Castle Age, 2nd TC within a minute"
+            ]
+          ]
+        },
+        {
+          "title": "Food from boats",
+          "lines": [
+            [
+              "Feudal click",
+              "9 boats, no farms"
+            ],
+            [
+              "Castle click",
+              "11 boats, 16 on wood"
+            ],
+            [
+              "Castle Age",
+              "12 boats, 17 on wood"
+            ],
+            [
+              "+3 min",
+              "20 on wood"
+            ],
+            [
+              "23:20",
+              "First farm"
+            ],
+            [
+              "27:10",
+              "15 farms"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "5:25",
+              "Loom"
+            ],
+            [
+              "14:35",
+              "Double-Bit Axe"
+            ],
+            [
+              "21:00",
+              "Bow Saw"
+            ],
+            [
+              "22:50",
+              "Fletching"
+            ],
+            [
+              "24:40",
+              "Horse Collar + Gold Mining"
+            ],
+            [
+              "24:55",
+              "Wheelbarrow"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "",
+      "map_ids": [
+        77
+      ],
+      "title": "MegaRandom · FC 2 TC",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "4:15",
+              "Dock if there is water"
+            ],
+            [
+              "9:10",
+              "Click Feudal (24 villagers)"
+            ],
+            [
+              "12:00",
+              "Blacksmith, 12:50 market"
+            ],
+            [
+              "13:05",
+              "Click Castle (27 villagers)"
+            ],
+            [
+              "15:50",
+              "Castle Age, 2nd TC at once"
+            ],
+            [
+              "18:40",
+              "3rd TC"
+            ]
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            [
+              "Feudal click",
+              "4 fishing boats, no farms"
+            ],
+            [
+              "Castle click",
+              "5 boats, still none"
+            ],
+            [
+              "19:00",
+              "First farm"
+            ],
+            [
+              "+5 min",
+              "7"
+            ],
+            [
+              "+8 min",
+              "18"
+            ],
+            [
+              "Wood",
+              "12 at the Castle click, 13 on arrival"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "7:50",
+              "Loom"
+            ],
+            [
+              "13:10",
+              "Double-Bit Axe"
+            ],
+            [
+              "16:50",
+              "Horse Collar"
+            ],
+            [
+              "18:05",
+              "Bow Saw"
+            ],
+            [
+              "23:45",
+              "Wheelbarrow"
+            ],
+            [
+              "25:10",
+              "Fletching"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "",
+      "map_ids": [
+        74
+      ],
+      "build_id": "hera-2026-10-15",
+      "title": "Lombardia · FC 2 TC",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "8:40",
+              "Click Feudal (23 villagers)"
+            ],
+            [
+              "11:25",
+              "Blacksmith + market"
+            ],
+            [
+              "12:40",
+              "Click Castle (27 villagers)"
+            ],
+            [
+              "15:20",
+              "Castle Age, 2nd TC at once"
+            ],
+            [
+              "16:05",
+              "3rd TC"
+            ],
+            [
+              "20:40",
+              "4th TC"
+            ]
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            [
+              "Feudal click",
+              "none yet"
+            ],
+            [
+              "Berries",
+              "4 villagers, then farms"
+            ],
+            [
+              "Castle click",
+              "2"
+            ],
+            [
+              "Castle Age",
+              "about 6, more once TCs are down"
+            ],
+            [
+              "+3 min",
+              "13"
+            ],
+            [
+              "+5 min",
+              "24"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "8:40",
+              "Loom"
+            ],
+            [
+              "12:25",
+              "Double-Bit Axe"
+            ],
+            [
+              "12:35",
+              "Horse Collar"
+            ],
+            [
+              "16:15",
+              "Bow Saw"
+            ],
+            [
+              "19:10",
+              "Heavy Plow"
+            ],
+            [
+              "20:45",
+              "Wheelbarrow"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "",
+      "map_ids": [
+        154
+      ],
+      "build_id": "hera-2026-10-15",
+      "title": "Michi · FC 2 TC",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "6:00",
+              "Click Feudal (22 villagers)"
+            ],
+            [
+              "8:35",
+              "Blacksmith + market"
+            ],
+            [
+              "9:20",
+              "Click Castle (25 villagers)"
+            ],
+            [
+              "12:00",
+              "Castle Age, 2nd TC at once"
+            ],
+            [
+              "12:15",
+              "3rd TC"
+            ],
+            [
+              "15:30",
+              "4th TC"
+            ]
+          ]
+        },
+        {
+          "title": "Farms",
+          "lines": [
+            [
+              "Feudal click",
+              "none yet"
+            ],
+            [
+              "Berries",
+              "4 villagers, then farms"
+            ],
+            [
+              "Castle click",
+              "2"
+            ],
+            [
+              "Castle Age",
+              "about 4, more once TCs are down"
+            ],
+            [
+              "+3 min",
+              "15"
+            ],
+            [
+              "+5 min",
+              "22"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "8:55",
+              "Double-Bit Axe"
+            ],
+            [
+              "9:15",
+              "Horse Collar"
+            ],
+            [
+              "12:25",
+              "Bow Saw"
+            ],
+            [
+              "15:40",
+              "Heavy Plow"
+            ],
+            [
+              "17:35",
+              "Wheelbarrow"
+            ],
+            [
+              "23:00",
+              "Caravan, start trading"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "vietnamese",
+      "map_ids": [
+        140
+      ],
+      "build_id": "hera-2026-10-21",
+      "title": "Vietnamese Four Lakes · Archers",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "4:50",
+              "Dock"
+            ],
+            [
+              "7:40",
+              "Click Feudal (20 vils), mining camp"
+            ],
+            [
+              "9:05",
+              "Barracks, 10:30 range"
+            ],
+            [
+              "11:00",
+              "2nd range, 12:00 blacksmith"
+            ],
+            [
+              "20:45",
+              "Click Castle (44 vils), ~19 archers"
+            ],
+            [
+              "Castle Age",
+              "2nd TC after 3 minutes"
+            ]
+          ]
+        },
+        {
+          "title": "Boats and farms",
+          "lines": [
+            [
+              "Feudal click",
+              "3 fishing boats, no farms"
+            ],
+            [
+              "Castle click",
+              "about 7 boats, 8 on gold"
+            ],
+            [
+              "14:50",
+              "First farm"
+            ],
+            [
+              "35 vils",
+              "5"
+            ],
+            [
+              "40 vils",
+              "7"
+            ],
+            [
+              "50 vils",
+              "10"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "6:45",
+              "Loom"
+            ],
+            [
+              "10:35",
+              "Double-Bit Axe"
+            ],
+            [
+              "13:30",
+              "Fletching"
+            ],
+            [
+              "18:45",
+              "Padded Archer Armor"
+            ],
+            [
+              "19:25",
+              "Gold Mining"
+            ],
+            [
+              "Castle Age",
+              "Crossbow + Bodkin Arrow"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "khmer",
+      "map_ids": [
+        140
+      ],
+      "build_id": "hera-2026-10-21",
+      "title": "Khmer Four Lakes · Scouts",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "4:45",
+              "Dock"
+            ],
+            [
+              "7:35",
+              "Click Feudal (20 villagers)"
+            ],
+            [
+              "9:50",
+              "Stable, no barracks needed"
+            ],
+            [
+              "13:10",
+              "2nd dock, 14:10 blacksmith"
+            ],
+            [
+              "18:20",
+              "Click Castle (39 vils), ~9 scouts"
+            ],
+            [
+              "Castle Age",
+              "2nd TC within a minute"
+            ]
+          ]
+        },
+        {
+          "title": "Boats and farms",
+          "lines": [
+            [
+              "Feudal click",
+              "3 fishing boats, no farms"
+            ],
+            [
+              "Feudal Age",
+              "5 boats"
+            ],
+            [
+              "13:00",
+              "First farm"
+            ],
+            [
+              "Castle click",
+              "10 boats, 8 farms"
+            ],
+            [
+              "40 vils",
+              "10"
+            ],
+            [
+              "50 vils",
+              "14"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "6:40",
+              "Loom"
+            ],
+            [
+              "10:10",
+              "Double-Bit Axe"
+            ],
+            [
+              "13:50",
+              "Horse Collar"
+            ],
+            [
+              "16:30",
+              "Bloodlines + Forging"
+            ],
+            [
+              "18:25",
+              "Scale Barding"
+            ],
+            [
+              "21:15",
+              "Gold Mining"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "",
+      "map_ids": [
+        140
+      ],
+      "build_id": "hera-2026-10-21",
+      "title": "Four Lakes · Scouts",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "4:25",
+              "Dock"
+            ],
+            [
+              "7:35",
+              "Click Feudal (20 villagers)"
+            ],
+            [
+              "8:35",
+              "Barracks, 9:50 stable"
+            ],
+            [
+              "11:55",
+              "2nd dock, 12:50 blacksmith"
+            ],
+            [
+              "18:05",
+              "Click Castle (38 vils), ~11 scouts"
+            ],
+            [
+              "Castle Age",
+              "2nd TC after 30 seconds"
+            ]
+          ]
+        },
+        {
+          "title": "Boats and farms",
+          "lines": [
+            [
+              "Feudal click",
+              "4 fishing boats, no farms"
+            ],
+            [
+              "Feudal Age",
+              "5 boats"
+            ],
+            [
+              "14:05",
+              "First farm"
+            ],
+            [
+              "Castle click",
+              "14 boats, 8 farms"
+            ],
+            [
+              "40 vils",
+              "9"
+            ],
+            [
+              "50 vils",
+              "14"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "6:55",
+              "Loom"
+            ],
+            [
+              "10:00",
+              "Double-Bit Axe"
+            ],
+            [
+              "16:15",
+              "Scale Barding + Forging"
+            ],
+            [
+              "17:15",
+              "Bloodlines"
+            ],
+            [
+              "19:15",
+              "Horse Collar"
+            ],
+            [
+              "20:10",
+              "Gold Mining"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "vietnamese",
+      "map_ids": [
+        149
+      ],
+      "title": "Vietnamese African Clearing · FC castle",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "11:05",
+              "Click Feudal (22 villagers)"
+            ],
+            [
+              "13:45",
+              "Market + blacksmith"
+            ],
+            [
+              "14:55",
+              "Click Castle (26 vils), 5 to stone"
+            ],
+            [
+              "17:35",
+              "Castle on arrival, Rattan Archers"
+            ],
+            [
+              "20:20",
+              "2nd TC"
+            ],
+            [
+              "25:40",
+              "3rd TC"
+            ]
+          ]
+        },
+        {
+          "title": "Shore fish and farms",
+          "lines": [
+            [
+              "Feudal click",
+              "9 on shore fish, no farms"
+            ],
+            [
+              "Castle click",
+              "10 on wood, still no farms"
+            ],
+            [
+              "22:35",
+              "First farm"
+            ],
+            [
+              "40 vils",
+              "4"
+            ],
+            [
+              "50 vils",
+              "7"
+            ],
+            [
+              "29:05",
+              "15"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "10:50",
+              "Loom"
+            ],
+            [
+              "15:00",
+              "Double-Bit Axe"
+            ],
+            [
+              "18:20",
+              "Bow Saw"
+            ],
+            [
+              "20:45",
+              "Fletching"
+            ],
+            [
+              "23:20",
+              "Bodkin Arrow"
+            ],
+            [
+              "23:40",
+              "Horse Collar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "khmer",
+      "map_ids": [
+        149
+      ],
+      "title": "Khmer African Clearing · Scouts",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "9:20",
+              "Click Feudal (18 villagers)"
+            ],
+            [
+              "11:30",
+              "Stable on arrival, no barracks"
+            ],
+            [
+              "12:25",
+              "First scout, 9 by the Castle click"
+            ],
+            [
+              "14:20",
+              "Blacksmith"
+            ],
+            [
+              "20:10",
+              "Click Castle (37 villagers)"
+            ],
+            [
+              "22:55",
+              "Castle Age, 2nd TC at once"
+            ]
+          ]
+        },
+        {
+          "title": "Shore fish and farms",
+          "lines": [
+            [
+              "Feudal click",
+              "11 on shore fish, no farms"
+            ],
+            [
+              "15:50",
+              "First farm"
+            ],
+            [
+              "30 vils",
+              "2"
+            ],
+            [
+              "35 vils",
+              "7"
+            ],
+            [
+              "40 vils",
+              "10"
+            ],
+            [
+              "50 vils",
+              "15"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "9:15",
+              "Loom"
+            ],
+            [
+              "12:00",
+              "Double-Bit Axe"
+            ],
+            [
+              "16:35",
+              "Forging"
+            ],
+            [
+              "20:00",
+              "Bloodlines"
+            ],
+            [
+              "20:25",
+              "Scale Barding"
+            ],
+            [
+              "21:15",
+              "Horse Collar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "",
+      "map_ids": [
+        149
+      ],
+      "title": "African Clearing · FC castle",
+      "columns": [
+        {
+          "title": "Timings",
+          "lines": [
+            [
+              "11:05",
+              "Click Feudal (22 villagers)"
+            ],
+            [
+              "13:45",
+              "Market + blacksmith"
+            ],
+            [
+              "14:55",
+              "Click Castle (26 vils), 5 to stone"
+            ],
+            [
+              "17:35",
+              "Castle on arrival"
+            ],
+            [
+              "20:20",
+              "2nd TC"
+            ],
+            [
+              "25:40",
+              "3rd TC"
+            ]
+          ]
+        },
+        {
+          "title": "Shore fish and farms",
+          "lines": [
+            [
+              "Feudal click",
+              "9 on shore fish, no farms"
+            ],
+            [
+              "Castle click",
+              "10 on wood, still no farms"
+            ],
+            [
+              "22:35",
+              "First farm"
+            ],
+            [
+              "40 vils",
+              "4"
+            ],
+            [
+              "50 vils",
+              "7"
+            ],
+            [
+              "29:05",
+              "15"
+            ]
+          ]
+        },
+        {
+          "title": "Early upgrades",
+          "lines": [
+            [
+              "10:50",
+              "Loom"
+            ],
+            [
+              "15:00",
+              "Double-Bit Axe"
+            ],
+            [
+              "18:20",
+              "Bow Saw"
+            ],
+            [
+              "20:45",
+              "Fletching"
+            ],
+            [
+              "23:20",
+              "Bodkin Arrow"
+            ],
+            [
+              "23:40",
+              "Horse Collar"
+            ]
+          ]
+        }
+      ]
     }
   ],
   "reference_sheets": [
@@ -11885,6 +13499,10 @@
           "title": "Tech tree",
           "url": "https://aoe2techtree.net/#Burgundians"
         }
+      ],
+      "maps": [
+        "競技場",
+        "arena"
       ]
     },
     {
@@ -11934,6 +13552,10 @@
           "title": "Tech tree",
           "url": "https://aoe2techtree.net/#Burgundians"
         }
+      ],
+      "maps": [
+        "競技場",
+        "arena"
       ]
     },
     {
@@ -12054,7 +13676,11 @@
       ],
       "sources": [],
       "era": "feudal",
-      "nav_label": "Feudal"
+      "nav_label": "Feudal",
+      "maps": [
+        "阿拉伯",
+        "arabia"
+      ]
     },
     {
       "id": "romans-castle-push",
@@ -12109,7 +13735,11 @@
         }
       ],
       "era": "castle",
-      "nav_label": "Main economy"
+      "nav_label": "Main economy",
+      "maps": [
+        "阿拉伯",
+        "arabia"
+      ]
     },
     {
       "id": "romans-vs-archers",

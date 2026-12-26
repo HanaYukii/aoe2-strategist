@@ -117,7 +117,7 @@ class TranslationTests(unittest.TestCase):
 # Characters that exist only in Traditional script; none may survive in generated Simplified text.
 TRADITIONAL = re.compile('[們個時當點對與這為無經裝騎劍戰馬術區應會從體學實際議圖產農礦鐵築隊開關]')
 # Fields make_zh_cn.py copies as they are (ids, file names) or keeps alongside a Simplified copy.
-COPIED = {'id', 'civs', 'civ', 'map_type', 'video_filename', 'build_ids', 'era', 'url', 'aliases', 'maps'}
+COPIED = {'id', 'civs', 'civ', 'map_type', 'video_filename', 'build_ids', 'era', 'url', 'aliases', 'maps', 'map_ids', 'similar_ids', 'build_id'}
 
 
 def converted_text(value, key=None):

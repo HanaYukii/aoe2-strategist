@@ -4,8 +4,8 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
-from build_library import (DATA_PATH, LibraryError, LibraryState, default_order, load_library, media_file, opening_for,
-                           read_catalog, search_builds, sheets_for)
+from build_library import (DATA_PATH, MAP_KINDS, LibraryError, LibraryState, default_order, load_library, map_kind, media_file,
+                           opening_card, opening_for, read_catalog, search_builds, sheets_for)
 
 
 def write_fixture(directory):
@@ -55,14 +55,42 @@ class LibraryTests(unittest.TestCase):
         burgundian = default_order(self.builds, 'Burgundians')
         self.assertEqual(opening_for(burgundian, '競技場').index, 15)
         self.assertEqual(opening_for(burgundian, '阿拉伯').index, 1)
-        self.assertEqual(opening_for(burgundian, '自訂地圖').index, 1)  # unknown map: simply the first
-        self.assertEqual(opening_for(burgundian, '堡壘').index, 1)      # nothing suits: the first too
+        self.assertIsNone(opening_for(burgundian, '自訂地圖'))  # unknown map: no guess
+        self.assertIsNone(opening_for(burgundian, '堡壘'))      # nothing recommended suits
+        self.assertEqual(opening_for(burgundian, '堡壘', everything=self.builds).index, 18)  # so the library is searched
+        # The id decides on the game's own maps: Nomad has no guide, Four Lakes is fished, whatever the name says.
+        self.assertIsNone(opening_for(burgundian, '阿拉伯', 33, everything=self.builds))
+        self.assertEqual(opening_for(burgundian, '四座湖泊', 140, everything=self.builds).index, 21)
+        self.assertEqual(opening_for(burgundian, '要塞', 16, first='hera-2026-10-16', everything=self.builds).index, 16)
         self.assertIsNone(opening_for([], '阿拉伯'))
         self.assertEqual([b.index for b in search_builds(self.builds, query='流程 33')], [33])
         everything = search_builds(self.builds, 'Romans')
         self.assertEqual(len(everything), 40)
         other = [b.compatibility('Romans') in {'other', 'unavailable'} for b in everything]
         self.assertEqual(other, sorted(other))  # playable builds first
+
+    def test_opening_card_never_borrows_another_civilization_or_map(self):
+        cards = read_catalog()['opening_cards']
+        ids = {b.id for b in load_library(self.directory/'none')}
+        self.assertFalse([c['title'] for c in cards if c.get('build_id') and c['build_id'] not in ids])
+        own = [(c['civ'], i) for c in cards for i in c['map_ids']]
+        self.assertEqual(len(own), len(set(own)))  # one card per civilization and map
+        for civ in ('', 'romans', 'burgundians', 'chinese', 'spanish', 'vietnamese', 'khmer', 'italians', 'britons'):
+            for map_id in (*MAP_KINDS, 33, 77, 149, 999, None):
+                card, exact = opening_card(cards, civ, map_id)
+                if card is None:
+                    continue
+                self.assertIn(card['civ'], ('', civ))
+                self.assertIn(map_id, card['map_ids'] if exact else card['similar_ids'])
+                if not exact:
+                    self.assertEqual({map_kind('', map_id)}, {map_kind('', i) for i in card['map_ids']})
+        for map_id in (9, 216, 29, 33, 77, 149, 140, 16, 12, 74, 154):  # the maps people play have a default for everyone
+            self.assertTrue(opening_card(cards, 'britons', map_id)[1], map_id)
+        for civ in ('vietnamese', 'khmer'):
+            for map_id in (9, 29, 149, 140):
+                self.assertEqual(opening_card(cards, civ, map_id)[0]['civ'], civ)
+        self.assertEqual(opening_card(cards, 'burgundians', 9)[0]['civ'], '')  # their own card is for Arena
+        self.assertEqual(opening_card(cards, 'britons', None), (None, False))
 
     def test_recommended_order_is_per_civilization_and_restores(self):
         state = LibraryState(self.directory/'state.json')
@@ -132,8 +160,9 @@ class LibraryTests(unittest.TestCase):
         self.assertEqual(ids('Romans', 33, '阿拉伯')[:2], ['romans-opening', 'romans-feudal'])  # what comes first in the game opens first
         self.assertEqual(ids('Chinese', 7, '阿拉伯沙漠'), ['chinese-arabia', 'arabia-numbers'])
         self.assertEqual(ids('Burgundians', 15, '競技場'), ['burgundians-arena-castle', 'burgundians-arena-opening', 'burgundians-arena-defense', 'burgundians-arena-tower-defense', 'arena-castle-drop'])
-        self.assertEqual(ids('Romans', 1, ''), ['romans-feudal', 'romans-castle-push', 'romans-vs-archers', 'romans-vs-cavalry-archers', 'romans-vs-knights', 'romans-imperial'])
-        self.assertEqual(ids('', 16, '阿拉伯'), ['burgundians-arena-castle', 'arabia-numbers'])  # no civilization: the build's own
+        self.assertEqual(ids('Romans', 1, ''), ['romans-vs-archers', 'romans-vs-cavalry-archers', 'romans-vs-knights', 'romans-imperial'])  # openings need their map
+        self.assertEqual(ids('', 16, '競技場'), ['burgundians-arena-castle', 'arena-castle-drop'])  # no civilization: the build's own
+        self.assertEqual(ids('', 16, '阿拉伯'), ['arabia-numbers'])
         data = read_catalog(self.catalog)
         next(s for s in data['reference_sheets'] if s['id'] == 'arena-castle-drop')['maps'] = []  # a sheet for every civilization must name its maps
         self.catalog.write_text(json.dumps(data), encoding='utf-8')

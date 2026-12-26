@@ -228,7 +228,6 @@ class BuildViewTests(unittest.TestCase):
     def test_opening_card_follows_the_civilization(self):
         def shown():
             return self.app.opening_title.cget('text')
-        self.assertEqual([c['civ'] for c in self.ui.openings], ['romans', 'burgundians', 'chinese', 'spanish', 'vietnamese', 'khmer', 'italians', 'italians'])
         self.game(35, 29)
         self.assertEqual(shown(), '勃根地競技場・26+2 肉馬')
         self.game(43, 9, hour=1, live=True)
@@ -247,8 +246,18 @@ class BuildViewTests(unittest.TestCase):
         self.assertGreater(large, small)  # a large window gets larger text
         self.assertLessEqual(large, self.app.font_size + 5)
         self.assertLess(size_at(3200, 800), large)  # a low window keeps room for the pages below
-        self.game(1, 9, hour=2)  # Britons have none of their own
+        self.game(1, 9, hour=2)  # Britons have none of their own: the map's
+        self.assertEqual(shown(), '阿拉伯・弓兵開')
+        self.game(43, 29, hour=5)  # neither do Romans on Arena
+        self.assertEqual(shown(), '競技場・直城雙 TC')
+        self.game(43, 71, hour=6)  # a map that plays alike says whose numbers these are
+        self.assertIn('先照阿拉伯・弓兵開', shown())
+        self.game(43, 9, hour=7, map_file='MyMap.rms')  # a custom script may carry any id
+        self.assertIn('還沒有預設流程', shown())
+        self.assertTrue(all(not small.winfo_manager() for small in self.app.opening_cards))
+        self.game(43, 9, hour=8)
         self.assertEqual(shown(), '羅馬・裝甲開')
+        self.assertTrue(all(small.winfo_manager() == 'grid' for small in self.app.opening_cards))
 
     def test_arena_adds_the_castle_drop_sheet_beside_the_civilization_sheet(self):
         self.game(35, 29)
@@ -299,7 +308,7 @@ class BuildViewTests(unittest.TestCase):
         self.game(43, 33, live=True)  # Nomad is detected even without its localized map label
         bar = self.app.map_shortcuts
         self.assertEqual(self.book.select(), str(self.app.rp_frame))
-        self.assertEqual(self.ui.sheet, 'romans-feudal')
+        self.assertEqual(self.ui.sheet, 'romans-vs-archers')
         self.assertEqual([b.cget('text') for b in bar.winfo_children()], ['海戰速查 →'])
         bar.winfo_children()[0].invoke()
         self.assertEqual(self.book.select(), str(self.ui.sheet_tab))

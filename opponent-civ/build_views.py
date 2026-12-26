@@ -9,7 +9,7 @@ import webbrowser
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 from pathlib import Path
-from build_library import LibraryState, key, load_library, map_kind, opening_for, read_catalog, search_builds, sheets_for
+from build_library import LibraryState, key, load_library, map_kind, opening_card, opening_for, read_catalog, search_builds, sheets_for
 from ui_icons import icon, sheet_icon, civilization_icon
 from mapdata import map_label
 from map_notes import load_map_notes, note_for_map
@@ -498,7 +498,7 @@ class LibraryView(tk.Frame):
         for i, sheet in enumerate(sheets):
             button(self.sheet_bar, sheet['title'], lambda sid=sheet['id']: ui.open_sheet(sid), True).grid(
                 row=1 + i // 2, column=i % 2, sticky='w', padx=(0, 6), pady=4)
-        kind = map_kind(ui.map_label)
+        kind = map_kind(ui.map_label, ui.map_id)
         self.map_note.configure(text=tr('本場地圖：{0}' ,f'{ui.map_label}') + (f'（{tr(MAP_TYPES[kind])}）' if kind else '') if ui.map_label else tr('本場地圖未知'))
         if mode == 'overview':
             self.results.pack_forget()
@@ -614,6 +614,7 @@ class BuildLibraryUI:
         self.directory = Path(selected) if selected else None
         self.reload()
         self.match, self.civ, self.map_label, self.build, self.sheet = None, '', '', None, None
+        self.map_id = self.card = None
         self.picks, self.sheet_picks, self.readers, self.sheet_views = {}, {}, {}, {}
         book = app.workspace_book
         self.plan_tab = tk.Frame(book, bg=PANEL)
@@ -659,7 +660,10 @@ class BuildLibraryUI:
         civ = self.app.civs.get(me.civ_id) if me else None
         self.match, self.civ = match, civ.key if civ else ''
         self.map_label = map_label(match, self.app.maps) if match else ''
-        self.app.show_opening(self.openings, self.civ.casefold(), self.map_label)
+        # A custom script may carry any map id, so only the game's own maps are looked up by theirs.
+        self.map_id = match.map_id if match and not match.map_file and match.map_id is not None and match.map_id >= 0 else None
+        self.card, exact = opening_card(self.openings, self.civ, self.map_id)
+        self.app.show_opening(self.card, exact, self.map_label)
         self.map_tab.set_match(match, self.map_label)
         if live:
             for reader in self.readers.values():
@@ -668,9 +672,18 @@ class BuildLibraryUI:
         self.library_tab.reset(self.civ)
         self.refresh(top=True)
 
+    def default_build(self):
+        """The guide that goes with the opening card; an order the user set themselves comes before it."""
+        if not self.match:
+            return next(iter(self.recommended()), None)
+        playable = [b for b in self.builds if b.compatibility(self.civ) not in {'other', 'unavailable'}]
+        ordered = self.state.ids('order', self.civ)
+        first = self.card.get('build_id') if self.card and not ordered else None
+        return opening_for(self.recommended(), self.map_label, self.map_id, everything=playable, first=first)
+
     def refresh(self, top=False):
         """Show the match's build and sheet, then redraw the library around them."""
-        build = self.by_id.get(self.picks.get(self.match)) or opening_for(self.recommended(), self.map_label)
+        build = self.by_id.get(self.picks.get(self.match)) or self.default_build()
         self.build, reader = build, None
         if build is not None:
             reader = self.readers.get(build.id)
@@ -682,7 +695,7 @@ class BuildLibraryUI:
         if reader is not None and not reader.winfo_manager():
             reader.pack(fill='both', expand=True)
         self.title.configure(text=tr('{0} 人口  ·  {1}' ,f'{build.population}', f'{build.title}') if build else
-                             self.error or tr('推薦清單是空的：到「流程庫」加入流程'))
+                             self.error or (tr('流程庫沒有適合這張圖的流程，可到「流程庫」自己挑') if self.recommended() else tr('推薦清單是空的：到「流程庫」加入流程')))
         tab = tr('前期流程')
         if build:
             tab += ' · ' + (build.title if len(build.title) <= (25 if language() == 'en' else 10) else build.title[:24 if language() == 'en' else 9] + '…')
