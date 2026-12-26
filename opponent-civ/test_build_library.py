@@ -73,7 +73,7 @@ class LibraryTests(unittest.TestCase):
         cards = read_catalog()['opening_cards']
         ids = {b.id for b in load_library(self.directory/'none')}
         self.assertFalse([c['title'] for c in cards if c.get('build_id') and c['build_id'] not in ids])
-        own = [(c['civ'], i) for c in cards for i in c['map_ids']]
+        own = [(c['civ'], i, c.get('mode')) for c in cards for i in c['map_ids']]
         self.assertEqual(len(own), len(set(own)))  # one card per civilization and map
         for civ in ('', 'romans', 'burgundians', 'chinese', 'spanish', 'vietnamese', 'khmer', 'italians', 'britons'):
             for map_id in (*MAP_KINDS, 33, 77, 149, 999, None):
@@ -92,9 +92,17 @@ class LibraryTests(unittest.TestCase):
         self.assertEqual(opening_card(cards, 'burgundians', 9)[0]['civ'], '')  # their own card is for Arena
         self.assertEqual(opening_card(cards, 'britons', None), (None, False))
 
+    def test_a_card_for_team_games_is_not_shown_in_a_duel(self):
+        both, duel, team = ({'civ': 'khmer', 'map_ids': [9], 'title': t, **m} for t, m in (('both', {}), ('duel', {'mode': 'solo'}), ('team', {'mode': 'team'})))
+        for pick in (opening_card, army_card):
+            self.assertIs(pick([both, team], 'khmer', 9, 'team')[0], team)
+            self.assertIs(pick([both, team], 'khmer', 9, 'solo')[0], both)
+            self.assertIs(pick([team, duel], 'khmer', 9)[0], duel)
+            self.assertEqual(pick([team], 'khmer', 9, 'solo'), (None, False))
+
     def test_armies_belong_to_one_civilization_and_one_map(self):
         cards = read_catalog()['army_cards']
-        own = [(c['civ'], i) for c in cards for i in c['map_ids']]
+        own = [(c['civ'], i, c.get('mode')) for c in cards for i in c['map_ids']]
         self.assertEqual(len(own), len(set(own)))
         for civ in ('romans', 'burgundians', 'chinese', 'spanish', 'vietnamese', 'khmer', 'italians'):
             arabia, arena = army_card(cards, civ, 9), army_card(cards, civ, 29)
@@ -106,8 +114,11 @@ class LibraryTests(unittest.TestCase):
                 for page in card['pages']:  # two ways to play each age, or the title says why there is one
                     self.assertTrue(len(page['columns']) >= 2 or '其他打法' in page['title'], page['title'])
             self.assertEqual(army_card(cards, civ, 71), (arabia[0], False))  # a map that plays alike
-            for map_id in (140, 149, 33, None):
+            for map_id in (140, 149, None):
                 self.assertEqual(army_card(cards, civ, map_id), (None, False))
+            self.assertEqual(army_card(cards, civ, 33), (None, False))
+            nomad, same = army_card(cards, civ, 33, 'team')  # counted for Italians in team games only
+            self.assertEqual((same, bool(nomad)), (civ == 'italians',) * 2)
         self.assertEqual(army_card(cards, 'britons', 9), (None, False))
         self.assertEqual(army_card(cards, '', 9), (None, False))
 

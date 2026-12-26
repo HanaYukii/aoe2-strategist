@@ -17401,6 +17401,210 @@
           ]
         }
       ]
+    },
+    {
+      "civ": "italians",
+      "mode": "team",
+      "map_ids": [
+        33,
+        193
+      ],
+      "similar_ids": [],
+      "map": "Nomad team games",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Italians Nomad team games · Feudal Age armies",
+          "columns": [
+            {
+              "title": "No army, straight to Castle",
+              "lines": [
+                [
+                  "Games",
+                  "33 of 43, won 19"
+                ],
+                [
+                  "Best when",
+                  "You hold the fish: food comes from boats"
+                ],
+                [
+                  "Trained",
+                  "No army"
+                ],
+                [
+                  "Upgrades",
+                  "save for Castle"
+                ],
+                [
+                  "Villagers",
+                  "4 food, 13 wood, 3 gold, 5 stone"
+                ],
+                [
+                  "Weak to",
+                  "Early raids on your wood: add spears"
+                ]
+              ]
+            },
+            {
+              "title": "Archers",
+              "lines": [
+                [
+                  "Games",
+                  "5 of 43, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "They go MAA or spears; vs archers add skirms"
+                ],
+                [
+                  "Trained",
+                  "6 archers"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Fletching"
+                ],
+                [
+                  "Villagers",
+                  "11 food, 13 wood, 3 gold"
+                ],
+                [
+                  "Weak to",
+                  "Massed skirmishers, scouts on your archers"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Italians Nomad team games · Castle Age armies",
+          "columns": [
+            {
+              "title": "Genoese + mangonels",
+              "lines": [
+                [
+                  "Games",
+                  "32 of 42, won 18"
+                ],
+                [
+                  "Best when",
+                  "You have a castle; vs knights, camels, elephants"
+                ],
+                [
+                  "Trained",
+                  "16 Genoese, 3 mangonels"
+                ],
+                [
+                  "Upgrades",
+                  "Fletching → Bow Saw → Bodkin → Wheelbarrow → Ballistics"
+                ],
+                [
+                  "Villagers",
+                  "4 food, 18 wood, 5 gold, 5 stone"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels; shorter range than crossbows"
+                ]
+              ]
+            },
+            {
+              "title": "Crossbows + Genoese + mangonels",
+              "lines": [
+                [
+                  "Games",
+                  "3 of 42, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have infantry or pikes"
+                ],
+                [
+                  "Trained",
+                  "7 crossbows, 6 Genoese, 3 mangonels"
+                ],
+                [
+                  "Upgrades",
+                  "Crossbow + Bodkin → Wheelbarrow → archer armor I"
+                ],
+                [
+                  "Villagers",
+                  "6 food, 15 wood, 7 gold, 8 stone"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels, Elite Skirmishers: spread out"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Italians Nomad team games · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Genoese + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "12 of 20, won 5"
+                ],
+                [
+                  "Best when",
+                  "They have cavalry; bombards hit siege"
+                ],
+                [
+                  "Trained",
+                  "32 Genoese, 4 trebuchets, 5 bombard cannons"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → archer armor → Ballistics"
+                ],
+                [
+                  "Villagers",
+                  "19 food, 28 wood, 10 gold, 12 stone"
+                ],
+                [
+                  "Weak to",
+                  "Onagers and Elite Skirmishers"
+                ]
+              ]
+            },
+            {
+              "title": "Condottieri + Genoese + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "3 of 20, won 3 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have hand cannons, or to push castles fast"
+                ],
+                [
+                  "Trained",
+                  "104 Condottieri, 29 Genoese, 5 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Chemistry → Bracer → infantry armor III → Conscription → Blast Furnace"
+                ],
+                [
+                  "Villagers",
+                  "34 food, 39 wood, 19 gold, 9 stone"
+                ],
+                [
+                  "Weak to",
+                  "Arbalesters and cavalry"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -662,8 +662,9 @@ class BuildLibraryUI:
         self.map_label = map_label(match, self.app.maps) if match else ''
         # A custom script may carry any map id, so only the game's own maps are looked up by theirs.
         self.map_id = match.map_id if match and not match.map_file and match.map_id is not None and match.map_id >= 0 else None
-        self.card, exact = opening_card(self.openings, self.civ, self.map_id)
-        armies, same = army_card(self.armies, self.civ, self.map_id)
+        mode = 'team' if match and len(match.players) > 2 else 'solo'
+        self.card, exact = opening_card(self.openings, self.civ, self.map_id, mode)
+        armies, same = army_card(self.armies, self.civ, self.map_id, mode)
         pages = [page if same else {**page, 'title': tr('「{0}」先照{1}' ,f'{self.map_label}', f"{page['title']}")}
                  for page in (armies['pages'] if armies else [])]
         self.app.show_opening(self.card, exact, self.map_label, pages)
