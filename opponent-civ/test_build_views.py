@@ -46,10 +46,11 @@ class BuildViewTests(unittest.TestCase):
         self.app = self.ui = self.book = self.root = None
         gc.collect()
 
-    def game(self, civ_id, map_id=9, hour=0, live=False, map_file=''):
+    def game(self, civ_id, map_id=9, hour=0, live=False, map_file='', team=False):
         """Show a match where I play `civ_id`: live as a new game, otherwise as browsed history."""
         match = Match(68.9, 1, 1700000000 + hour * 3600, True, True, False,
-                      (Player(1, '自己', civ_id, 2, 0, 10, 2), Player(2, '對手', 1, 3, 1, 20, 2)),
+                      (Player(1, '自己', civ_id, 2, 0, 10, 2), Player(2, '對手', 1, 3, 1, 20, 2))
+                      + ((Player(3, '隊友', 1, 2, 2, 30, 2), Player(4, '對手二', 1, 3, 3, 40, 2)) if team else ()),
                       map_id=map_id, map_file=map_file)
         self.app.show(match, Path(f'{hour}.aoe2record'), .5 if live else None, not live)
         return match
@@ -272,7 +273,7 @@ class BuildViewTests(unittest.TestCase):
             if app.stage:
                 self.assertEqual(up(app.opening_cards), 0)
                 self.assertEqual(up(app.army_cards), len(app.armies[app.stage]['columns']))
-        self.assertEqual(seen[1:4], ['越南阿拉伯・封建組合', '越南阿拉伯・城堡組合', '越南阿拉伯・帝王組合'])
+        self.assertEqual(seen[1:4], ['越南阿拉伯單挑・單靶場封建應對', '越南阿拉伯單挑・單靶場小弓後續', '越南阿拉伯單挑・帝王組合（各種開局）'])
         self.assertEqual(seen[3], seen[5])
         self.assertIn('弩兵', app.army_columns[0][0].cget('text') + app.army_columns[1][0].cget('text') if app.show_stage(2) is None else '')
         for _ in range(4):  # a touchpad's small steps make one notch
@@ -293,11 +294,20 @@ class BuildViewTests(unittest.TestCase):
         self.game(31, 71, hour=3)
         self.assertEqual(app.stage, 0)  # a new game starts from its opening
         app.show_stage(1)
-        self.assertIn('先照越南阿拉伯・封建組合', title())
+        self.assertIn('先照越南阿拉伯單挑・單靶場封建應對', title())
         for hour, (civ, map_id) in enumerate(((31, 140), (1, 9)), 4):  # nothing counted: only the opening
             self.game(civ, map_id, hour=hour)
             app.turn_stage(120)
             self.assertEqual((ages(), app.stage), ([], 0))
+
+    def test_a_team_game_turns_to_the_flank_card_and_its_armies(self):
+        title = lambda: self.app.opening_title.cget('text')
+        self.game(31, 9)
+        self.assertEqual(title(), '越南阿拉伯單挑・單靶場弓')
+        self.game(31, 9, hour=1, team=True)
+        self.assertEqual(title(), '越南阿拉伯團戰外家・雙靶場弓')
+        self.app.show_stage(2)
+        self.assertEqual(title(), '越南阿拉伯團戰外家・城堡組合')
 
     def test_arena_adds_the_castle_drop_sheet_beside_the_civilization_sheet(self):
         self.game(35, 29)
