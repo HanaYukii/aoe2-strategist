@@ -11506,7 +11506,7 @@
             ],
             [
               "14:45",
-              "3rd TC"
+              "3rd TC; 5 on stone from 17:30"
             ],
             [
               "22:50",
@@ -11679,34 +11679,34 @@
         195
       ],
       "build_id": "hera-2026-10-15",
-      "title": "Italians Arena · FC 2 TC",
+      "title": "Italians Arena · FC castle",
       "columns": [
         {
           "title": "Timings",
           "lines": [
             [
-              "8:00",
-              "Click Feudal (22 villagers)"
+              "8:35",
+              "Click Feudal (23 villagers)"
             ],
             [
-              "10:30",
+              "11:00",
               "Market + blacksmith"
             ],
             [
-              "11:40",
-              "Click Castle"
+              "12:00",
+              "Click Castle, 4+ on stone"
             ],
             [
-              "14:25",
-              "Castle Age, 2nd TC at once"
+              "15:10",
+              "Castle; miners to gold"
             ],
             [
-              "14:45",
-              "3rd TC"
+              "17:10",
+              "First Genoese"
             ],
             [
-              "20:40",
-              "Castle"
+              "18:15",
+              "2nd TC"
             ]
           ]
         },
@@ -11715,7 +11715,7 @@
           "lines": [
             [
               "Feudal click",
-              "none yet"
+              "1"
             ],
             [
               "Berries",
@@ -11723,19 +11723,19 @@
             ],
             [
               "Castle click",
-              "3"
+              "2"
             ],
             [
               "Castle Age",
-              "about 5, more once TCs are down"
+              "about 5, castle first"
             ],
             [
               "+3 min",
-              "13"
+              "8"
             ],
             [
               "+5 min",
-              "22"
+              "9"
             ]
           ]
         },
@@ -11743,28 +11743,28 @@
           "title": "Early upgrades",
           "lines": [
             [
-              "11:35",
+              "11:50",
               "Double-Bit Axe"
             ],
             [
-              "12:10",
-              "Horse Collar"
-            ],
-            [
-              "15:00",
-              "Bow Saw"
-            ],
-            [
-              "17:00",
+              "14:00",
               "Loom"
             ],
             [
-              "20:00",
-              "Wheelbarrow"
+              "16:20",
+              "Horse Collar"
             ],
             [
-              "21:00",
+              "18:10",
+              "Bow Saw"
+            ],
+            [
+              "20:00",
               "Fletching"
+            ],
+            [
+              "21:50",
+              "Wheelbarrow"
             ]
           ]
         }
@@ -11791,7 +11791,7 @@
             ],
             [
               "14:55",
-              "Click Castle"
+              "Click Castle, 5 on stone"
             ],
             [
               "17:35",
@@ -11912,11 +11912,7 @@
           "lines": [
             [
               "11:10",
-              "1st farm, one or two at a time"
-            ],
-            [
-              "12:15",
-              "3rd farm"
+              "1st farm, 3rd at 12:15"
             ],
             [
               "30 vils",
@@ -11933,6 +11929,10 @@
             [
               "50 vils",
               "20 farms, 15 wood, 8 gold"
+            ],
+            [
+              "95 vils",
+              "Imperial: 38 farms, 27 wood, 12 gold, 8 stone"
             ]
           ]
         },
@@ -14481,6 +14481,10 @@
                   "22 food, 16 wood, 8 gold"
                 ],
                 [
+                  "Stone",
+                  "5–8 from 27:45, castle 35:00"
+                ],
+                [
                   "Weak to",
                   "Mangonels and massed crossbows"
                 ]
@@ -14510,6 +14514,10 @@
                   "22 food, 16 wood, 9 gold"
                 ],
                 [
+                  "Stone",
+                  "5–9 from 29:30, castle 36:00"
+                ],
+                [
                   "Weak to",
                   "Pikes, camels and monks"
                 ]
@@ -14537,6 +14545,10 @@
                 [
                   "Villagers",
                   "16 food, 21 wood, 10 gold"
+                ],
+                [
+                  "Stone",
+                  "6–11 from 30:30, castle 34:50"
                 ],
                 [
                   "Weak to",
@@ -14716,6 +14728,10 @@
                   "19 food, 13 wood, 4 gold"
                 ],
                 [
+                  "Stone",
+                  "5–6 from 20:30, castle 28:00"
+                ],
+                [
                   "Weak to",
                   "Pikes, camels and monks"
                 ]
@@ -14743,6 +14759,10 @@
                 [
                   "Villagers",
                   "18 food, 13 wood, 4 gold"
+                ],
+                [
+                  "Stone",
+                  "5–6 from 20:30, castle 28:00"
                 ],
                 [
                   "Weak to",
@@ -14909,6 +14929,10 @@
                   "25 food, 15 wood, 12 gold"
                 ],
                 [
+                  "Stone",
+                  "4–8 from 27:15, castle 35:00"
+                ],
+                [
                   "Weak to",
                   "Pikes, camels and monks"
                 ]
@@ -14936,6 +14960,10 @@
                 [
                   "Villagers",
                   "17 food, 18 wood, 10 gold"
+                ],
+                [
+                  "Stone",
+                  "5–8 from 28:30, castle 32:20"
                 ],
                 [
                   "Weak to",
@@ -15115,6 +15143,10 @@
                   "18 food, 12 wood, 2 gold"
                 ],
                 [
+                  "Stone",
+                  "4–6 from 21:45, castle 27:10"
+                ],
+                [
                   "Weak to",
                   "Pikes and camels"
                 ]
@@ -15144,6 +15176,10 @@
                   "18 food, 11 wood, 4 gold"
                 ],
                 [
+                  "Stone",
+                  "7–9 from 22:45, castle 29:00"
+                ],
+                [
                   "Weak to",
                   "Massed archers and mangonels"
                 ]
@@ -15171,6 +15207,10 @@
                 [
                   "Villagers",
                   "22 food, 15 wood, 2 gold"
+                ],
+                [
+                  "Stone",
+                  "6–11 from 19:45, castle 27:35"
                 ],
                 [
                   "Weak to",
@@ -15395,6 +15435,10 @@
                   "22 food, 17 wood, 9 gold"
                 ],
                 [
+                  "Stone",
+                  "6–8 from 25:30, castle 33:00"
+                ],
+                [
                   "Weak to",
                   "Pikes, camels and monks"
                 ]
@@ -15422,6 +15466,10 @@
                 [
                   "Villagers",
                   "19 food, 20 wood, 10 gold"
+                ],
+                [
+                  "Stone",
+                  "6–8 from 30:30, castle 35:00"
                 ],
                 [
                   "Weak to",
@@ -15599,6 +15647,10 @@
                 [
                   "Villagers",
                   "18 food, 15 wood, 2 gold, 2 stone"
+                ],
+                [
+                  "Stone",
+                  "5–6 at the Castle click (12:15), castle 15:15"
                 ],
                 [
                   "Weak to",
@@ -15794,6 +15846,10 @@
                   "17 food, 20 wood, 8 gold"
                 ],
                 [
+                  "Stone",
+                  "5–10 from 27:15, castle 34:20"
+                ],
+                [
                   "Weak to",
                   "Mangonels, Elite Skirmishers: spread out"
                 ]
@@ -15821,6 +15877,10 @@
                 [
                   "Villagers",
                   "24 food, 12 wood, 10 gold, 1 stone"
+                ],
+                [
+                  "Stone",
+                  "8–12 from 27:30, castle 35:40"
                 ],
                 [
                   "Weak to",
@@ -15977,31 +16037,68 @@
           "title": "Italians Arena · Castle Age armies",
           "columns": [
             {
-              "title": "Genoese + monks",
+              "title": "Castle first: Genoese",
               "lines": [
                 [
                   "Games",
-                  "23 of 41, won 13"
+                  "12 of 41, won 8"
                 ],
                 [
                   "Best when",
-                  "You have a castle; vs knights, camels, elephants"
+                  "Early pressure; vs knights, camels"
                 ],
                 [
                   "Trained",
-                  "12 Genoese, 2 monks"
+                  "20 Genoese"
                 ],
                 [
                   "Upgrades",
-                  "Bow Saw → Wheelbarrow → Gold Mining → Fletching → Ballistics"
+                  "Bow Saw → Fletching → Wheelbarrow → Bodkin"
                 ],
                 [
                   "Villagers",
-                  "19 food, 11 wood, 4 gold, 2 stone"
+                  "14 food, 10 wood, 7 gold, 3 stone"
+                ],
+                [
+                  "Stone",
+                  "4–9 at the click (12:00), castle 15:10"
                 ],
                 [
                   "Weak to",
-                  "Mangonels; shorter range than crossbows"
+                  "Mangonels; outranged by crossbows"
+                ]
+              ]
+            },
+            {
+              "title": "2 TC first: Genoese + monks",
+              "lines": [
+                [
+                  "Games",
+                  "11 of 41, won 5"
+                ],
+                [
+                  "Best when",
+                  "Boom first, fight later"
+                ],
+                [
+                  "Trained",
+                  "10 Genoese, 2 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → Wheelbarrow → Gold Mining → Hand Cart"
+                ],
+                [
+                  "Villagers",
+                  "23 food, 13 wood, 3 gold, 2 stone"
+                ],
+                [
+                  "Stone",
+                  "7–13 from 19:00, castle 23:25"
+                ],
+                [
+                  "Weak to",
+                  "Early pushes: no castle before 23:00"
                 ]
               ]
             },
@@ -16027,6 +16124,10 @@
                 [
                   "Villagers",
                   "16 food, 16 wood, 6 gold"
+                ],
+                [
+                  "Stone",
+                  "6–13 from 27:15, castle 32:35"
                 ],
                 [
                   "Weak to",
@@ -16222,6 +16323,10 @@
                   "20 food, 12 wood, 6 gold, 5 stone"
                 ],
                 [
+                  "Stone",
+                  "6–8 from 15:00, castle 20:45"
+                ],
+                [
                   "Weak to",
                   "Massed crossbows, skirmishers, camels"
                 ]
@@ -16249,6 +16354,10 @@
                 [
                   "Villagers",
                   "24 food, 16 wood, 8 gold"
+                ],
+                [
+                  "Stone",
+                  "6–7 from 27:15, castle 32:35"
                 ],
                 [
                   "Weak to",
@@ -16428,6 +16537,10 @@
                   "14 food, 10 wood, 7 gold, 2 stone"
                 ],
                 [
+                  "Stone",
+                  "4–6 at the Castle click (12:10), castle 15:00"
+                ],
+                [
                   "Weak to",
                   "Massed crossbows, skirmishers, camels"
                 ]
@@ -16455,6 +16568,10 @@
                 [
                   "Villagers",
                   "22 food, 13 wood, 3 gold"
+                ],
+                [
+                  "Stone",
+                  "6 from 22:30, castle 27:05"
                 ],
                 [
                   "Weak to",
@@ -16680,8 +16797,12 @@
                   "Bodkin + Crossbow → Bow Saw → Ballistics (23:50)"
                 ],
                 [
+                  "Stone",
+                  "5–8 from 28:15, castle 33:15"
+                ],
+                [
                   "Later",
-                  "Castle 32:00, then Rattans, trebuchets"
+                  "Click Imperial 32:00, then Rattans"
                 ]
               ]
             },
@@ -16709,8 +16830,12 @@
                   "Bodkin → Bow Saw → Ballistics → Husbandry"
                 ],
                 [
+                  "Stone",
+                  "4–9 from 28:15, castle 33:00"
+                ],
+                [
                   "Later",
-                  "Castle 31:00, click Imperial 32:00"
+                  "Click Imperial 32:00"
                 ]
               ]
             },
@@ -16738,8 +16863,12 @@
                   "Bodkin + Crossbow → Bow Saw → Elite Skirmisher (26:45)"
                 ],
                 [
+                  "Stone",
+                  "5–10 from 28:30, castle 34:30"
+                ],
+                [
                   "Later",
-                  "Castle 32:00, click Imperial 33:00"
+                  "Click Imperial 33:00"
                 ]
               ]
             }
@@ -16961,6 +17090,10 @@
                   "20 food, 18 wood, 8 gold"
                 ],
                 [
+                  "Stone",
+                  "6 from 25:15, castle 33:40"
+                ],
+                [
                   "Weak to",
                   "Mangonels, Elite Skirmishers: spread out"
                 ]
@@ -16988,6 +17121,10 @@
                 [
                   "Villagers",
                   "16 food, 19 wood, 10 gold"
+                ],
+                [
+                  "Stone",
+                  "6 from 29:30, castle 40:40"
                 ],
                 [
                   "Weak to",
@@ -17167,6 +17304,10 @@
                   "20 food, 13 wood, 3 gold, 2 stone"
                 ],
                 [
+                  "Stone",
+                  "5–9 from 17:30, castle 23:15"
+                ],
+                [
                   "Weak to",
                   "Knights in melee: add pikes in front"
                 ]
@@ -17196,6 +17337,10 @@
                   "21 food, 15 wood, 2 gold"
                 ],
                 [
+                  "Stone",
+                  "4–8 from 17:15, castle 27:00"
+                ],
+                [
                   "Weak to",
                   "Pikes and monks"
                 ]
@@ -17223,6 +17368,10 @@
                 [
                   "Villagers",
                   "23 food, 14 wood, 3 gold"
+                ],
+                [
+                  "Stone",
+                  "4–8 from 17:15, castle 24:30"
                 ],
                 [
                   "Weak to",
@@ -17418,6 +17567,10 @@
                   "24 food, 15 wood, 10 gold"
                 ],
                 [
+                  "Stone",
+                  "6–11 from 27:45, castle 34:00"
+                ],
+                [
                   "Weak to",
                   "Pikes, camels and monks"
                 ]
@@ -17445,6 +17598,10 @@
                 [
                   "Villagers",
                   "16 food, 18 wood, 10 gold"
+                ],
+                [
+                  "Stone",
+                  "9–11 from 31:00, castle 37:30"
                 ],
                 [
                   "Weak to",
@@ -17653,6 +17810,10 @@
                   "19 food, 15 wood, 1 gold"
                 ],
                 [
+                  "Stone",
+                  "4–5 from 16:45, castle 27:15"
+                ],
+                [
                   "Weak to",
                   "Pikes and monks"
                 ]
@@ -17680,6 +17841,10 @@
                 [
                   "Villagers",
                   "21 food, 13 wood, 2 gold, 2 stone"
+                ],
+                [
+                  "Stone",
+                  "8–12 from 17:00, castle 27:10"
                 ],
                 [
                   "Weak to",
@@ -17857,6 +18022,10 @@
                   "4 food, 18 wood, 5 gold, 5 stone"
                 ],
                 [
+                  "Stone",
+                  "5–6 at the Castle click (14:55), castle 18:40"
+                ],
+                [
                   "Weak to",
                   "Mangonels; shorter range than crossbows"
                 ]
@@ -17884,6 +18053,10 @@
                 [
                   "Villagers",
                   "6 food, 15 wood, 7 gold, 8 stone"
+                ],
+                [
+                  "Stone",
+                  "8 from 17:30, castle 25:10"
                 ],
                 [
                   "Weak to",

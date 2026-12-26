@@ -235,7 +235,7 @@ class BuildViewTests(unittest.TestCase):
         self.assertEqual(shown(), '羅馬・裝甲開')
         self.assertEqual([heading.cget('text') for heading, _, _ in self.app.opening_columns], ['重要時機', '撒田', '前期升級'])
         self.assertTrue(all(body.grid_size() == (2, 6) for _, body, _ in self.app.opening_columns))
-        for hour, (map_id, title) in enumerate(((33, '義大利游牧・直城'), (29, '義大利競技場・直城雙 TC')), 3):
+        for hour, (map_id, title) in enumerate(((33, '義大利游牧・直城'), (29, '義大利競技場・直城城堡')), 3):
             self.game(19, map_id, hour=hour)
             self.assertEqual(shown(), title)
         def size_at(width, height):
@@ -286,6 +286,7 @@ class BuildViewTests(unittest.TestCase):
             return app.reminder_bar.winfo_reqheight()
         heights = [height(n) for n in range(4)]
         self.assertEqual(len(set(heights)), 1, heights)  # the tabs below stay where they are
+        self.assertTrue(all(any(key == '挖石' for key, _ in column['lines']) for column in app.armies[2]['columns']))  # when to mine for the castle
         app.show_stage(0)
         self.assertEqual((title(), up(app.army_cards)), (seen[0], 0))
         self.game(31, 29, hour=2)
