@@ -128,6 +128,7 @@ class Dashboard:
         self.reminder_bar = reminders = tk.Frame(detail, bg=PANEL)
         reminders.pack(fill='x', padx=22, pady=(2, 8))
         self.opening_fit = None
+        self.opening_lines = 9999  # the height of the opening's text rows, once drawn
         # One place, four pages: the opening, then the usual armies of each age. The wheel turns them, so the
         # armies cost no height.
         top = tk.Frame(reminders, bg=PANEL)
@@ -269,12 +270,14 @@ class Dashboard:
             return
         rows = [[(body.grid_slaves(row, 0)[0], body.grid_slaves(row, 1)[0]) for row in range(body.grid_size()[1])]
                 for _, body, _ in columns]
-        for size in range(self.font_size + 5, self.font_size - 1, -1):
+        most = max(map(len, rows))
+        for size in range(self.font_size + 5, self.font_size - (3 if self.stage else 1), -1):  # a longer army page may go 2 below, to keep the height
             strong = tkfont.Font(root=self.root, family=self.font, size=size, weight='bold')
             plain = tkfont.Font(root=self.root, family=self.font, size=size)
             first = [max((strong.measure(when.cget('text')) for when, _ in column), default=0) for column in rows]
             wide = max(key + max((plain.measure(what.cget('text')) for _, what in column), default=0) for key, column in zip(first, rows))
-            if wide <= room[0] and (plain.metrics('linespace') + 2) * (2 + max(map(len, rows))) <= room[1]:
+            if wide <= room[0] and (plain.metrics('linespace') + 2) * (2 + most) <= room[1] \
+                    and (not self.stage or (plain.metrics('linespace') + 2) * most <= self.opening_lines):
                 break
         self.opening_title.configure(font=(self.display_font, size + 3, 'bold'))
         for (heading, _, _), key, column in zip(columns, first, rows):
@@ -283,6 +286,7 @@ class Dashboard:
                 when.configure(font=(self.font, size, 'bold'))
                 what.configure(font=(self.font, size), wraplength=max(80, room[0] - key))
         if self.stage == 0:  # the armies keep the opening's height, so nothing below moves when the page turns
+            self.opening_lines = (plain.metrics('linespace') + 2) * most
             for row in (0, 1):
                 self.reminder_bar.rowconfigure(row, minsize=0)
             self.root.update_idletasks()
