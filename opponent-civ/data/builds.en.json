@@ -16835,7 +16835,7 @@
                 ],
                 [
                   "Later",
-                  "Click Imperial 32:00"
+                  "Click Imperial 32:00, then Heavy"
                 ]
               ]
             },
@@ -16876,63 +16876,71 @@
         },
         {
           "age": "Imperial",
-          "title": "Vietnamese Arabia, 1v1 · Imperial Age armies (any opening)",
+          "title": "Vietnamese Arabia, 1v1 · Imperial after one range",
           "columns": [
             {
-              "title": "Battle Elephants + trebuchets",
+              "title": "Rattans + front line + trebuchets",
               "lines": [
                 [
                   "Games",
-                  "9 of 63, won 8 · few games"
+                  "One range: 7 of 14, won 5 · few games"
                 ],
                 [
                   "Best when",
-                  "You can afford a frontal push"
+                  "You stayed on crossbows; Rattans take over"
                 ],
                 [
                   "Trained",
-                  "39 elephants, 5 trebuchets"
+                  "52 Rattans, 4 trebs; light cavalry or pikes"
+                ],
+                [
+                  "Timing",
+                  "Trebuchet at 36:00, Rattans from 38:45"
                 ],
                 [
                   "Upgrades",
-                  "Bracer → Chemistry → cavalry armor II → Elite Battle Elephant"
+                  "Bracer + Chemistry → armor III → Elite Rattan"
                 ],
                 [
                   "Villagers",
-                  "53 food, 47 wood, 30 gold, 10 stone"
+                  "41:00: 46 food, 33 wood, 28 gold, 9 stone"
                 ],
                 [
                   "Weak to",
-                  "Halberdiers and monks; clear their ranged units"
+                  "Mass cavalry; fall back without a front line"
                 ]
               ]
             },
             {
-              "title": "Light Cavalry + trebuchets",
+              "title": "Heavy cavalry archers + light cavalry + cannons",
               "lines": [
                 [
                   "Games",
-                  "12 of 63, won 8"
+                  "All 1v1: 8 of 52, won 4 · few games"
                 ],
                 [
                   "Best when",
-                  "Short on gold; to hit siege, monks and villagers"
+                  "You went cavalry archers on an open map"
                 ],
                 [
                   "Trained",
-                  "91 Light Cavalry, 4 trebuchets"
+                  "70 cavalry archers, 55 light cavalry, 6 cannons"
+                ],
+                [
+                  "Timing",
+                  "Imperial 40:00, Heavy Cavalry Archer 42:20"
                 ],
                 [
                   "Upgrades",
-                  "Bracer → Chemistry → cavalry armor III → Iron Casting"
+                  "Bracer + Chemistry → Heavy CA → armor III"
                 ],
                 [
                   "Villagers",
-                  "52 food, 40 wood, 28 gold, 15 stone"
+                  "45:00: 53 food, 38 wood, 30 gold, 16 stone"
                 ],
                 [
                   "Weak to",
-                  "Halberdiers and camels"
+                  "Elite Skirmishers and camels"
                 ]
               ]
             },
@@ -16941,23 +16949,27 @@
               "lines": [
                 [
                   "Games",
-                  "10 of 63, won 6"
+                  "All 1v1: 12 of 52, won 7"
                 ],
                 [
                   "Best when",
-                  "They have archers or cavalry archers, or you lack gold"
+                  "They mass archers, or you lack gold"
                 ],
                 [
                   "Trained",
-                  "57 Imperial Skirmishers, 3 cannons, 3 trebuchets"
+                  "138 skirmishers, 3 cannons, 3 trebuchets"
+                ],
+                [
+                  "Timing",
+                  "Imperial 35:40, Imperial Skirmisher 40:00"
                 ],
                 [
                   "Upgrades",
-                  "Bracer → Chemistry → Imperial Skirmisher → archer armor III"
+                  "Bracer + Chemistry → Imp. Skirmisher → armor III"
                 ],
                 [
                   "Villagers",
-                  "44 food, 52 wood, 12 gold, 14 stone"
+                  "40:40: 44 food, 47 wood, 21 gold, 13 stone"
                 ],
                 [
                   "Weak to",

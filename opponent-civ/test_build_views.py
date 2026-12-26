@@ -273,7 +273,7 @@ class BuildViewTests(unittest.TestCase):
             if app.stage:
                 self.assertEqual(up(app.opening_cards), 0)
                 self.assertEqual(up(app.army_cards), len(app.armies[app.stage]['columns']))
-        self.assertEqual(seen[1:4], ['越南阿拉伯單挑・單靶場封建應對', '越南阿拉伯單挑・單靶場小弓後續', '越南阿拉伯單挑・帝王組合（各種開局）'])
+        self.assertEqual(seen[1:4], ['越南阿拉伯單挑・單靶場封建應對', '越南阿拉伯單挑・單靶場小弓後續', '越南阿拉伯單挑・單靶場小弓帝王'])
         self.assertEqual(seen[3], seen[5])
         self.assertIn('弩兵', app.army_columns[0][0].cget('text') + app.army_columns[1][0].cget('text') if app.show_stage(2) is None else '')
         for _ in range(4):  # a touchpad's small steps make one notch
