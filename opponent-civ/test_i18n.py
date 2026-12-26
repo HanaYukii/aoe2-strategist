@@ -41,6 +41,9 @@ class TranslationTests(unittest.TestCase):
         self.assertEqual(len(zh['reference_sheets']), len(en['reference_sheets']))
         self.assertEqual([(c['civ'],[len(x['lines']) for x in c['columns']]) for c in zh['opening_cards']],
                          [(c['civ'],[len(x['lines']) for x in c['columns']]) for c in en['opening_cards']])
+        armies = lambda data: [(c['civ'], c['map_ids'], [[len(x['lines']) for x in p['columns']] for p in c['pages']]) for c in data['army_cards']]
+        self.assertEqual(armies(zh), armies(en))
+        self.assertNotRegex(str(en['army_cards']), r'[\u3000-\u9fff]')
         for a,b in zip(zh['reference_sheets'], en['reference_sheets']):
             for field in ('id', 'civ', 'build_ids', 'maps', 'map_note_ids', 'era'):
                 self.assertEqual(a.get(field), b.get(field))

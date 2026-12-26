@@ -205,6 +205,7 @@
   "平均 ": "Average ",
   "「{0}」還沒有預設流程": "No default opening for {0} yet",
   "「{0}」先照{1}": "{0}: no card yet, start from {1}",
+  "開局": "Opening",
   "選一場對局，這裡會顯示預設流程": "Pick a match to see its default opening",
   "流程庫沒有適合這張圖的流程，可到「流程庫」自己挑": "No guide in the library fits this map. Pick one from the Build library."
 }

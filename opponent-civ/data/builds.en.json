@@ -14230,5 +14230,3381 @@
         "label": "Naval quick reference →"
       }
     }
+  ],
+  "army_cards": [
+    {
+      "civ": "romans",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "similar_ids": [
+        26,
+        27,
+        42,
+        71,
+        73,
+        75,
+        84,
+        103,
+        150,
+        157,
+        161,
+        163,
+        167,
+        170,
+        177,
+        188,
+        192
+      ],
+      "map": "Arabia",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Romans Arabia · Feudal Age armies",
+          "columns": [
+            {
+              "title": "MAA",
+              "lines": [
+                [
+                  "Games",
+                  "73 of 248, won 50"
+                ],
+                [
+                  "Best when",
+                  "They open archers or skirmishers: hit early"
+                ],
+                [
+                  "Trained",
+                  "15 MAA, 10 skirmishers"
+                ],
+                [
+                  "Upgrades",
+                  "Man-at-Arms → Double-Bit Axe → infantry armor I → Horse Collar"
+                ],
+                [
+                  "Villagers",
+                  "16 food, 8 wood, 2 gold"
+                ],
+                [
+                  "Weak to",
+                  "Archer kiting: bring skirmishers"
+                ]
+              ]
+            },
+            {
+              "title": "Skirmishers + MAA",
+              "lines": [
+                [
+                  "Games",
+                  "77 of 248, won 41"
+                ],
+                [
+                  "Best when",
+                  "They open archers or skirmishers"
+                ],
+                [
+                  "Trained",
+                  "14 skirmishers, 6 MAA"
+                ],
+                [
+                  "Upgrades",
+                  "Man-at-Arms → Double-Bit Axe → Fletching → Horse Collar → archer armor I"
+                ],
+                [
+                  "Villagers",
+                  "15 food, 10 wood, 2 gold"
+                ],
+                [
+                  "Weak to",
+                  "Scouts and MAA"
+                ]
+              ]
+            },
+            {
+              "title": "Archers + skirmishers",
+              "lines": [
+                [
+                  "Games",
+                  "61 of 248, won 33"
+                ],
+                [
+                  "Best when",
+                  "They go MAA or spears; vs archers add skirms"
+                ],
+                [
+                  "Trained",
+                  "15 archers, 5 skirmishers"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Fletching → Horse Collar"
+                ],
+                [
+                  "Villagers",
+                  "14 food, 9 wood, 3 gold"
+                ],
+                [
+                  "Weak to",
+                  "Massed skirmishers, scouts on your archers"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Romans Arabia · Castle Age armies",
+          "columns": [
+            {
+              "title": "Long Swords + scorpions + rams",
+              "lines": [
+                [
+                  "Games",
+                  "61 of 196, won 46"
+                ],
+                [
+                  "Best when",
+                  "Their crossbows are few: push the TC"
+                ],
+                [
+                  "Trained",
+                  "33 Long Swords, 7 scorpions, 3 rams"
+                ],
+                [
+                  "Upgrades",
+                  "Long Swordsman → infantry armor II + Squires → Bow Saw → Forging"
+                ],
+                [
+                  "Villagers",
+                  "22 food, 16 wood, 8 gold"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels and massed crossbows"
+                ]
+              ]
+            },
+            {
+              "title": "Knights + monks",
+              "lines": [
+                [
+                  "Games",
+                  "57 of 196, won 25"
+                ],
+                [
+                  "Best when",
+                  "They have crossbows or mangonels, or to raid"
+                ],
+                [
+                  "Trained",
+                  "34 knights, 4 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Bloodlines → cavalry armor I → Bow Saw → Husbandry → cavalry armor II"
+                ],
+                [
+                  "Villagers",
+                  "22 food, 16 wood, 9 gold"
+                ],
+                [
+                  "Weak to",
+                  "Pikes, camels and monks"
+                ]
+              ]
+            },
+            {
+              "title": "Crossbows + mangonels",
+              "lines": [
+                [
+                  "Games",
+                  "24 of 196, won 15"
+                ],
+                [
+                  "Best when",
+                  "You already have archers from Feudal"
+                ],
+                [
+                  "Trained",
+                  "34 crossbows, 4 mangonels"
+                ],
+                [
+                  "Upgrades",
+                  "Crossbow + Bodkin → archer armor I → Bow Saw → Ballistics"
+                ],
+                [
+                  "Villagers",
+                  "16 food, 21 wood, 10 gold"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels, Elite Skirmishers: spread out"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Romans Arabia · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Legionaries + pikes + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "19 of 60, won 13"
+                ],
+                [
+                  "Best when",
+                  "Pushing into halbs, skirmishers or infantry"
+                ],
+                [
+                  "Trained",
+                  "56 Legionaries, 22 pikes, 5 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Legionary → Blast Furnace"
+                ],
+                [
+                  "Villagers",
+                  "55 food, 40 wood, 23 gold, 8 stone"
+                ],
+                [
+                  "Weak to",
+                  "Hand cannons, bombard cannons, onagers"
+                ]
+              ]
+            },
+            {
+              "title": "Cavaliers + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "13 of 60, won 6"
+                ],
+                [
+                  "Best when",
+                  "They have arbalesters, skirmishers or siege"
+                ],
+                [
+                  "Trained",
+                  "26 Cavaliers, 4 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "cavalry armor III → Cavalier → Chemistry"
+                ],
+                [
+                  "Villagers",
+                  "52 food, 36 wood, 24 gold, 13 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and camels"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "romans",
+      "map_ids": [
+        29,
+        195
+      ],
+      "similar_ids": [
+        189,
+        191
+      ],
+      "map": "Arena",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Romans Arena · Feudal Age armies",
+          "columns": [
+            {
+              "title": "No army, straight to Castle",
+              "lines": [
+                [
+                  "Games",
+                  "10 of 21, won 5"
+                ],
+                [
+                  "Best when",
+                  "No early attack coming: click Castle"
+                ],
+                [
+                  "Trained",
+                  "No army"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → save for Castle"
+                ],
+                [
+                  "Villagers",
+                  "13 food, 11 wood, 3 gold"
+                ],
+                [
+                  "Weak to",
+                  "A Feudal attack: add spears or skirmishers"
+                ]
+              ]
+            },
+            {
+              "title": "Scouts",
+              "lines": [
+                [
+                  "Games",
+                  "8 of 21, won 6 · few games"
+                ],
+                [
+                  "Best when",
+                  "Scout them, then light cavalry for relics"
+                ],
+                [
+                  "Trained",
+                  "4 scouts"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar"
+                ],
+                [
+                  "Villagers",
+                  "15 food, 10 wood, 2 gold"
+                ],
+                [
+                  "Weak to",
+                  "Spearmen"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Romans Arena · Castle Age armies",
+          "columns": [
+            {
+              "title": "Knights + monks",
+              "lines": [
+                [
+                  "Games",
+                  "4 of 16, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have crossbows or mangonels, or to raid"
+                ],
+                [
+                  "Trained",
+                  "20 knights, 2 monks"
+                ],
+                [
+                  "Upgrades",
+                  "cavalry armor I → Bloodlines → Bow Saw → Wheelbarrow"
+                ],
+                [
+                  "Villagers",
+                  "19 food, 13 wood, 4 gold"
+                ],
+                [
+                  "Weak to",
+                  "Pikes, camels and monks"
+                ]
+              ]
+            },
+            {
+              "title": "Long Swords + scorpions + mangonels",
+              "lines": [
+                [
+                  "Games",
+                  "4 of 16, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "Their crossbows are few: push the TC"
+                ],
+                [
+                  "Trained",
+                  "16 Long Swords, 6 scorpions, 5 mangonels"
+                ],
+                [
+                  "Upgrades",
+                  "infantry armor I → Man-at-Arms → Long Swordsman → Wheelbarrow"
+                ],
+                [
+                  "Villagers",
+                  "18 food, 13 wood, 4 gold"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels and massed crossbows"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Romans Arena · Imperial Age armies (others: under 3 games)",
+          "columns": [
+            {
+              "title": "Legionaries + rams + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "5 of 13, won 3 · few games"
+                ],
+                [
+                  "Best when",
+                  "Pushing into halbs, skirmishers or infantry"
+                ],
+                [
+                  "Trained",
+                  "114 Legionaries, 8 rams, 9 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Chemistry → Legionary → Iron Casting → Conscription → Blast Furnace"
+                ],
+                [
+                  "Villagers",
+                  "46 food, 53 wood, 14 gold, 5 stone"
+                ],
+                [
+                  "Weak to",
+                  "Hand cannons, bombard cannons, onagers"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "burgundians",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "similar_ids": [
+        26,
+        27,
+        42,
+        71,
+        73,
+        75,
+        84,
+        103,
+        150,
+        157,
+        161,
+        163,
+        167,
+        170,
+        177,
+        188,
+        192
+      ],
+      "map": "Arabia",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Burgundians Arabia · Feudal Age armies",
+          "columns": [
+            {
+              "title": "Skirmishers + Flemish Militia",
+              "lines": [
+                [
+                  "Games",
+                  "12 of 26, won 6"
+                ],
+                [
+                  "Best when",
+                  "They open archers or skirmishers"
+                ],
+                [
+                  "Trained",
+                  "14 skirmishers, 6 Flemish Militia"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → Horse Collar → Fletching → archer armor I"
+                ],
+                [
+                  "Villagers",
+                  "16 food, 10 wood, 2 gold"
+                ],
+                [
+                  "Weak to",
+                  "Scouts and MAA"
+                ]
+              ]
+            },
+            {
+              "title": "Archers",
+              "lines": [
+                [
+                  "Games",
+                  "7 of 26, won 3 · few games"
+                ],
+                [
+                  "Best when",
+                  "They go MAA or spears; vs archers add skirms"
+                ],
+                [
+                  "Trained",
+                  "20 archers"
+                ],
+                [
+                  "Upgrades",
+                  "Fletching → Bow Saw → Horse Collar → Gold Mining"
+                ],
+                [
+                  "Villagers",
+                  "13 food, 10 wood, 3 gold"
+                ],
+                [
+                  "Weak to",
+                  "Massed skirmishers, scouts on your archers"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Burgundians Arabia · Castle Age armies",
+          "columns": [
+            {
+              "title": "Knights + skirmishers + monks",
+              "lines": [
+                [
+                  "Games",
+                  "9 of 23, won 6 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have crossbows or mangonels, or to raid"
+                ],
+                [
+                  "Trained",
+                  "38 knights, 31 skirmishers, 4 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Bodkin → cavalry armor I + Forging → Cavalier → Husbandry → cavalry armor II"
+                ],
+                [
+                  "Villagers",
+                  "25 food, 15 wood, 12 gold"
+                ],
+                [
+                  "Weak to",
+                  "Pikes, camels and monks"
+                ]
+              ]
+            },
+            {
+              "title": "Coustilliers + knights + monks",
+              "lines": [
+                [
+                  "Games",
+                  "5 of 23, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "You have a castle and want one big charge"
+                ],
+                [
+                  "Trained",
+                  "58 Coustilliers, 24 knights, 7 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Bodkin → Husbandry → Wheelbarrow → cavalry armor I + Forging"
+                ],
+                [
+                  "Villagers",
+                  "17 food, 18 wood, 10 gold"
+                ],
+                [
+                  "Weak to",
+                  "Pikes; hit, back off, recharge"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Burgundians Arabia · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Paladins + skirmishers + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "6 of 15, won 5 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have arbalesters, skirmishers or siege"
+                ],
+                [
+                  "Trained",
+                  "42 Paladins, 14 skirmishers, 2 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "cavalry armor III → Paladin → Blast Furnace → Chemistry"
+                ],
+                [
+                  "Villagers",
+                  "50 food, 38 wood, 32 gold, 9 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and camels"
+                ]
+              ]
+            },
+            {
+              "title": "Coustilliers + skirmishers + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "4 of 15, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "You have a castle and want one big charge"
+                ],
+                [
+                  "Trained",
+                  "60 Coustilliers, 39 skirmishers, 5 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "cavalry armor III → Conscription → Elite Coustillier → Iron Casting"
+                ],
+                [
+                  "Villagers",
+                  "56 food, 47 wood, 20 gold, 10 stone"
+                ],
+                [
+                  "Weak to",
+                  "Pikes; hit, back off, recharge"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "burgundians",
+      "map_ids": [
+        29,
+        195
+      ],
+      "similar_ids": [
+        189,
+        191
+      ],
+      "map": "Arena",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Burgundians Arena · Feudal Age armies",
+          "columns": [
+            {
+              "title": "Scouts",
+              "lines": [
+                [
+                  "Games",
+                  "38 of 81, won 22"
+                ],
+                [
+                  "Best when",
+                  "Scout them, then light cavalry for relics"
+                ],
+                [
+                  "Trained",
+                  "4 scouts"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw"
+                ],
+                [
+                  "Villagers",
+                  "14 food, 10 wood, 3 gold"
+                ],
+                [
+                  "Weak to",
+                  "Spearmen"
+                ]
+              ]
+            },
+            {
+              "title": "No army, straight to Castle",
+              "lines": [
+                [
+                  "Games",
+                  "28 of 81, won 15"
+                ],
+                [
+                  "Best when",
+                  "No early attack coming: click Castle"
+                ],
+                [
+                  "Trained",
+                  "No army"
+                ],
+                [
+                  "Upgrades",
+                  "Horse Collar → Bow Saw → Heavy Plow"
+                ],
+                [
+                  "Villagers",
+                  "12 food, 11 wood, 2 gold"
+                ],
+                [
+                  "Weak to",
+                  "A Feudal attack: add spears or skirmishers"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Burgundians Arena · Castle Age armies",
+          "columns": [
+            {
+              "title": "Light cav + monks",
+              "lines": [
+                [
+                  "Games",
+                  "16 of 76, won 12"
+                ],
+                [
+                  "Best when",
+                  "Take relics and stall, main army later"
+                ],
+                [
+                  "Trained",
+                  "9 light cav, 3 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Husbandry → Light Cavalry → Wheelbarrow → Forging → Hand Cart"
+                ],
+                [
+                  "Villagers",
+                  "18 food, 12 wood, 2 gold"
+                ],
+                [
+                  "Weak to",
+                  "Pikes and camels"
+                ]
+              ]
+            },
+            {
+              "title": "Flemish Militia + rams + monks",
+              "lines": [
+                [
+                  "Games",
+                  "16 of 76, won 10"
+                ],
+                [
+                  "Best when",
+                  "They have cavalry or infantry: push with rams"
+                ],
+                [
+                  "Trained",
+                  "18 Flemish Militia, 9 rams, 4 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Heavy Plow → Wheelbarrow → Gold Mining → infantry armor I"
+                ],
+                [
+                  "Villagers",
+                  "18 food, 11 wood, 4 gold"
+                ],
+                [
+                  "Weak to",
+                  "Massed archers and mangonels"
+                ]
+              ]
+            },
+            {
+              "title": "Knights + mangonels + monks",
+              "lines": [
+                [
+                  "Games",
+                  "14 of 76, won 9"
+                ],
+                [
+                  "Best when",
+                  "They have crossbows or mangonels, or to raid"
+                ],
+                [
+                  "Trained",
+                  "9 knights, 3 mangonels, 3 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Wheelbarrow → Heavy Plow → Gold Mining → Hand Cart → Cavalier"
+                ],
+                [
+                  "Villagers",
+                  "22 food, 15 wood, 2 gold"
+                ],
+                [
+                  "Weak to",
+                  "Pikes, camels and monks"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Burgundians Arena · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Hand cannons + bombard cannons + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "19 of 65, won 14"
+                ],
+                [
+                  "Best when",
+                  "They have halbs or infantry"
+                ],
+                [
+                  "Trained",
+                  "43 hand cannons, 9 bombard cannons, 4 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Chemistry → archer armor II → Conscription"
+                ],
+                [
+                  "Villagers",
+                  "36 food, 34 wood, 24 gold, 9 stone"
+                ],
+                [
+                  "Weak to",
+                  "Skirms, arbalesters, onagers: keep a front line"
+                ]
+              ]
+            },
+            {
+              "title": "Paladins + bombard cannons + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "16 of 65, won 10"
+                ],
+                [
+                  "Best when",
+                  "They have arbalesters, skirmishers or siege"
+                ],
+                [
+                  "Trained",
+                  "124 Paladins, 7 bombard cannons, 6 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "cavalry armor II → Paladin → cavalry armor III → Iron Casting → Conscription"
+                ],
+                [
+                  "Villagers",
+                  "51 food, 36 wood, 29 gold, 8 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and camels"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "chinese",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "similar_ids": [
+        26,
+        27,
+        42,
+        71,
+        73,
+        75,
+        84,
+        103,
+        150,
+        157,
+        161,
+        163,
+        167,
+        170,
+        177,
+        188,
+        192
+      ],
+      "map": "Arabia",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Chinese Arabia · Feudal Age armies",
+          "columns": [
+            {
+              "title": "Archers + skirmishers",
+              "lines": [
+                [
+                  "Games",
+                  "50 of 98, won 22"
+                ],
+                [
+                  "Best when",
+                  "They go MAA or spears; vs archers add skirms"
+                ],
+                [
+                  "Trained",
+                  "18 archers, 8 skirmishers"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Fletching → archer armor I → Horse Collar → Gold Mining"
+                ],
+                [
+                  "Villagers",
+                  "14 food, 11 wood, 4 gold"
+                ],
+                [
+                  "Weak to",
+                  "Massed skirmishers, scouts on your archers"
+                ]
+              ]
+            },
+            {
+              "title": "Scouts + spears",
+              "lines": [
+                [
+                  "Games",
+                  "22 of 98, won 10"
+                ],
+                [
+                  "Best when",
+                  "They open archers or skirmishers"
+                ],
+                [
+                  "Trained",
+                  "9 scouts, 3 spears"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → cavalry armor I + Forging → Bloodlines"
+                ],
+                [
+                  "Villagers",
+                  "20 food, 8 wood"
+                ],
+                [
+                  "Weak to",
+                  "Spearmen and full walls"
+                ]
+              ]
+            },
+            {
+              "title": "Skirmishers + scouts",
+              "lines": [
+                [
+                  "Games",
+                  "23 of 98, won 14"
+                ],
+                [
+                  "Best when",
+                  "They open archers or skirmishers"
+                ],
+                [
+                  "Trained",
+                  "17 skirmishers, 4 scouts"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → Fletching → archer armor I"
+                ],
+                [
+                  "Villagers",
+                  "17 food, 11 wood"
+                ],
+                [
+                  "Weak to",
+                  "Scouts and MAA"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Chinese Arabia · Castle Age armies",
+          "columns": [
+            {
+              "title": "Knights + monks",
+              "lines": [
+                [
+                  "Games",
+                  "29 of 93, won 15"
+                ],
+                [
+                  "Best when",
+                  "They have crossbows or mangonels, or to raid"
+                ],
+                [
+                  "Trained",
+                  "35 knights, 4 monks"
+                ],
+                [
+                  "Upgrades",
+                  "cavalry armor I → Bow Saw → Bloodlines → Forging → cavalry armor II"
+                ],
+                [
+                  "Villagers",
+                  "22 food, 17 wood, 9 gold"
+                ],
+                [
+                  "Weak to",
+                  "Pikes, camels and monks"
+                ]
+              ]
+            },
+            {
+              "title": "Crossbows + rocket carts",
+              "lines": [
+                [
+                  "Games",
+                  "27 of 93, won 10"
+                ],
+                [
+                  "Best when",
+                  "You already have archers from Feudal"
+                ],
+                [
+                  "Trained",
+                  "27 crossbows, 5 rocket carts"
+                ],
+                [
+                  "Upgrades",
+                  "Crossbow + Bodkin → Bow Saw → Ballistics → Wheelbarrow"
+                ],
+                [
+                  "Villagers",
+                  "19 food, 20 wood, 10 gold"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels, Elite Skirmishers: spread out"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Chinese Arabia · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Cavaliers + skirmishers + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "9 of 38, won 7 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have arbalesters, skirmishers or siege"
+                ],
+                [
+                  "Trained",
+                  "24 Cavaliers, 28 skirmishers, 2 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Cavalier → cavalry armor III → Chemistry"
+                ],
+                [
+                  "Villagers",
+                  "60 food, 50 wood, 32 gold, 5 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and camels"
+                ]
+              ]
+            },
+            {
+              "title": "Chu Ko Nu + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "7 of 38, won 4 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have infantry or halbs"
+                ],
+                [
+                  "Trained",
+                  "25 Chu Ko Nu, 5 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → Conscription"
+                ],
+                [
+                  "Villagers",
+                  "40 food, 40 wood, 28 gold, 13 stone"
+                ],
+                [
+                  "Weak to",
+                  "Onagers and Elite Skirmishers"
+                ]
+              ]
+            },
+            {
+              "title": "Light cav + skirmishers + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "8 of 38, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "Low on gold; hit siege, monks and stray villagers"
+                ],
+                [
+                  "Trained",
+                  "81 light cav, 84 skirmishers, 6 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Husbandry → Chemistry → cavalry armor III"
+                ],
+                [
+                  "Villagers",
+                  "43 food, 42 wood, 21 gold, 11 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and camels"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "chinese",
+      "map_ids": [
+        29,
+        195
+      ],
+      "similar_ids": [
+        189,
+        191
+      ],
+      "map": "Arena",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Chinese Arena · Feudal Age armies (others: under 3 games)",
+          "columns": [
+            {
+              "title": "No army, straight to Castle",
+              "lines": [
+                [
+                  "Games",
+                  "14 of 17, won 8"
+                ],
+                [
+                  "Best when",
+                  "No early attack coming: click Castle"
+                ],
+                [
+                  "Trained",
+                  "No army"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → save for Castle"
+                ],
+                [
+                  "Villagers",
+                  "11 food, 10 wood, 2 gold, 2 stone"
+                ],
+                [
+                  "Weak to",
+                  "A Feudal attack: add spears or skirmishers"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Chinese Arena · Castle Age armies (others: under 3 games)",
+          "columns": [
+            {
+              "title": "Chu Ko Nu",
+              "lines": [
+                [
+                  "Games",
+                  "8 of 16, won 6 · few games"
+                ],
+                [
+                  "Best when",
+                  "You have a castle; vs pikes and infantry"
+                ],
+                [
+                  "Trained",
+                  "22 Chu Ko Nu"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → Fletching, Bodkin → Wheelbarrow → Ballistics"
+                ],
+                [
+                  "Villagers",
+                  "18 food, 15 wood, 2 gold, 2 stone"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels and Elite Skirmishers"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Chinese Arena · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Chu Ko Nu + rams + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "4 of 14, won 4 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have infantry or halbs"
+                ],
+                [
+                  "Trained",
+                  "104 Chu Ko Nu, 20 rams, 4 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Chemistry → Bracer → archer armor III → Elite Chu Ko Nu"
+                ],
+                [
+                  "Villagers",
+                  "39 food, 54 wood, 31 gold, 13 stone"
+                ],
+                [
+                  "Weak to",
+                  "Onagers and Elite Skirmishers"
+                ]
+              ]
+            },
+            {
+              "title": "Fire Lancers + crossbows + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "3 of 14, won 1 · few games"
+                ],
+                [
+                  "Best when",
+                  "They keep making siege"
+                ],
+                [
+                  "Trained",
+                  "71 Fire Lancers, 39 crossbows, 3 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → infantry armor II → Squires → Elite Fire Lancer"
+                ],
+                [
+                  "Villagers",
+                  "40 food, 36 wood, 29 gold, 8 stone"
+                ],
+                [
+                  "Weak to",
+                  "Massed archers"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "italians",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "similar_ids": [
+        26,
+        27,
+        42,
+        71,
+        73,
+        75,
+        84,
+        103,
+        150,
+        157,
+        161,
+        163,
+        167,
+        170,
+        177,
+        188,
+        192
+      ],
+      "map": "Arabia",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Italians Arabia · Feudal Age armies",
+          "columns": [
+            {
+              "title": "Archers",
+              "lines": [
+                [
+                  "Games",
+                  "24 of 36, won 15"
+                ],
+                [
+                  "Best when",
+                  "They go MAA or spears; vs archers add skirms"
+                ],
+                [
+                  "Trained",
+                  "16 archers"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Fletching → archer armor I → Gold Mining → Horse Collar"
+                ],
+                [
+                  "Villagers",
+                  "16 food, 8 wood, 3 gold"
+                ],
+                [
+                  "Weak to",
+                  "Massed skirmishers, scouts on your archers"
+                ]
+              ]
+            },
+            {
+              "title": "Scouts + spears",
+              "lines": [
+                [
+                  "Games",
+                  "6 of 36, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "They open archers or skirmishers"
+                ],
+                [
+                  "Trained",
+                  "7 scouts, 3 spears"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → Forging → Bloodlines"
+                ],
+                [
+                  "Villagers",
+                  "16 food, 8 wood"
+                ],
+                [
+                  "Weak to",
+                  "Spearmen and full walls"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Italians Arabia · Castle Age armies",
+          "columns": [
+            {
+              "title": "Crossbows + mangonels",
+              "lines": [
+                [
+                  "Games",
+                  "18 of 35, won 15"
+                ],
+                [
+                  "Best when",
+                  "You already have archers from Feudal"
+                ],
+                [
+                  "Trained",
+                  "36 crossbows, 3 mangonels"
+                ],
+                [
+                  "Upgrades",
+                  "Crossbow + Bodkin → Bow Saw → Ballistics → Wheelbarrow"
+                ],
+                [
+                  "Villagers",
+                  "17 food, 20 wood, 8 gold"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels, Elite Skirmishers: spread out"
+                ]
+              ]
+            },
+            {
+              "title": "Knights + monks",
+              "lines": [
+                [
+                  "Games",
+                  "5 of 35, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have crossbows or mangonels, or to raid"
+                ],
+                [
+                  "Trained",
+                  "16 knights, 8 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → cavalry armor I → Wheelbarrow → Bodkin"
+                ],
+                [
+                  "Villagers",
+                  "24 food, 12 wood, 10 gold, 1 stone"
+                ],
+                [
+                  "Weak to",
+                  "Pikes, camels and monks"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Italians Arabia · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Arbalesters + bombard cannons + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "5 of 15, won 4 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have infantry or halbs"
+                ],
+                [
+                  "Trained",
+                  "43 arbalesters, 4 bombard cannons, 4 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → Heavy Plow"
+                ],
+                [
+                  "Villagers",
+                  "41 food, 37 wood, 10 gold, 7 stone"
+                ],
+                [
+                  "Weak to",
+                  "Onagers and Elite Skirmishers"
+                ]
+              ]
+            },
+            {
+              "title": "Light cav + bombard cannons + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "5 of 15, won 4 · few games"
+                ],
+                [
+                  "Best when",
+                  "Low on gold; hit siege, monks and stray villagers"
+                ],
+                [
+                  "Trained",
+                  "102 light cav, 9 bombard cannons, 7 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Chemistry → Bracer → cavalry armor II–III → Hussar"
+                ],
+                [
+                  "Villagers",
+                  "50 food, 52 wood, 17 gold, 8 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and camels"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "italians",
+      "map_ids": [
+        29,
+        195
+      ],
+      "similar_ids": [
+        189,
+        191
+      ],
+      "map": "Arena",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Italians Arena · Feudal Age armies",
+          "columns": [
+            {
+              "title": "No army, straight to Castle",
+              "lines": [
+                [
+                  "Games",
+                  "31 of 50, won 15"
+                ],
+                [
+                  "Best when",
+                  "No early attack coming: click Castle"
+                ],
+                [
+                  "Trained",
+                  "No army"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → save for Castle"
+                ],
+                [
+                  "Villagers",
+                  "12 food, 8 wood, 2 gold"
+                ],
+                [
+                  "Weak to",
+                  "A Feudal attack: add spears or skirmishers"
+                ]
+              ]
+            },
+            {
+              "title": "Archers",
+              "lines": [
+                [
+                  "Games",
+                  "13 of 50, won 7"
+                ],
+                [
+                  "Best when",
+                  "They go MAA or spears; vs archers add skirms"
+                ],
+                [
+                  "Trained",
+                  "44 archers"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Fletching → archer armor I → Horse Collar"
+                ],
+                [
+                  "Villagers",
+                  "12 food, 8 wood, 3 gold"
+                ],
+                [
+                  "Weak to",
+                  "Massed skirmishers, scouts on your archers"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Italians Arena · Castle Age armies",
+          "columns": [
+            {
+              "title": "Genoese + monks",
+              "lines": [
+                [
+                  "Games",
+                  "23 of 41, won 13"
+                ],
+                [
+                  "Best when",
+                  "You have a castle; vs knights, camels, elephants"
+                ],
+                [
+                  "Trained",
+                  "12 Genoese, 2 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → Wheelbarrow → Gold Mining → Fletching → Ballistics"
+                ],
+                [
+                  "Villagers",
+                  "19 food, 11 wood, 4 gold, 2 stone"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels; shorter range than crossbows"
+                ]
+              ]
+            },
+            {
+              "title": "Crossbows",
+              "lines": [
+                [
+                  "Games",
+                  "12 of 41, won 7"
+                ],
+                [
+                  "Best when",
+                  "You already have archers from Feudal"
+                ],
+                [
+                  "Trained",
+                  "38 crossbows"
+                ],
+                [
+                  "Upgrades",
+                  "Crossbow + Bodkin → Bow Saw → Ballistics → Wheelbarrow"
+                ],
+                [
+                  "Villagers",
+                  "16 food, 16 wood, 6 gold"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels, Elite Skirmishers: spread out"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Italians Arena · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Genoese + bombard cannons + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "15 of 36, won 7"
+                ],
+                [
+                  "Best when",
+                  "They have cavalry; bombards hit siege"
+                ],
+                [
+                  "Trained",
+                  "74 Genoese, 12 bombard cannons, 3 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → archer armor → Conscription → Elite Genoese Crossbowman"
+                ],
+                [
+                  "Villagers",
+                  "32 food, 30 wood, 18 gold, 12 stone"
+                ],
+                [
+                  "Weak to",
+                  "Onagers and Elite Skirmishers"
+                ]
+              ]
+            },
+            {
+              "title": "Condottieri + bombard cannons + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "8 of 36, won 7 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have hand cannons, or to push castles fast"
+                ],
+                [
+                  "Trained",
+                  "111 Condottieri, 13 bombard cannons, 4 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Chemistry → Bracer → infantry armor III → Conscription → Iron Casting"
+                ],
+                [
+                  "Villagers",
+                  "39 food, 44 wood, 30 gold, 9 stone"
+                ],
+                [
+                  "Weak to",
+                  "Arbalesters and cavalry"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "spanish",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "similar_ids": [
+        26,
+        27,
+        42,
+        71,
+        73,
+        75,
+        84,
+        103,
+        150,
+        157,
+        161,
+        163,
+        167,
+        170,
+        177,
+        188,
+        192
+      ],
+      "map": "Arabia",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Spanish Arabia · Feudal Age armies",
+          "columns": [
+            {
+              "title": "Skirmishers + archers",
+              "lines": [
+                [
+                  "Games",
+                  "18 of 34, won 11"
+                ],
+                [
+                  "Best when",
+                  "They open archers or skirmishers"
+                ],
+                [
+                  "Trained",
+                  "12 skirmishers, 4 archers, 4 scouts"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → Fletching → archer armor I"
+                ],
+                [
+                  "Villagers",
+                  "16 food, 10 wood"
+                ],
+                [
+                  "Weak to",
+                  "Scouts and MAA"
+                ]
+              ]
+            },
+            {
+              "title": "Scouts + spears",
+              "lines": [
+                [
+                  "Games",
+                  "9 of 34, won 6 · few games"
+                ],
+                [
+                  "Best when",
+                  "They open archers or skirmishers"
+                ],
+                [
+                  "Trained",
+                  "5 scouts, 3 spears"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → Bloodlines → cavalry armor I"
+                ],
+                [
+                  "Villagers",
+                  "15 food, 11 wood"
+                ],
+                [
+                  "Weak to",
+                  "Spearmen and full walls"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Spanish Arabia · Castle Age armies",
+          "columns": [
+            {
+              "title": "Conquistadors + mangonels",
+              "lines": [
+                [
+                  "Games",
+                  "19 of 36, won 9"
+                ],
+                [
+                  "Best when",
+                  "You have a castle; vs infantry and pikes"
+                ],
+                [
+                  "Trained",
+                  "23 Conquistadors, 4 mangonels"
+                ],
+                [
+                  "Upgrades",
+                  "archer armor I → Bow Saw → archer armor II → Bloodlines"
+                ],
+                [
+                  "Villagers",
+                  "20 food, 12 wood, 6 gold, 5 stone"
+                ],
+                [
+                  "Weak to",
+                  "Massed crossbows, skirmishers, camels"
+                ]
+              ]
+            },
+            {
+              "title": "Knights + Conquistadors + Missionaries",
+              "lines": [
+                [
+                  "Games",
+                  "10 of 36, won 6"
+                ],
+                [
+                  "Best when",
+                  "They have crossbows or mangonels, or to raid"
+                ],
+                [
+                  "Trained",
+                  "40 knights, 8 Conquistadors, 4 Missionaries"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → cavalry armor I → Bloodlines → cavalry armor II → Husbandry"
+                ],
+                [
+                  "Villagers",
+                  "24 food, 16 wood, 8 gold"
+                ],
+                [
+                  "Weak to",
+                  "Pikes, camels and monks"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Spanish Arabia · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Cavaliers + skirmishers",
+              "lines": [
+                [
+                  "Games",
+                  "5 of 12, won 3 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have arbalesters, skirmishers or siege"
+                ],
+                [
+                  "Trained",
+                  "32 Cavaliers, 12 skirmishers"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Cavalier → cavalry armor III"
+                ],
+                [
+                  "Villagers",
+                  "67 food, 35 wood, 30 gold, 14 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and camels"
+                ]
+              ]
+            },
+            {
+              "title": "Conquistadors + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "3 of 12, won 1 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have infantry or halbs: hit and run"
+                ],
+                [
+                  "Trained",
+                  "17 Conquistadors, 10 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Elite Conquistador → archer armor III → Conscription"
+                ],
+                [
+                  "Villagers",
+                  "42 food, 46 wood, 16 gold, 10 stone"
+                ],
+                [
+                  "Weak to",
+                  "Arbalesters, Elite Skirmishers, camels"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "spanish",
+      "map_ids": [
+        29,
+        195
+      ],
+      "similar_ids": [
+        189,
+        191
+      ],
+      "map": "Arena",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Spanish Arena · Feudal Age armies",
+          "columns": [
+            {
+              "title": "No army, straight to Castle",
+              "lines": [
+                [
+                  "Games",
+                  "26 of 30, won 15"
+                ],
+                [
+                  "Best when",
+                  "No early attack coming: click Castle"
+                ],
+                [
+                  "Trained",
+                  "No army"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → save for Castle"
+                ],
+                [
+                  "Villagers",
+                  "12 food, 8 wood, 2 gold, 4 stone"
+                ],
+                [
+                  "Weak to",
+                  "A Feudal attack: add spears or skirmishers"
+                ]
+              ]
+            },
+            {
+              "title": "Scouts",
+              "lines": [
+                [
+                  "Games",
+                  "4 of 30, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "Scout them, then light cavalry for relics"
+                ],
+                [
+                  "Trained",
+                  "3 scouts"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar"
+                ],
+                [
+                  "Villagers",
+                  "14 food, 8 wood, 1 gold, 1 stone"
+                ],
+                [
+                  "Weak to",
+                  "Spearmen"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Spanish Arena · Castle Age armies",
+          "columns": [
+            {
+              "title": "Conquistadors + rams",
+              "lines": [
+                [
+                  "Games",
+                  "21 of 28, won 12"
+                ],
+                [
+                  "Best when",
+                  "You have a castle; vs infantry and pikes"
+                ],
+                [
+                  "Trained",
+                  "21 Conquistadors, 5 rams"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → Wheelbarrow → archer armor I"
+                ],
+                [
+                  "Villagers",
+                  "14 food, 10 wood, 7 gold, 2 stone"
+                ],
+                [
+                  "Weak to",
+                  "Massed crossbows, skirmishers, camels"
+                ]
+              ]
+            },
+            {
+              "title": "Missionaries + pikes",
+              "lines": [
+                [
+                  "Games",
+                  "5 of 28, won 3 · few games"
+                ],
+                [
+                  "Best when",
+                  "Take the relics and boom"
+                ],
+                [
+                  "Trained",
+                  "4 Missionaries, 3 pikes"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → Wheelbarrow → Gold Mining → Hand Cart → Heavy Plow"
+                ],
+                [
+                  "Villagers",
+                  "22 food, 13 wood, 3 gold"
+                ],
+                [
+                  "Weak to",
+                  "Light cavalry on your monks"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Spanish Arena · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Conquistadors + light cav + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "6 of 18, won 5 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have infantry or halbs: hit and run"
+                ],
+                [
+                  "Trained",
+                  "50 Conquistadors, 10 light cav, 6 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "archer armor III → Conscription → Chemistry → Elite Conquistador"
+                ],
+                [
+                  "Villagers",
+                  "47 food, 31 wood, 15 gold, 13 stone"
+                ],
+                [
+                  "Weak to",
+                  "Arbalesters, Elite Skirmishers, camels"
+                ]
+              ]
+            },
+            {
+              "title": "Paladins + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "5 of 18, won 3 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have arbalesters, skirmishers or siege"
+                ],
+                [
+                  "Trained",
+                  "184 Paladins, 3 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Cavalier → cavalry armor III → Paladin → Conscription → Blast Furnace"
+                ],
+                [
+                  "Villagers",
+                  "55 food, 39 wood, 33 gold, 13 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and camels"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "vietnamese",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "similar_ids": [
+        26,
+        27,
+        42,
+        71,
+        73,
+        75,
+        84,
+        103,
+        150,
+        157,
+        161,
+        163,
+        167,
+        170,
+        177,
+        188,
+        192
+      ],
+      "map": "Arabia",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Vietnamese Arabia · Feudal Age armies",
+          "columns": [
+            {
+              "title": "Archers + scouts",
+              "lines": [
+                [
+                  "Games",
+                  "36 of 57, won 19"
+                ],
+                [
+                  "Best when",
+                  "They go MAA or spears; vs archers add skirms"
+                ],
+                [
+                  "Trained",
+                  "18 archers, 5 scouts"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → Fletching → archer armor I → Gold Mining"
+                ],
+                [
+                  "Villagers",
+                  "13 food, 10 wood, 4 gold"
+                ],
+                [
+                  "Weak to",
+                  "Massed skirmishers, scouts on your archers"
+                ]
+              ]
+            },
+            {
+              "title": "Scouts + spears",
+              "lines": [
+                [
+                  "Games",
+                  "10 of 57, won 4"
+                ],
+                [
+                  "Best when",
+                  "They open archers or skirmishers"
+                ],
+                [
+                  "Trained",
+                  "12 scouts, 3 spears"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → Wheelbarrow → Bloodlines"
+                ],
+                [
+                  "Villagers",
+                  "16 food, 8 wood"
+                ],
+                [
+                  "Weak to",
+                  "Spearmen and full walls"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Vietnamese Arabia · Castle Age armies",
+          "columns": [
+            {
+              "title": "Crossbows + mangonels",
+              "lines": [
+                [
+                  "Games",
+                  "13 of 49, won 8"
+                ],
+                [
+                  "Best when",
+                  "You already have archers from Feudal"
+                ],
+                [
+                  "Trained",
+                  "26 crossbows, 2 mangonels"
+                ],
+                [
+                  "Upgrades",
+                  "Crossbow + Bodkin → Bow Saw → Ballistics → Wheelbarrow"
+                ],
+                [
+                  "Villagers",
+                  "22 food, 19 wood, 7 gold"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels, Elite Skirmishers: spread out"
+                ]
+              ]
+            },
+            {
+              "title": "Cavalry archers + mangonels + monks",
+              "lines": [
+                [
+                  "Games",
+                  "15 of 49, won 5"
+                ],
+                [
+                  "Best when",
+                  "Open ground to hit and run; vs infantry"
+                ],
+                [
+                  "Trained",
+                  "43 cavalry archers, 5 mangonels, 2 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Bodkin → Bow Saw → Bloodlines → Husbandry → Ballistics"
+                ],
+                [
+                  "Villagers",
+                  "19 food, 19 wood, 10 gold"
+                ],
+                [
+                  "Weak to",
+                  "Massed Elite Skirmishers and camels"
+                ]
+              ]
+            },
+            {
+              "title": "Knights + skirmishers",
+              "lines": [
+                [
+                  "Games",
+                  "8 of 49, won 6 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have crossbows or mangonels, or to raid"
+                ],
+                [
+                  "Trained",
+                  "22 knights, 11 skirmishers"
+                ],
+                [
+                  "Upgrades",
+                  "Bodkin → Bow Saw → Husbandry → cavalry armor II"
+                ],
+                [
+                  "Villagers",
+                  "26 food, 12 wood, 10 gold"
+                ],
+                [
+                  "Weak to",
+                  "Pikes, camels and monks"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Vietnamese Arabia · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Battle Elephants + light cav + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "5 of 25, won 4 · few games"
+                ],
+                [
+                  "Best when",
+                  "You can afford a frontal push"
+                ],
+                [
+                  "Trained",
+                  "33 Battle Elephants, 85 light cav, 4 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Chemistry → Bracer → Iron Casting → cavalry armor II → Elite Battle Elephant"
+                ],
+                [
+                  "Villagers",
+                  "49 food, 47 wood, 33 gold, 10 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halbs and monks: ranged units kill them first"
+                ]
+              ]
+            },
+            {
+              "title": "Imperial Skirmishers + bombard cannons + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "6 of 25, won 3 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have archers, or you are low on gold"
+                ],
+                [
+                  "Trained",
+                  "72 Imperial Skirmishers, 3 bombard cannons, 3 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → Imperial Skirmisher → archer armor III"
+                ],
+                [
+                  "Villagers",
+                  "46 food, 58 wood, 12 gold, 16 stone"
+                ],
+                [
+                  "Weak to",
+                  "Cavalry and onagers"
+                ]
+              ]
+            },
+            {
+              "title": "Light cav + Rattans + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "6 of 25, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "Low on gold; hit siege, monks and stray villagers"
+                ],
+                [
+                  "Trained",
+                  "98 light cav, 73 Rattans, 4 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → cavalry armor III → Iron Casting"
+                ],
+                [
+                  "Villagers",
+                  "48 food, 43 wood, 25 gold, 15 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and camels"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "vietnamese",
+      "map_ids": [
+        29,
+        195
+      ],
+      "similar_ids": [
+        189,
+        191
+      ],
+      "map": "Arena",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Vietnamese Arena · Feudal Age armies",
+          "columns": [
+            {
+              "title": "No army, straight to Castle",
+              "lines": [
+                [
+                  "Games",
+                  "36 of 52, won 17"
+                ],
+                [
+                  "Best when",
+                  "No early attack coming: click Castle"
+                ],
+                [
+                  "Trained",
+                  "No army"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → save for Castle"
+                ],
+                [
+                  "Villagers",
+                  "12 food, 9 wood, 2 gold"
+                ],
+                [
+                  "Weak to",
+                  "A Feudal attack: add spears or skirmishers"
+                ]
+              ]
+            },
+            {
+              "title": "Scouts",
+              "lines": [
+                [
+                  "Games",
+                  "9 of 52, won 5 · few games"
+                ],
+                [
+                  "Best when",
+                  "Scout them, then light cavalry for relics"
+                ],
+                [
+                  "Trained",
+                  "3 scouts"
+                ],
+                [
+                  "Upgrades",
+                  "Horse Collar → Double-Bit Axe"
+                ],
+                [
+                  "Villagers",
+                  "15 food, 10 wood, 2 gold"
+                ],
+                [
+                  "Weak to",
+                  "Spearmen"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Vietnamese Arena · Castle Age armies",
+          "columns": [
+            {
+              "title": "Rattans + mangonels + monks",
+              "lines": [
+                [
+                  "Games",
+                  "24 of 45, won 12"
+                ],
+                [
+                  "Best when",
+                  "You have a castle; vs archers and skirms"
+                ],
+                [
+                  "Trained",
+                  "14 Rattans, 3 mangonels, 4 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → Wheelbarrow → Heavy Plow → Fletching, Bodkin"
+                ],
+                [
+                  "Villagers",
+                  "20 food, 13 wood, 3 gold, 2 stone"
+                ],
+                [
+                  "Weak to",
+                  "Knights in melee: add pikes in front"
+                ]
+              ]
+            },
+            {
+              "title": "Battle Elephants + monks",
+              "lines": [
+                [
+                  "Games",
+                  "6 of 45, won 5 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have archers: a slow frontal push"
+                ],
+                [
+                  "Trained",
+                  "10 Battle Elephants, 4 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → Heavy Plow → Wheelbarrow → cavalry armor I"
+                ],
+                [
+                  "Villagers",
+                  "21 food, 15 wood, 2 gold"
+                ],
+                [
+                  "Weak to",
+                  "Pikes and monks"
+                ]
+              ]
+            },
+            {
+              "title": "Fire Lancers + mangonels",
+              "lines": [
+                [
+                  "Games",
+                  "7 of 45, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "They keep making siege"
+                ],
+                [
+                  "Trained",
+                  "8 Fire Lancers, 3 mangonels"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → Wheelbarrow → Heavy Plow → Squires"
+                ],
+                [
+                  "Villagers",
+                  "23 food, 14 wood, 3 gold"
+                ],
+                [
+                  "Weak to",
+                  "Massed archers"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Vietnamese Arena · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Battle Elephants + Rattans + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "12 of 40, won 9"
+                ],
+                [
+                  "Best when",
+                  "You can afford a frontal push"
+                ],
+                [
+                  "Trained",
+                  "51 Battle Elephants, 15 Rattans, 6 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Chemistry → cavalry armor III → Husbandry → Iron Casting → Elite Battle Elephant"
+                ],
+                [
+                  "Villagers",
+                  "62 food, 34 wood, 34 gold, 12 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halbs and monks: ranged units kill them first"
+                ]
+              ]
+            },
+            {
+              "title": "Rattans + bombard cannons + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "11 of 40, won 5"
+                ],
+                [
+                  "Best when",
+                  "They have archers, or to push castles"
+                ],
+                [
+                  "Trained",
+                  "26 Rattans, 7 bombard cannons, 4 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → Elite Rattan Archer → archer armor II"
+                ],
+                [
+                  "Villagers",
+                  "38 food, 38 wood, 28 gold, 18 stone"
+                ],
+                [
+                  "Weak to",
+                  "Massed cavalry: elephants or halbs in front"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "khmer",
+      "map_ids": [
+        9,
+        190,
+        216
+      ],
+      "similar_ids": [
+        26,
+        27,
+        42,
+        71,
+        73,
+        75,
+        84,
+        103,
+        150,
+        157,
+        161,
+        163,
+        167,
+        170,
+        177,
+        188,
+        192
+      ],
+      "map": "Arabia",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Khmer Arabia · Feudal Age armies",
+          "columns": [
+            {
+              "title": "Scouts",
+              "lines": [
+                [
+                  "Games",
+                  "38 of 64, won 22"
+                ],
+                [
+                  "Best when",
+                  "They open archers or skirmishers"
+                ],
+                [
+                  "Trained",
+                  "19 scouts"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → cavalry armor I + Forging → Bloodlines"
+                ],
+                [
+                  "Villagers",
+                  "16 food, 9 wood"
+                ],
+                [
+                  "Weak to",
+                  "Spearmen and full walls"
+                ]
+              ]
+            },
+            {
+              "title": "Archers + scouts",
+              "lines": [
+                [
+                  "Games",
+                  "19 of 64, won 10"
+                ],
+                [
+                  "Best when",
+                  "They go MAA or spears; vs archers add skirms"
+                ],
+                [
+                  "Trained",
+                  "16 archers, 6 scouts"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Fletching → Horse Collar → Gold Mining"
+                ],
+                [
+                  "Villagers",
+                  "14 food, 9 wood, 4 gold"
+                ],
+                [
+                  "Weak to",
+                  "Massed skirmishers, scouts on your archers"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Khmer Arabia · Castle Age armies",
+          "columns": [
+            {
+              "title": "Knights + light cav + monks",
+              "lines": [
+                [
+                  "Games",
+                  "28 of 61, won 15"
+                ],
+                [
+                  "Best when",
+                  "They have crossbows or mangonels, or to raid"
+                ],
+                [
+                  "Trained",
+                  "34 knights, 10 light cav, 4 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → Light Cavalry → Husbandry → cavalry armor II → Forging"
+                ],
+                [
+                  "Villagers",
+                  "24 food, 15 wood, 10 gold"
+                ],
+                [
+                  "Weak to",
+                  "Pikes, camels and monks"
+                ]
+              ]
+            },
+            {
+              "title": "Crossbows + monks",
+              "lines": [
+                [
+                  "Games",
+                  "10 of 61, won 4"
+                ],
+                [
+                  "Best when",
+                  "You already have archers from Feudal"
+                ],
+                [
+                  "Trained",
+                  "63 crossbows, 5 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Crossbow + Bodkin → Bow Saw → Wheelbarrow → Ballistics"
+                ],
+                [
+                  "Villagers",
+                  "16 food, 18 wood, 10 gold"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels, Elite Skirmishers: spread out"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Khmer Arabia · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Light cav + scorpions + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "5 of 19, won 3 · few games"
+                ],
+                [
+                  "Best when",
+                  "Low on gold; hit siege, monks and stray villagers"
+                ],
+                [
+                  "Trained",
+                  "172 light cav, 35 scorpions, 5 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "cavalry armor III → Chemistry → Hussar"
+                ],
+                [
+                  "Villagers",
+                  "72 food, 54 wood, 29 gold, 12 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and camels"
+                ]
+              ]
+            },
+            {
+              "title": "Arbalesters + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "4 of 19, won 1 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have infantry or halbs"
+                ],
+                [
+                  "Trained",
+                  "26 arbalesters, 4 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → Arbalester"
+                ],
+                [
+                  "Villagers",
+                  "36 food, 50 wood, 26 gold, 6 stone"
+                ],
+                [
+                  "Weak to",
+                  "Onagers and Elite Skirmishers"
+                ]
+              ]
+            },
+            {
+              "title": "Cavaliers + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "4 of 19, won 0 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have arbalesters, skirmishers or siege"
+                ],
+                [
+                  "Trained",
+                  "64 Cavaliers, 12 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "cavalry armor III → Cavalier → Iron Casting"
+                ],
+                [
+                  "Villagers",
+                  "49 food, 43 wood, 37 gold, 24 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and camels"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "khmer",
+      "map_ids": [
+        29,
+        195
+      ],
+      "similar_ids": [
+        189,
+        191
+      ],
+      "map": "Arena",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Khmer Arena · Feudal Age armies",
+          "columns": [
+            {
+              "title": "No army, straight to Castle",
+              "lines": [
+                [
+                  "Games",
+                  "44 of 50, won 23"
+                ],
+                [
+                  "Best when",
+                  "No early attack coming: click Castle"
+                ],
+                [
+                  "Trained",
+                  "No army"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar → save for Castle"
+                ],
+                [
+                  "Villagers",
+                  "14 food, 7 wood, 2 gold"
+                ],
+                [
+                  "Weak to",
+                  "A Feudal attack: add spears or skirmishers"
+                ]
+              ]
+            },
+            {
+              "title": "Scouts",
+              "lines": [
+                [
+                  "Games",
+                  "5 of 50, won 3 · few games"
+                ],
+                [
+                  "Best when",
+                  "They open archers or skirmishers"
+                ],
+                [
+                  "Trained",
+                  "14 scouts"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Horse Collar"
+                ],
+                [
+                  "Villagers",
+                  "16 food, 7 wood, 2 gold"
+                ],
+                [
+                  "Weak to",
+                  "Spearmen and full walls"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Khmer Arena · Castle Age armies",
+          "columns": [
+            {
+              "title": "Battle Elephants + monks",
+              "lines": [
+                [
+                  "Games",
+                  "9 of 33, won 6 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have archers: a slow frontal push"
+                ],
+                [
+                  "Trained",
+                  "12 Battle Elephants, 2 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → Heavy Plow → Wheelbarrow → Hand Cart → cavalry armor I"
+                ],
+                [
+                  "Villagers",
+                  "19 food, 15 wood, 1 gold"
+                ],
+                [
+                  "Weak to",
+                  "Pikes and monks"
+                ]
+              ]
+            },
+            {
+              "title": "Light cav + monks",
+              "lines": [
+                [
+                  "Games",
+                  "9 of 33, won 4 · few games"
+                ],
+                [
+                  "Best when",
+                  "Take relics and stall, main army later"
+                ],
+                [
+                  "Trained",
+                  "7 light cav, 2 monks"
+                ],
+                [
+                  "Upgrades",
+                  "Bow Saw → Light Cavalry → Heavy Plow → Wheelbarrow"
+                ],
+                [
+                  "Villagers",
+                  "21 food, 13 wood, 2 gold, 2 stone"
+                ],
+                [
+                  "Weak to",
+                  "Pikes and camels"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Khmer Arena · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Light cav + scorpions + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "14 of 34, won 9"
+                ],
+                [
+                  "Best when",
+                  "Low on gold; hit siege, monks and stray villagers"
+                ],
+                [
+                  "Trained",
+                  "110 light cav, 58 scorpions, 6 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Chemistry → Conscription → cavalry armor III → Iron Casting → Hussar"
+                ],
+                [
+                  "Villagers",
+                  "56 food, 43 wood, 23 gold, 11 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halberdiers and camels"
+                ]
+              ]
+            },
+            {
+              "title": "Battle Elephants + Ballista Elephants + rams",
+              "lines": [
+                [
+                  "Games",
+                  "10 of 34, won 9"
+                ],
+                [
+                  "Best when",
+                  "You can afford a frontal push"
+                ],
+                [
+                  "Trained",
+                  "122 Battle Elephants, 4 Ballista Elephants, 6 rams"
+                ],
+                [
+                  "Upgrades",
+                  "Elite Battle Elephant → cavalry armor III → Iron Casting → Conscription → Tusk Swords"
+                ],
+                [
+                  "Villagers",
+                  "60 food, 34 wood, 44 gold, 8 stone"
+                ],
+                [
+                  "Weak to",
+                  "Halbs and monks: ranged units kill them first"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "italians",
+      "mode": "team",
+      "map_ids": [
+        33,
+        193
+      ],
+      "similar_ids": [],
+      "map": "Nomad team games",
+      "pages": [
+        {
+          "age": "Feudal",
+          "title": "Italians Nomad team games · Feudal Age armies",
+          "columns": [
+            {
+              "title": "No army, straight to Castle",
+              "lines": [
+                [
+                  "Games",
+                  "33 of 43, won 19"
+                ],
+                [
+                  "Best when",
+                  "You hold the fish: food comes from boats"
+                ],
+                [
+                  "Trained",
+                  "No army"
+                ],
+                [
+                  "Upgrades",
+                  "save for Castle"
+                ],
+                [
+                  "Villagers",
+                  "4 food, 13 wood, 3 gold, 5 stone"
+                ],
+                [
+                  "Weak to",
+                  "Early raids on your wood: add spears"
+                ]
+              ]
+            },
+            {
+              "title": "Archers",
+              "lines": [
+                [
+                  "Games",
+                  "5 of 43, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "They go MAA or spears; vs archers add skirms"
+                ],
+                [
+                  "Trained",
+                  "6 archers"
+                ],
+                [
+                  "Upgrades",
+                  "Double-Bit Axe → Fletching"
+                ],
+                [
+                  "Villagers",
+                  "11 food, 13 wood, 3 gold"
+                ],
+                [
+                  "Weak to",
+                  "Massed skirmishers, scouts on your archers"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Castle",
+          "title": "Italians Nomad team games · Castle Age armies",
+          "columns": [
+            {
+              "title": "Genoese + mangonels",
+              "lines": [
+                [
+                  "Games",
+                  "32 of 42, won 18"
+                ],
+                [
+                  "Best when",
+                  "You have a castle; vs knights, camels, elephants"
+                ],
+                [
+                  "Trained",
+                  "16 Genoese, 3 mangonels"
+                ],
+                [
+                  "Upgrades",
+                  "Fletching → Bow Saw → Bodkin → Wheelbarrow → Ballistics"
+                ],
+                [
+                  "Villagers",
+                  "4 food, 18 wood, 5 gold, 5 stone"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels; shorter range than crossbows"
+                ]
+              ]
+            },
+            {
+              "title": "Crossbows + Genoese + mangonels",
+              "lines": [
+                [
+                  "Games",
+                  "3 of 42, won 2 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have infantry or pikes"
+                ],
+                [
+                  "Trained",
+                  "7 crossbows, 6 Genoese, 3 mangonels"
+                ],
+                [
+                  "Upgrades",
+                  "Crossbow + Bodkin → Wheelbarrow → archer armor I"
+                ],
+                [
+                  "Villagers",
+                  "6 food, 15 wood, 7 gold, 8 stone"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels, Elite Skirmishers: spread out"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Imperial",
+          "title": "Italians Nomad team games · Imperial Age armies",
+          "columns": [
+            {
+              "title": "Genoese + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "12 of 20, won 5"
+                ],
+                [
+                  "Best when",
+                  "They have cavalry; bombards hit siege"
+                ],
+                [
+                  "Trained",
+                  "32 Genoese, 4 trebuchets, 5 bombard cannons"
+                ],
+                [
+                  "Upgrades",
+                  "Bracer → Chemistry → archer armor → Ballistics"
+                ],
+                [
+                  "Villagers",
+                  "19 food, 28 wood, 10 gold, 12 stone"
+                ],
+                [
+                  "Weak to",
+                  "Onagers and Elite Skirmishers"
+                ]
+              ]
+            },
+            {
+              "title": "Condottieri + Genoese + trebuchets",
+              "lines": [
+                [
+                  "Games",
+                  "3 of 20, won 3 · few games"
+                ],
+                [
+                  "Best when",
+                  "They have hand cannons, or to push castles fast"
+                ],
+                [
+                  "Trained",
+                  "104 Condottieri, 29 Genoese, 5 trebuchets"
+                ],
+                [
+                  "Upgrades",
+                  "Chemistry → Bracer → infantry armor III → Conscription → Blast Furnace"
+                ],
+                [
+                  "Villagers",
+                  "34 food, 39 wood, 19 gold, 9 stone"
+                ],
+                [
+                  "Weak to",
+                  "Arbalesters and cavalry"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

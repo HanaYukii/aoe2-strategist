@@ -131,11 +131,19 @@ def read_catalog(data_path=None, *, lang=None):
                 if not isinstance(source.get('title'), str) or urlparse(source.get('url', '')).scheme != 'https':
                     raise ValueError('invalid reference source')
         for card in data.get('opening_cards', []):
-            if (not isinstance(card.get('civ'), str) or not isinstance(card.get('title'), str) or not card['title'] or len(card['columns']) != 3
+            if (card.get('mode') not in (None, 'solo', 'team') or not isinstance(card.get('civ'), str) or not isinstance(card.get('title'), str) or not card['title'] or len(card['columns']) != 3
                     or not all(column['title'] and column['lines'] and all(len(line) == 2 and all(isinstance(part, str) and part for part in line) for line in column['lines'])
                                for column in card['columns'])
                     or not card['map_ids'] or not all(type(i) is int for i in card['map_ids'] + card.get('similar_ids', []))):
                 raise ValueError('invalid opening card')
+        for card in data.get('army_cards', []):
+            if (card.get('mode') not in (None, 'solo', 'team') or not isinstance(card.get('civ'), str) or not card['civ'] or not card['map_ids'] or not card['pages']
+                    or not all(type(i) is int for i in card['map_ids'] + card.get('similar_ids', []))
+                    or not all(page['age'] and page['title'] and 1 <= len(page['columns']) <= 3
+                               and all(column['title'] and column['lines'] and all(len(line) == 2 and all(isinstance(part, str) and part for part in line) for line in column['lines'])
+                                       for column in page['columns'])
+                               for page in card['pages'])):
+                raise ValueError('invalid army card')
         return data
     except (OSError, ValueError, AttributeError, KeyError, TypeError) as exc:
         raise LibraryError(tr('內建流程資料無法讀取，請重新下載完整版本。')) from exc
@@ -250,18 +258,31 @@ def sheets_for(sheets, civ_key='', build=None, map_label='', *, map_note_id=None
     return sorted(own, key=lambda s: not linked(s)) + [s for s in sheets if not s['civ'] and on_map(s)]
 
 
-def opening_card(cards, civ_key='', map_id=None):
+def for_mode(cards, mode):
+    """The cards that hold for this kind of game ('solo' or 'team'), one made for it before one made for both."""
+    return sorted((c for c in cards if c.get('mode') in (None, mode)), key=lambda c: c.get('mode') is None)
+
+
+def opening_card(cards, civ_key='', map_id=None, mode='solo'):
     """(card, exact): the civilization's own opening on this map, else the map's default for everyone, else the
     default of a map that plays alike (exact is False). Never another civilization's card or one for another
     kind of map: (None, False) when nothing fits."""
     if map_id is None:
         return None, False
-    civ = key(civ_key)
+    civ, cards = key(civ_key), for_mode(cards, mode)
     for owner in filter(None, (civ, '*')):
         for card in cards:
             if (key(card['civ']) or '*') == owner and map_id in card['map_ids']:
                 return card, True
     return next((c for c in cards if not c['civ'] and map_id in c.get('similar_ids', [])), None), False
+
+
+def army_card(cards, civ_key='', map_id=None, mode='solo'):
+    """(card, exact): the usual armies of this civilization on this map, or on the map it plays like (exact is
+    False). There is no card for everyone: armies belong to a civilization."""
+    own = [c for c in for_mode(cards, mode) if key(c['civ']) == key(civ_key)] if map_id is not None else []
+    card = next((c for c in own if map_id in c['map_ids']), None)
+    return (card, True) if card else (next((c for c in own if map_id in c.get('similar_ids', [])), None), False)
 
 
 def opening_for(builds, map_label='', map_id=None, *, everything=(), first=None):
