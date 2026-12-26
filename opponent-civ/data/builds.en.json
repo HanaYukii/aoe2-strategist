@@ -11903,12 +11903,12 @@
             ],
             [
               "Castle",
-              "2nd TC within 45 s, 3rd TC at 2½ min"
+              "2nd TC at once; 3rd at 2–5 min if safe"
             ]
           ]
         },
         {
-          "title": "Farms",
+          "title": "Farms and villagers",
           "lines": [
             [
               "11:10",
@@ -11920,19 +11920,19 @@
             ],
             [
               "30 vils",
-              "6 farms"
+              "6 farms, 4 berries, 9 wood, 4 gold"
             ],
             [
               "35 vils",
-              "11 farms"
+              "11 farms, 4 berries, 11 wood, 4 gold"
             ],
             [
               "40 vils",
-              "15 farms"
+              "15 farms, 3 berries, 13 wood, 6 gold"
             ],
             [
               "50 vils",
-              "20 farms"
+              "20 farms, 15 wood, 8 gold"
             ]
           ]
         },
@@ -16588,7 +16588,7 @@
                 ],
                 [
                   "Watch",
-                  "Many skirmishers: click Castle instead"
+                  "They add a second range: click Castle first"
                 ]
               ]
             },
@@ -16669,7 +16669,7 @@
                 ],
                 [
                   "Town Centers",
-                  "2nd TC at 45 s, 3rd TC at 2½ min"
+                  "2nd at 45 s; 3rd at 2½ min if safe"
                 ],
                 [
                   "Trained",
