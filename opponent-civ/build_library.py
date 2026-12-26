@@ -136,6 +136,14 @@ def read_catalog(data_path=None, *, lang=None):
                                for column in card['columns'])
                     or not card['map_ids'] or not all(type(i) is int for i in card['map_ids'] + card.get('similar_ids', []))):
                 raise ValueError('invalid opening card')
+        for card in data.get('army_cards', []):
+            if (not isinstance(card.get('civ'), str) or not card['civ'] or not card['map_ids'] or not card['pages']
+                    or not all(type(i) is int for i in card['map_ids'] + card.get('similar_ids', []))
+                    or not all(page['age'] and page['title'] and 1 <= len(page['columns']) <= 3
+                               and all(column['title'] and column['lines'] and all(len(line) == 2 and all(isinstance(part, str) and part for part in line) for line in column['lines'])
+                                       for column in page['columns'])
+                               for page in card['pages'])):
+                raise ValueError('invalid army card')
         return data
     except (OSError, ValueError, AttributeError, KeyError, TypeError) as exc:
         raise LibraryError(tr('內建流程資料無法讀取，請重新下載完整版本。')) from exc
@@ -262,6 +270,14 @@ def opening_card(cards, civ_key='', map_id=None):
             if (key(card['civ']) or '*') == owner and map_id in card['map_ids']:
                 return card, True
     return next((c for c in cards if not c['civ'] and map_id in c.get('similar_ids', [])), None), False
+
+
+def army_card(cards, civ_key='', map_id=None):
+    """(card, exact): the usual armies of this civilization on this map, or on the map it plays like (exact is
+    False). There is no card for everyone: armies belong to a civilization."""
+    own = [c for c in cards if key(c['civ']) == key(civ_key)] if map_id is not None else []
+    card = next((c for c in own if map_id in c['map_ids']), None)
+    return (card, True) if card else (next((c for c in own if map_id in c.get('similar_ids', [])), None), False)
 
 
 def opening_for(builds, map_label='', map_id=None, *, everything=(), first=None):

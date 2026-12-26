@@ -142,7 +142,7 @@ class Dashboard:
         reminders.columnconfigure(0, weight=1)
         for cards, columns, looks in (
                 (self.opening_cards, self.opening_columns, (('hourglass', AMBER), ('economy', ACCENT), ('barracks', BLUE))),
-                (self.army_cards, self.army_columns, (('combat', AMBER), ('combat', BLUE)))):
+                (self.army_cards, self.army_columns, (('combat', AMBER), ('combat', BLUE), ('combat', ACCENT)))):
             row = tk.Frame(reminders, bg=PANEL)
             row.grid(row=1, column=0, sticky='nsew')
             row.rowconfigure(0, weight=1)
@@ -213,12 +213,18 @@ class Dashboard:
         """Turn to one page: 0 is the opening, then one per age."""
         self.stage = n = max(0, min(n, len(self.armies) - 1))
         page = self.armies[n]
-        shown = (self.army_cards if n else self.opening_cards) if page['columns'] else []
+        cards = self.army_cards if n else self.opening_cards
+        shown = cards[:len(page['columns'])]
         columns = self.army_columns if n else self.opening_columns
-        for small in (*self.opening_cards, *self.army_cards):
-            small.grid() if small in shown else small.grid_remove()
-        for cards in (self.opening_cards, self.army_cards):
-            cards[0].master.grid() if cards is shown else cards[0].master.grid_remove()
+        for group in (self.opening_cards, self.army_cards):
+            row = group[0].master
+            row.grid() if group is cards and shown else row.grid_remove()
+            for column, small in enumerate(group):
+                small.grid() if small in shown else small.grid_remove()
+                if group is cards:
+                    used = small in shown
+                    row.columnconfigure(column, weight=int(used), uniform='cards' if used else '')
+                    small.grid_configure(padx=(5 if column else 0, 5 if column + 1 < len(shown) else 0)) if used else None
         self.opening_rows, self.opening_fit = bool(shown), None
         self.opening_title.configure(text=page['title'])
         for k, label in enumerate(self.stage_labels):
@@ -251,8 +257,8 @@ class Dashboard:
 
     def fit_opening(self):
         """Let the cards' text grow a little with the window: 字級 is the floor, 字級 + 5 the ceiling."""
-        columns = self.army_columns if self.stage else self.opening_columns
-        room = (self.reminder_bar.winfo_width() // len(columns) - 60, self.root.winfo_height() * 3 // 10, self.font_size)
+        columns = (self.army_columns if self.stage else self.opening_columns)[:len(self.armies[self.stage]['columns'])] if self.armies else []
+        room = (self.reminder_bar.winfo_width() // max(1, len(columns)) - 60, self.root.winfo_height() * 3 // 10, self.font_size)
         if room == self.opening_fit:  # only the cards' own height changed
             return
         self.opening_fit = room
@@ -277,8 +283,10 @@ class Dashboard:
                 when.configure(font=(self.font, size, 'bold'))
                 what.configure(font=(self.font, size), wraplength=max(80, room[0] - key))
         if self.stage == 0:  # the armies keep the opening's height, so nothing below moves when the page turns
-            self.reminder_bar.rowconfigure(1, minsize=0)
+            for row in (0, 1):
+                self.reminder_bar.rowconfigure(row, minsize=0)
             self.root.update_idletasks()
+            self.reminder_bar.rowconfigure(0, minsize=self.opening_title.master.winfo_reqheight() + 6)
             self.reminder_bar.rowconfigure(1, minsize=max(small.winfo_reqheight() for small in self.opening_cards))
 
     def toggle_sidebar(self):

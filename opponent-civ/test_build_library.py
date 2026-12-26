@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 from build_library import (DATA_PATH, MAP_KINDS, LibraryError, LibraryState, default_order, load_library, map_kind, media_file,
-                           opening_card, opening_for, read_catalog, search_builds, sheets_for)
+                           army_card, opening_card, opening_for, read_catalog, search_builds, sheets_for)
 
 
 def write_fixture(directory):
@@ -91,6 +91,25 @@ class LibraryTests(unittest.TestCase):
                 self.assertEqual(opening_card(cards, civ, map_id)[0]['civ'], civ)
         self.assertEqual(opening_card(cards, 'burgundians', 9)[0]['civ'], '')  # their own card is for Arena
         self.assertEqual(opening_card(cards, 'britons', None), (None, False))
+
+    def test_armies_belong_to_one_civilization_and_one_map(self):
+        cards = read_catalog()['army_cards']
+        own = [(c['civ'], i) for c in cards for i in c['map_ids']]
+        self.assertEqual(len(own), len(set(own)))
+        for civ in ('romans', 'burgundians', 'chinese', 'spanish', 'vietnamese', 'khmer', 'italians'):
+            arabia, arena = army_card(cards, civ, 9), army_card(cards, civ, 29)
+            self.assertTrue(arabia[1] and arena[1], civ)
+            self.assertIsNot(arabia[0], arena[0])
+            for card, _ in (arabia, arena):
+                self.assertEqual(card['civ'], civ)
+                self.assertEqual(len(card['pages']), 3)
+                for page in card['pages']:  # two ways to play each age, or the title says why there is one
+                    self.assertTrue(len(page['columns']) >= 2 or '其他打法' in page['title'], page['title'])
+            self.assertEqual(army_card(cards, civ, 71), (arabia[0], False))  # a map that plays alike
+            for map_id in (140, 149, 33, None):
+                self.assertEqual(army_card(cards, civ, map_id), (None, False))
+        self.assertEqual(army_card(cards, 'britons', 9), (None, False))
+        self.assertEqual(army_card(cards, '', 9), (None, False))
 
     def test_recommended_order_is_per_civilization_and_restores(self):
         state = LibraryState(self.directory/'state.json')

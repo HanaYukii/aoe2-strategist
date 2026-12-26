@@ -32,7 +32,7 @@ class BuildViewTests(unittest.TestCase):
         with patch('build_views.LibraryState', return_value=LibraryState(self.directory/'state.json')):
             self.app = Dashboard(self.root, args)
         self.app.my_id = 10
-        self.app.civs = {43: Civ(43, 'Romans', '羅馬', '展示'), 35: Civ(35, 'Burgundians', '勃根地', '展示'),
+        self.app.civs = {43: Civ(43, 'Romans', '羅馬', '展示'), 31: Civ(31, 'Vietnamese', '越南', '展示'), 35: Civ(35, 'Burgundians', '勃根地', '展示'),
                          1: Civ(1, 'Britons', '不列顛', '展示'), 19: Civ(19, 'Italians', '義大利', '展示')}
         self.app.maps = {9: '阿拉伯', 29: '競技場', 33: '游牧'}
         self.ui = self.app.library
@@ -258,6 +258,46 @@ class BuildViewTests(unittest.TestCase):
         self.game(43, 9, hour=8)
         self.assertEqual(shown(), '羅馬・裝甲開')
         self.assertTrue(all(small.winfo_manager() == 'grid' for small in self.app.opening_cards))
+
+    def test_the_wheel_turns_from_the_opening_to_the_armies_of_each_age(self):
+        app, title = self.app, lambda: self.app.opening_title.cget('text')
+        ages = lambda: [label.cget('text') for label in app.stage_labels]
+        up = lambda cards: sum(bool(small.winfo_manager()) for small in cards)
+        self.game(31, 9)  # Vietnamese on Arabia
+        self.assertEqual(ages(), ['開局', '封建', '城堡', '帝王'])
+        seen = [title()]
+        for _ in range(5):  # stops at the last page
+            app.turn_stage(120)
+            seen.append(title())
+            if app.stage:
+                self.assertEqual(up(app.opening_cards), 0)
+                self.assertEqual(up(app.army_cards), len(app.armies[app.stage]['columns']))
+        self.assertEqual(seen[1:4], ['越南阿拉伯・封建組合', '越南阿拉伯・城堡組合', '越南阿拉伯・帝王組合'])
+        self.assertEqual(seen[3], seen[5])
+        self.assertIn('弩兵', app.army_columns[0][0].cget('text') + app.army_columns[1][0].cget('text') if app.show_stage(2) is None else '')
+        for _ in range(4):  # a touchpad's small steps make one notch
+            app.turn_stage(-30)
+        self.assertEqual(app.stage, 1)
+        def height(stage):
+            with patch.object(app.reminder_bar, 'winfo_width', return_value=1500), patch.object(app.root, 'winfo_height', return_value=1100):
+                app.show_stage(stage)
+                app.root.update_idletasks()
+            return app.reminder_bar.winfo_reqheight()
+        heights = [height(n) for n in range(4)]
+        self.assertEqual(len(set(heights)), 1, heights)  # the tabs below stay where they are
+        app.show_stage(0)
+        self.assertEqual((title(), up(app.army_cards)), (seen[0], 0))
+        self.game(31, 29, hour=2)
+        app.show_stage(2)
+        self.assertEqual(title(), '越南競技場・城堡組合')
+        self.game(31, 71, hour=3)
+        self.assertEqual(app.stage, 0)  # a new game starts from its opening
+        app.show_stage(1)
+        self.assertIn('先照越南阿拉伯・封建組合', title())
+        for hour, (civ, map_id) in enumerate(((31, 140), (1, 9)), 4):  # nothing counted: only the opening
+            self.game(civ, map_id, hour=hour)
+            app.turn_stage(120)
+            self.assertEqual((ages(), app.stage), ([], 0))
 
     def test_arena_adds_the_castle_drop_sheet_beside_the_civilization_sheet(self):
         self.game(35, 29)

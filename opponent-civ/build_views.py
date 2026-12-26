@@ -9,7 +9,7 @@ import webbrowser
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 from pathlib import Path
-from build_library import LibraryState, key, load_library, map_kind, opening_card, opening_for, read_catalog, search_builds, sheets_for
+from build_library import LibraryState, key, load_library, map_kind, army_card, opening_card, opening_for, read_catalog, search_builds, sheets_for
 from ui_icons import icon, sheet_icon, civilization_icon
 from mapdata import map_label
 from map_notes import load_map_notes, note_for_map
@@ -645,10 +645,10 @@ class BuildLibraryUI:
             self.builds = load_library(self.directory)
             catalog = read_catalog()
             self.sheets = {s['id']: s for s in catalog.get('reference_sheets', [])}
-            self.openings = catalog.get('opening_cards', [])
+            self.openings, self.armies = catalog.get('opening_cards', []), catalog.get('army_cards', [])
             self.overview, self.error = catalog['overview'], ''
         except (OSError, ValueError, TypeError, KeyError) as exc:
-            self.builds, self.sheets, self.openings, self.overview, self.error = [], {}, [], '', str(exc)
+            self.builds, self.sheets, self.openings, self.armies, self.overview, self.error = [], {}, [], [], '', str(exc)
         self.by_id = {b.id: b for b in self.builds}
 
     def recommended(self):
@@ -663,7 +663,10 @@ class BuildLibraryUI:
         # A custom script may carry any map id, so only the game's own maps are looked up by theirs.
         self.map_id = match.map_id if match and not match.map_file and match.map_id is not None and match.map_id >= 0 else None
         self.card, exact = opening_card(self.openings, self.civ, self.map_id)
-        self.app.show_opening(self.card, exact, self.map_label)
+        armies, same = army_card(self.armies, self.civ, self.map_id)
+        pages = [page if same else {**page, 'title': tr('「{0}」先照{1}' ,f'{self.map_label}', f"{page['title']}")}
+                 for page in (armies['pages'] if armies else [])]
+        self.app.show_opening(self.card, exact, self.map_label, pages)
         self.map_tab.set_match(match, self.map_label)
         if live:
             for reader in self.readers.values():
