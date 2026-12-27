@@ -11883,14 +11883,14 @@
           "lines": [
             [
               "7:00",
-              "Click Feudal (19 vils), Barracks 7:30"
+              "Click Feudal (19 vils), Barracks 7:50"
             ],
             [
-              "8:40",
+              "8:15",
               "Mining camp, first range 9:25"
             ],
             [
-              "10:25",
+              "10:20",
               "First archer; non-stop until Castle"
             ],
             [
@@ -11898,12 +11898,12 @@
               "Blacksmith"
             ],
             [
-              "18:35",
-              "Click Castle (40 vils), keep archers coming"
+              "18:40",
+              "Click Castle (38 vils), keep archers coming"
             ],
             [
               "Castle",
-              "2nd TC at once; 3rd at 2–5 min if safe"
+              "2nd TC at once; 3rd at 4 min if safe"
             ]
           ]
         },
@@ -11911,28 +11911,28 @@
           "title": "Farms and villagers",
           "lines": [
             [
-              "11:10",
+              "11:25",
               "1st farm, 3rd at 12:15"
             ],
             [
               "30 vils",
-              "6 farms, 4 berries, 9 wood, 4 gold"
+              "7 farms, 4 berries, 9 wood, 3 gold"
             ],
             [
               "35 vils",
-              "11 farms, 4 berries, 11 wood, 4 gold"
+              "12 farms, 4 berries, 10 wood, 4 gold"
             ],
             [
               "40 vils",
-              "15 farms, 3 berries, 13 wood, 6 gold"
+              "16 farms, 1 on berries, 13 wood, 6 gold"
             ],
             [
               "50 vils",
-              "20 farms, 15 wood, 8 gold"
+              "21 farms, 17 wood, 8 gold"
             ],
             [
               "95 vils",
-              "Imperial: 38 farms, 27 wood, 12 gold, 8 stone"
+              "Imperial: 39 farms, 28 wood, 13 gold, 8 stone"
             ]
           ]
         },
@@ -11940,23 +11940,23 @@
           "title": "Early upgrades",
           "lines": [
             [
-              "6:15",
+              "6:00",
               "Loom"
             ],
             [
-              "9:40",
+              "9:30",
               "Double-Bit Axe"
             ],
             [
-              "13:40",
-              "Horse Collar"
+              "14:50",
+              "Fletching; 15:30 is fine vs scouts"
             ],
             [
-              "14:35",
-              "Fletching; before farms vs men-at-arms"
+              "15:00",
+              "Horse Collar; 17:30 vs men-at-arms"
             ],
             [
-              "18:50",
+              "18:00",
               "Wheelbarrow"
             ],
             [
@@ -11981,24 +11981,24 @@
           "title": "Key timings",
           "lines": [
             [
-              "6:50",
-              "Click Feudal (18 vils), mining camp 6:55"
+              "7:00",
+              "Click Feudal (18 vils); mining camp 6:20"
             ],
             [
-              "8:00",
+              "7:50",
               "Barracks"
             ],
             [
               "9:15",
-              "First range, second at 9:40"
+              "First range, second at 9:45"
             ],
             [
-              "12:05",
+              "11:25",
               "Blacksmith"
             ],
             [
-              "21:10",
-              "Click Castle (43 vils), ~30 archers, 8 on gold"
+              "21:00",
+              "Click Castle (42 vils), ~28 archers, 8 on gold"
             ],
             [
               "22:00",
@@ -12010,28 +12010,28 @@
           "title": "Farms",
           "lines": [
             [
-              "12:45",
+              "12:55",
               "1st farm; wood and gold come first"
             ],
             [
-              "13:40",
+              "13:55",
               "3rd farm"
             ],
             [
               "30 vils",
-              "4 farms"
+              "4 farms, 9 wood, 6 gold"
             ],
             [
               "35 vils",
-              "8 farms"
+              "8 farms, 11 wood, 6 gold"
             ],
             [
               "40 vils",
-              "12 farms"
+              "11 farms, 13 wood, 7 gold"
             ],
             [
               "50 vils",
-              "17 farms"
+              "16 farms, 17 wood, 11 gold"
             ]
           ]
         },
@@ -12039,24 +12039,24 @@
           "title": "Early upgrades",
           "lines": [
             [
-              "5:50",
+              "5:55",
               "Loom"
             ],
             [
-              "10:05",
+              "10:00",
               "Double-Bit Axe"
             ],
             [
-              "13:55",
+              "13:10",
               "Fletching"
             ],
             [
-              "20:00",
-              "Archer armor I, Wheelbarrow 20:25"
+              "21:00",
+              "Archer armor I"
             ],
             [
-              "22:30",
-              "Gold Mining + Horse Collar"
+              "23:00",
+              "Horse Collar + Gold Mining, Wheelbarrow 23:55"
             ],
             [
               "Castle",
@@ -16685,56 +16685,56 @@
               "lines": [
                 [
                   "Games",
-                  "25 of 44, won 15"
+                  "21 of 94, won 13"
                 ],
                 [
                   "Archers",
-                  "Non-stop from 10:25, ~10 at the click"
+                  "Non-stop from 10:20, ~10 at the click"
                 ],
                 [
                   "Add",
-                  "4 skirmishers only against many archers"
+                  "2–4 skirmishers only against many archers"
                 ],
                 [
                   "Upgrades",
-                  "Blacksmith 13:00 → Fletching 14:45"
+                  "Blacksmith 11:45 → Fletching 13:30"
                 ],
                 [
                   "Army",
-                  "Attack from 10:00, at their base after 14:00"
+                  "Attack after 14:00, mostly at their base"
                 ],
                 [
                   "Watch",
-                  "They add a second range: click Castle first"
+                  "Click Castle by 17:55, earlier than usual"
                 ]
               ]
             },
             {
-              "title": "They upgrade men-at-arms early",
+              "title": "They open men-at-arms",
               "lines": [
                 [
                   "Games",
-                  "11 of 44, won 8"
+                  "27 of 94, won 15"
                 ],
                 [
                   "Archers",
-                  "Non-stop from 10:15, ~10 at the click"
+                  "Non-stop from 10:10, ~11 at the click"
                 ],
                 [
                   "Add",
-                  "Skirmishers only once they add archers"
+                  "4 skirmishers only once they add archers"
                 ],
                 [
                   "Upgrades",
-                  "Blacksmith 11:45 → Fletching 14:10"
+                  "Blacksmith 11:45 → Fletching 13:55"
                 ],
                 [
                   "Army",
-                  "Kite at home until 14:00, then attack"
+                  "Kite at home until 18:00, then attack"
                 ],
                 [
                   "Watch",
-                  "Most add archers or skirmishers by 12:00"
+                  "Most add archers or skirmishers by 11:20"
                 ]
               ]
             },
@@ -16743,27 +16743,27 @@
               "lines": [
                 [
                   "Games",
-                  "Only 2; other civs 39, won 16"
+                  "30 of 94, won 12 · the hardest"
                 ],
                 [
                   "Archers",
-                  "Non-stop from 10:55, ~10 at the click"
+                  "Non-stop from 10:30, ~10 at the click"
                 ],
                 [
                   "Add",
-                  "2–4 spearmen first (10:25), no scouts"
+                  "4 spearmen first (9:40), no scouts"
                 ],
                 [
                   "Upgrades",
-                  "Blacksmith 13:30 → Fletching 16:00"
+                  "Blacksmith 14:15 → Fletching 15:30"
                 ],
                 [
                   "Army",
-                  "Mostly at home 12:00–18:00"
+                  "Mostly at home all Feudal"
                 ],
                 [
                   "Watch",
-                  "Walled by 13:00, spearmen by the wood line"
+                  "Spearmen by the wood line, walled by 13:00"
                 ]
               ]
             }
@@ -16778,31 +16778,35 @@
               "lines": [
                 [
                   "Games",
-                  "15 of 44, won 9"
+                  "30 of 90, won 17"
                 ],
                 [
                   "Best when",
-                  "Your archers lived: about 20 on arrival"
+                  "Your archers lived: about 15 on arrival"
                 ],
                 [
                   "Town Centers",
-                  "2nd at 45 s; 3rd at 2½ min if safe"
+                  "2nd at 45 s; 3rd at 4 min if safe"
                 ],
                 [
                   "Trained",
-                  "Crossbows; 3 mangonels or monks at 26:00"
+                  "29 crossbows; 4 mangonels or 2 monks at 26:00"
                 ],
                 [
                   "Upgrades",
-                  "Bodkin + Crossbow → Bow Saw → Ballistics (23:50)"
-                ],
-                [
-                  "Stone",
-                  "5–8 from 28:15, castle 33:15"
+                  "Bodkin + Crossbow → Bow Saw → Ballistics"
                 ],
                 [
                   "Later",
-                  "Click Imperial 32:00, then Rattans"
+                  "Click Imperial 34:00, then Rattans"
+                ],
+                [
+                  "Stone",
+                  "6–9 from 28:15, castle 33:55"
+                ],
+                [
+                  "Weak to",
+                  "Mangonels: add your own or knights, not only archers"
                 ]
               ]
             },
@@ -16811,7 +16815,7 @@
               "lines": [
                 [
                   "Games",
-                  "8 of 44, won 5 · few games"
+                  "15 of 90, won 8 · few games"
                 ],
                 [
                   "Best when",
@@ -16819,23 +16823,27 @@
                 ],
                 [
                   "Town Centers",
-                  "2nd TC at 20 s, 3rd TC after 2 min"
+                  "2nd TC at 20 s, 3rd TC at 4 min"
                 ],
                 [
                   "Trained",
-                  "37 cavalry archers, 4 monks"
+                  "39 cavalry archers, 2 monks"
                 ],
                 [
                   "Upgrades",
-                  "Bodkin → Bow Saw → Ballistics → Husbandry"
-                ],
-                [
-                  "Stone",
-                  "4–9 from 28:15, castle 33:00"
+                  "Bodkin → Bow Saw → Husbandry → Ballistics"
                 ],
                 [
                   "Later",
-                  "Click Imperial 32:00, then Heavy"
+                  "Click Imperial 34:50, then Heavy"
+                ],
+                [
+                  "Stone",
+                  "5–9 from 28:15, castle 35:40"
+                ],
+                [
+                  "Weak to",
+                  "Elite Skirmishers and camels"
                 ]
               ]
             },
@@ -16844,7 +16852,7 @@
               "lines": [
                 [
                   "Games",
-                  "7 of 44, won 6 · few games"
+                  "10 of 90, won 7 · few games"
                 ],
                 [
                   "Best when",
@@ -16852,23 +16860,27 @@
                 ],
                 [
                   "Town Centers",
-                  "2nd TC at 1:45, University at 3 min"
+                  "2nd TC at 2 min, 3rd TC at 6 min"
                 ],
                 [
                   "Trained",
-                  "25 skirmishers, 13 crossbows, 3 mangonels"
+                  "30 skirmishers, 12 crossbows, 5 mangonels"
                 ],
                 [
                   "Upgrades",
-                  "Bodkin + Crossbow → Bow Saw → Elite Skirmisher (26:45)"
-                ],
-                [
-                  "Stone",
-                  "5–10 from 28:30, castle 34:30"
+                  "Bodkin + Crossbow → Bow Saw → Elite Skirmisher"
                 ],
                 [
                   "Later",
-                  "Click Imperial 33:00"
+                  "Click Imperial 34:50, then Imp. Skirmisher"
+                ],
+                [
+                  "Stone",
+                  "5–11 from 28:30, castle 33:00"
+                ],
+                [
+                  "Weak to",
+                  "Knights; answer with pikemen"
                 ]
               ]
             }
@@ -16883,96 +16895,96 @@
               "lines": [
                 [
                   "Games",
-                  "One range: 7 of 14, won 5 · few games"
+                  "All 1v1: 40 of 144, won 23"
                 ],
                 [
                   "Best when",
                   "You stayed on crossbows; Rattans take over"
                 ],
                 [
-                  "Trained",
-                  "52 Rattans, 4 trebs; light cavalry or pikes"
+                  "Timing",
+                  "1 trebuchet per castle at once, 4 by 4½ min"
                 ],
                 [
-                  "Timing",
-                  "Trebuchet at 36:00, Rattans from 38:45"
+                  "Train",
+                  "Then Rattans non-stop, ~32 in 10 min; replace trebs"
                 ],
                 [
                   "Upgrades",
-                  "Bracer + Chemistry → armor III → Elite Rattan"
+                  "Bracer → Chemistry → armor III → Elite Rattan"
                 ],
                 [
                   "Villagers",
-                  "41:00: 46 food, 33 wood, 28 gold, 9 stone"
+                  "5 min in: 46 food, 40 wood, 27 gold, 10 stone"
                 ],
                 [
-                  "Weak to",
-                  "Mass cavalry; fall back without a front line"
+                  "Watch",
+                  "Pikes vs cavalry, light cav vs archers; cannons vs siege"
                 ]
               ]
             },
             {
-              "title": "Heavy cavalry archers + light cavalry + cannons",
+              "title": "Heavy CA + light cavalry + cannons",
               "lines": [
                 [
                   "Games",
-                  "All 1v1: 8 of 52, won 4 · few games"
+                  "All 1v1: 23 of 144, won 12"
                 ],
                 [
                   "Best when",
                   "You went cavalry archers on an open map"
                 ],
                 [
-                  "Trained",
-                  "70 cavalry archers, 55 light cavalry, 6 cannons"
+                  "Timing",
+                  "Imperial 39:25, Heavy 4 min later"
                 ],
                 [
-                  "Timing",
-                  "Imperial 40:00, Heavy Cavalry Archer 42:20"
+                  "Train",
+                  "In 10 min ~24 CA, 28 light cav, 4 cannons, 4 trebs"
                 ],
                 [
                   "Upgrades",
-                  "Bracer + Chemistry → Heavy CA → armor III"
+                  "Bracer → Chemistry → armor III → Heavy CA"
                 ],
                 [
                   "Villagers",
-                  "45:00: 53 food, 38 wood, 30 gold, 16 stone"
+                  "5 min in: 50 food, 40 wood, 27 gold, 10 stone"
                 ],
                 [
-                  "Weak to",
+                  "Watch",
                   "Elite Skirmishers and camels"
                 ]
               ]
             },
             {
-              "title": "Imperial Skirmishers + cannons + trebuchets",
+              "title": "Imperial Skirmishers + trebuchets + cannons",
               "lines": [
                 [
                   "Games",
-                  "All 1v1: 12 of 52, won 7"
+                  "All 1v1: 61 of 144, won 34"
                 ],
                 [
                   "Best when",
                   "They mass archers, or you lack gold"
                 ],
                 [
-                  "Trained",
-                  "138 skirmishers, 3 cannons, 3 trebuchets"
+                  "Timing",
+                  "Imperial 38:00, Imp. Skirmisher 2 min later"
                 ],
                 [
-                  "Timing",
-                  "Imperial 35:40, Imperial Skirmisher 40:00"
+                  "Train",
+                  "In 10 min ~44 skirmishers, 3 trebs; cannons in half"
                 ],
                 [
                   "Upgrades",
-                  "Bracer + Chemistry → Imp. Skirmisher → armor III"
+                  "Bracer → Chemistry → Imp. Skirmisher → armor III"
                 ],
                 [
                   "Villagers",
-                  "40:40: 44 food, 47 wood, 21 gold, 13 stone"
+                  "5 min in: 44 food, 44 wood, 25 gold, 11 stone"
                 ],
                 [
-                  "Weak to",
+                  "Watch",
                   "Cavalry and onagers"
                 ]
               ]
@@ -17019,7 +17031,7 @@
               "lines": [
                 [
                   "Games",
-                  "30 of 32, won 15"
+                  "54 of 59, won 23"
                 ],
                 [
                   "Best when",
@@ -17027,7 +17039,7 @@
                 ],
                 [
                   "Trained",
-                  "36 archers"
+                  "28 archers at the click, 35 on arrival"
                 ],
                 [
                   "Upgrades",
@@ -17035,7 +17047,7 @@
                 ],
                 [
                   "Villagers",
-                  "12 food, 9 wood, 6 gold"
+                  "30 vils: 14 food, 9 wood, 6 gold"
                 ],
                 [
                   "Weak to",
@@ -17048,7 +17060,7 @@
               "lines": [
                 [
                   "Games",
-                  "13 of 14, won 4"
+                  "23 of 24, won 9"
                 ],
                 [
                   "Best when",
@@ -17056,7 +17068,7 @@
                 ],
                 [
                   "Trained",
-                  "22 scouts"
+                  "16 scouts at the click"
                 ],
                 [
                   "Upgrades",
@@ -17064,7 +17076,7 @@
                 ],
                 [
                   "Villagers",
-                  "16 food, 10 wood"
+                  "30 vils: 21 food, 9 wood"
                 ],
                 [
                   "Weak to",
@@ -17083,7 +17095,7 @@
               "lines": [
                 [
                   "Games",
-                  "14 of 31, won 9"
+                  "20 of 47, won 11"
                 ],
                 [
                   "Best when",
@@ -17091,19 +17103,19 @@
                 ],
                 [
                   "Trained",
-                  "36 archers on arrival, 45 after 5 min; 3 ranges"
+                  "36 archers on arrival, 50 after 5 min; Rattans later"
                 ],
                 [
                   "Upgrades",
-                  "Crossbow + Bodkin → Ballistics → Bow Saw"
+                  "Crossbow + Bodkin → Bow Saw → Ballistics"
                 ],
                 [
                   "Villagers",
-                  "20 food, 18 wood, 8 gold"
+                  "20 food, 19 wood, 11 gold"
                 ],
                 [
                   "Stone",
-                  "6 from 25:15, castle 33:40"
+                  "5–12 from 27:30, castle 33:40"
                 ],
                 [
                   "Weak to",
@@ -17116,7 +17128,7 @@
               "lines": [
                 [
                   "Games",
-                  "12 of 31, won 6"
+                  "27 of 47, won 10"
                 ],
                 [
                   "Best when",
@@ -17124,7 +17136,7 @@
                 ],
                 [
                   "Trained",
-                  "34 archers on arrival, 53 after 5 min; 3 ranges"
+                  "34 archers on arrival, 54 after 5 min; 3 ranges"
                 ],
                 [
                   "Upgrades",
@@ -17132,11 +17144,11 @@
                 ],
                 [
                   "Villagers",
-                  "16 food, 19 wood, 10 gold"
+                  "16 food, 18 wood, 11 gold"
                 ],
                 [
                   "Stone",
-                  "6 from 29:30, castle 40:40"
+                  "7–9 from 32:15, castle 39:15"
                 ],
                 [
                   "Weak to",
@@ -17155,44 +17167,44 @@
               "lines": [
                 [
                   "Games",
-                  "4 of 13, won 3 · few games"
+                  "6 of 22, won 4 · few games"
                 ],
                 [
                   "Best when",
-                  "You have crossbows; they have archers"
+                  "On the flank, straight on from crossbows"
                 ],
                 [
                   "Trained",
-                  "35 Rattans, 2 trebuchets"
+                  "40 Rattans, 2 trebuchets"
                 ],
                 [
                   "Upgrades",
-                  "Bracer → Chemistry → archer armor III → Elite Rattan Archer"
+                  "Bracer → archer armor III → Chemistry → Elite Rattan"
                 ],
                 [
                   "Villagers",
-                  "58 food, 39 wood, 22 gold, 17 stone"
+                  "58 food, 38 wood, 24 gold, 12 stone"
                 ],
                 [
                   "Weak to",
-                  "Massed cavalry: your pocket or halbs in front"
+                  "Massed cavalry: your pocket or pikes in front"
                 ]
               ]
             },
             {
-              "title": "Battle Elephants",
+              "title": "Pocket: Battle Elephants",
               "lines": [
                 [
                   "Games",
-                  "3 of 13, won 1 · few games"
+                  "6 of 22, won 3 · few games"
                 ],
                 [
                   "Best when",
-                  "You can afford a frontal push"
+                  "As the pocket, with money for a frontal push"
                 ],
                 [
                   "Trained",
-                  "41 elephants"
+                  "73 elephants"
                 ],
                 [
                   "Upgrades",
@@ -17200,7 +17212,7 @@
                 ],
                 [
                   "Villagers",
-                  "44 food, 33 wood, 35 gold, 12 stone"
+                  "54 food, 36 wood, 30 gold, 13 stone"
                 ],
                 [
                   "Weak to",
