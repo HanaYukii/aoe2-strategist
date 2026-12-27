@@ -232,10 +232,10 @@ class BuildViewTests(unittest.TestCase):
         self.game(35, 29)
         self.assertEqual(shown(), '勃根地競技場・26+2 肉馬')
         self.game(43, 9, hour=1, live=True)
-        self.assertEqual(shown(), '羅馬・裝甲開')
-        self.assertEqual([heading.cget('text') for heading, _, _ in self.app.opening_columns], ['重要時機', '撒田', '前期升級'])
+        self.assertEqual(shown(), '羅馬阿拉伯單挑・裝甲開')
+        self.assertEqual([heading.cget('text') for heading, _, _ in self.app.opening_columns], ['重要時機', '撒田・配工', '前期升級'])
         self.assertTrue(all(body.grid_size() == (2, 6) for _, body, _ in self.app.opening_columns))
-        for hour, (map_id, title) in enumerate(((33, '義大利游牧團戰・直城城堡'), (29, '義大利競技場團戰・直城城堡')), 3):
+        for hour, (map_id, title) in enumerate(((33, '義大利游牧團戰・直城城堡'), (29, '義大利競技場單挑・直城雙 TC')), 3):
             self.game(19, map_id, hour=hour)
             self.assertEqual(shown(), title)
         def size_at(width, height):
@@ -249,7 +249,7 @@ class BuildViewTests(unittest.TestCase):
         self.assertLess(size_at(3200, 800), large)  # a low window keeps room for the pages below
         self.game(1, 9, hour=2)  # Britons have none of their own: the map's
         self.assertEqual(shown(), '阿拉伯・弓兵開')
-        self.game(43, 29, hour=5)  # neither do Romans on Arena
+        self.game(1, 29, hour=5)  # nor on Arena
         self.assertEqual(shown(), '競技場・直城雙 TC')
         self.game(43, 71, hour=6)  # a map that plays alike says whose numbers these are
         self.assertIn('先照阿拉伯・弓兵開', shown())
@@ -257,7 +257,7 @@ class BuildViewTests(unittest.TestCase):
         self.assertIn('還沒有預設流程', shown())
         self.assertTrue(all(not small.winfo_manager() for small in self.app.opening_cards))
         self.game(43, 9, hour=8)
-        self.assertEqual(shown(), '羅馬・裝甲開')
+        self.assertEqual(shown(), '羅馬阿拉伯單挑・裝甲開')
         self.assertTrue(all(small.winfo_manager() == 'grid' for small in self.app.opening_cards))
 
     def test_the_wheel_turns_from_the_opening_to_the_armies_of_each_age(self):
