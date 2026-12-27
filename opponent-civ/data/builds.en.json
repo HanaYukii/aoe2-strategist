@@ -11243,8 +11243,8 @@
               "20"
             ],
             [
-              "Pre-Imperial",
-              "About 35"
+              "26:25",
+              "Click Imperial (80 vils): 40 farms"
             ]
           ]
         },
@@ -11679,33 +11679,33 @@
         195
       ],
       "build_id": "hera-2026-10-15",
-      "title": "Italians Arena · FC castle",
+      "title": "Italians Arena, team · FC castle",
       "columns": [
         {
           "title": "Timings",
           "lines": [
             [
-              "8:35",
-              "Click Feudal (23 villagers)"
+              "8:20",
+              "Click Feudal (22 villagers)"
             ],
             [
               "11:00",
               "Market + blacksmith"
             ],
             [
-              "12:00",
-              "Click Castle, 4+ on stone"
+              "11:50",
+              "Click Castle (25 vils), 4 on stone"
             ],
             [
-              "15:10",
+              "15:00",
               "Castle; miners to gold"
             ],
             [
-              "17:10",
+              "16:45",
               "First Genoese"
             ],
             [
-              "18:15",
+              "23:30",
               "2nd TC"
             ]
           ]
@@ -11723,19 +11723,19 @@
             ],
             [
               "Castle click",
-              "2"
+              "2–3"
             ],
             [
               "Castle Age",
-              "about 5, castle first"
+              "3–4, castle first"
             ],
             [
               "+3 min",
-              "8"
+              "9"
             ],
             [
               "+5 min",
-              "9"
+              "11, about 16 at 24:00"
             ]
           ]
         },
@@ -11743,28 +11743,28 @@
           "title": "Early upgrades",
           "lines": [
             [
-              "11:50",
+              "12:05",
               "Double-Bit Axe"
             ],
             [
-              "14:00",
-              "Loom"
-            ],
-            [
-              "16:20",
+              "15:15",
               "Horse Collar"
             ],
             [
-              "18:10",
-              "Bow Saw"
+              "16:20",
+              "Loom + Bow Saw"
             ],
             [
-              "20:00",
+              "17:15",
               "Fletching"
             ],
             [
-              "21:50",
-              "Wheelbarrow"
+              "21:25",
+              "Bodkin Arrow"
+            ],
+            [
+              "25:30",
+              "Ballistics"
             ]
           ]
         }
@@ -11776,34 +11776,34 @@
         33,
         193
       ],
-      "title": "Italians Nomad · FC",
+      "title": "Italians Nomad, team · FC castle",
       "columns": [
         {
           "title": "Timings",
           "lines": [
             [
-              "11:15",
-              "Click Feudal (22 villagers)"
+              "1:05",
+              "First dock"
             ],
             [
-              "13:40",
+              "10:55",
+              "Click Feudal (21 villagers)"
+            ],
+            [
+              "13:55",
               "Market + blacksmith"
             ],
             [
-              "14:55",
-              "Click Castle, 5 on stone"
+              "15:00",
+              "Click Castle (25 vils), 5–6 on stone"
             ],
             [
-              "17:35",
-              "Castle Age, 2nd TC at once"
+              "18:15",
+              "Castle, first Genoese 20:30"
             ],
             [
-              "18:30",
-              "Castle"
-            ],
-            [
-              "21:50",
-              "3rd TC"
+              "23:25",
+              "2nd TC, 3rd at 28:15"
             ]
           ]
         },
@@ -11812,27 +11812,27 @@
           "lines": [
             [
               "Feudal click",
-              "12 boats, no farms"
+              "9 fishing ships, no farms"
             ],
             [
               "Docks",
-              "2 by the Castle click"
+              "2 before the Castle click"
             ],
             [
               "Castle click",
-              "14 boats"
+              "10 fishing ships, 11 on wood"
             ],
             [
-              "Wood",
-              "13 at the Castle click"
+              "Castle Age",
+              "12 on wood, 5 on stone"
             ],
             [
-              "Stone",
-              "5 on reaching Castle"
+              "24:00",
+              "18 wood, 5 gold, 5 stone"
             ],
             [
-              "22:35",
-              "18 on wood"
+              "28:00",
+              "22 on wood, first farms"
             ]
           ]
         },
@@ -11840,27 +11840,27 @@
           "title": "Early upgrades",
           "lines": [
             [
-              "5:45",
+              "5:15",
               "Loom"
             ],
             [
-              "17:05",
-              "Gold Mining"
-            ],
-            [
-              "18:00",
+              "16:30",
               "Double-Bit Axe"
             ],
             [
-              "18:40",
+              "18:35",
               "Fletching"
             ],
             [
-              "19:10",
+              "21:30",
               "Bow Saw"
             ],
             [
-              "22:00",
+              "22:10",
+              "Gold Mining"
+            ],
+            [
+              "22:45",
               "Bodkin Arrow"
             ]
           ]
@@ -11899,7 +11899,7 @@
             ],
             [
               "18:40",
-              "Click Castle (38 vils), keep archers coming"
+              "Click Castle (38 vils), then a second range"
             ],
             [
               "Castle",
@@ -15053,14 +15053,14 @@
       "pages": [
         {
           "age": "Feudal",
-          "title": "Burgundians Arena · Feudal Age armies",
+          "title": "Burgundians Arena, 1v1 · Feudal Age armies",
           "columns": [
             {
               "title": "Scouts",
               "lines": [
                 [
                   "Games",
-                  "38 of 81, won 22"
+                  "77 of 110, won 49"
                 ],
                 [
                   "Best when",
@@ -15068,15 +15068,15 @@
                 ],
                 [
                   "Trained",
-                  "4 scouts"
+                  "3 scouts, first at 12:58"
                 ],
                 [
                   "Upgrades",
-                  "Bow Saw"
+                  "Bow Saw → Heavy Plow"
                 ],
                 [
                   "Villagers",
-                  "14 food, 10 wood, 3 gold"
+                  "14 food, 10 wood, 2 gold"
                 ],
                 [
                   "Weak to",
@@ -15085,19 +15085,19 @@
               ]
             },
             {
-              "title": "No army, straight to Castle",
+              "title": "No army, click Castle",
               "lines": [
                 [
                   "Games",
-                  "28 of 81, won 15"
+                  "33 of 110, won 15"
                 ],
                 [
                   "Best when",
-                  "No early attack coming: click Castle"
+                  "They do not attack early either"
                 ],
                 [
                   "Trained",
-                  "No army"
+                  "None"
                 ],
                 [
                   "Upgrades",
@@ -15105,11 +15105,11 @@
                 ],
                 [
                   "Villagers",
-                  "12 food, 11 wood, 2 gold"
+                  "14 food, 10 wood, 2 gold"
                 ],
                 [
                   "Weak to",
-                  "A Feudal attack: add spears or skirmishers"
+                  "Feudal armies: answer with spearmen or skirmishers"
                 ]
               ]
             }
@@ -15117,14 +15117,14 @@
         },
         {
           "age": "Castle",
-          "title": "Burgundians Arena · Castle Age armies",
+          "title": "Burgundians Arena, 1v1 · Castle Age armies, 2 TC first",
           "columns": [
             {
-              "title": "Light cav + monks",
+              "title": "Light cavalry + monks",
               "lines": [
                 [
                   "Games",
-                  "16 of 76, won 12"
+                  "40 of 110, won 22"
                 ],
                 [
                   "Best when",
@@ -15132,23 +15132,23 @@
                 ],
                 [
                   "Trained",
-                  "9 light cav, 3 monks"
+                  "10 light cavalry, 4 monks"
                 ],
                 [
                   "Upgrades",
-                  "Husbandry → Light Cavalry → Wheelbarrow → Forging → Hand Cart"
+                  "Light Cavalry + Husbandry → Hand Cart → Imperial 26:50"
                 ],
                 [
                   "Villagers",
-                  "18 food, 12 wood, 2 gold"
+                  "5 min in: 22 food, 13 wood, 2 gold"
                 ],
                 [
                   "Stone",
-                  "4–6 from 21:45, castle 27:10"
+                  "6–8 from 23:45 (59 vils), castle 28:35"
                 ],
                 [
                   "Weak to",
-                  "Pikes and camels"
+                  "Pikemen and camels"
                 ]
               ]
             },
@@ -15157,27 +15157,27 @@
               "lines": [
                 [
                   "Games",
-                  "16 of 76, won 10"
+                  "24 of 110, won 16"
                 ],
                 [
                   "Best when",
-                  "They have cavalry or infantry: push with rams"
+                  "vs cavalry and infantry; push with rams"
                 ],
                 [
                   "Trained",
-                  "18 Flemish Militia, 9 rams, 4 monks"
+                  "17 Flemish Militia, 5 rams, 4 monks"
                 ],
                 [
                   "Upgrades",
-                  "Heavy Plow → Wheelbarrow → Gold Mining → infantry armor I"
+                  "Light Cavalry + Husbandry → Hand Cart → Imperial 27:05"
                 ],
                 [
                   "Villagers",
-                  "18 food, 11 wood, 4 gold"
+                  "5 min in: 21 food, 15 wood, 4 gold"
                 ],
                 [
                   "Stone",
-                  "7–9 from 22:45, castle 29:00"
+                  "6–9 from 23:45 (61 vils), castle 29:05"
                 ],
                 [
                   "Weak to",
@@ -15186,35 +15186,35 @@
               ]
             },
             {
-              "title": "Knights + mangonels + monks",
+              "title": "Knights + monks",
               "lines": [
                 [
                   "Games",
-                  "14 of 76, won 9"
+                  "17 of 110, won 13"
                 ],
                 [
                   "Best when",
-                  "They have crossbows or mangonels, or to raid"
+                  "vs crossbows and mangonels, or to raid"
                 ],
                 [
                   "Trained",
-                  "9 knights, 3 mangonels, 3 monks"
+                  "~11 knights from 27:20, 3 monks"
                 ],
                 [
                   "Upgrades",
-                  "Wheelbarrow → Heavy Plow → Gold Mining → Hand Cart → Cavalier"
+                  "Hand Cart → Cavalier + Imperial 26:20 (91 vils)"
                 ],
                 [
                   "Villagers",
-                  "22 food, 15 wood, 2 gold"
+                  "5 min in: 25 food, 14 wood, 3 gold"
                 ],
                 [
                   "Stone",
-                  "6–11 from 19:45, castle 27:35"
+                  "6–8 from 19:30 (46 vils), castle 26:25"
                 ],
                 [
                   "Weak to",
-                  "Pikes, camels and monks"
+                  "Pikemen, camels and monks"
                 ]
               ]
             }
@@ -15222,59 +15222,67 @@
         },
         {
           "age": "Imperial",
-          "title": "Burgundians Arena · Imperial Age armies",
+          "title": "Burgundians Arena, 1v1 · Imperial Age armies",
           "columns": [
             {
-              "title": "Hand cannons + bombard cannons + trebuchets",
+              "title": "Hand Cannoneers + cannons + trebuchets",
               "lines": [
                 [
                   "Games",
-                  "19 of 65, won 14"
+                  "60 of 91, won 33"
                 ],
                 [
                   "Best when",
-                  "They have halbs or infantry"
+                  "They have halberdiers and infantry"
+                ],
+                [
+                  "Timing",
+                  "Imperial 28:55, trebs 31:20, Hand Cannoneers 33:00"
                 ],
                 [
                   "Trained",
-                  "43 hand cannons, 9 bombard cannons, 4 trebuchets"
+                  "36 Hand Cannoneers, 6 cannons, 3 trebuchets"
                 ],
                 [
                   "Upgrades",
-                  "Chemistry → archer armor II → Conscription"
+                  "Chemistry → archer armor II → Bracer"
                 ],
                 [
                   "Villagers",
-                  "36 food, 34 wood, 24 gold, 9 stone"
+                  "47 food, 38 wood, 22 gold, 10 stone"
                 ],
                 [
                   "Weak to",
-                  "Skirms, arbalesters, onagers: keep a front line"
+                  "Skirmishers, arbalesters, onagers: keep a front line"
                 ]
               ]
             },
             {
-              "title": "Paladins + bombard cannons + trebuchets",
+              "title": "Paladins + cannons + trebuchets",
               "lines": [
                 [
                   "Games",
-                  "16 of 65, won 10"
+                  "37 of 91, won 24"
                 ],
                 [
                   "Best when",
-                  "They have arbalesters, skirmishers or siege"
+                  "They have arbalesters, skirmishers, siege"
+                ],
+                [
+                  "Timing",
+                  "Imperial 29:50, Paladin within 2 min, cannons 34:00"
                 ],
                 [
                   "Trained",
-                  "124 Paladins, 7 bombard cannons, 6 trebuchets"
+                  "38 Paladins, 5 cannons, 4 trebuchets"
                 ],
                 [
                   "Upgrades",
-                  "cavalry armor II → Paladin → cavalry armor III → Iron Casting → Conscription"
+                  "Chemistry → Paladin → cavalry armor III"
                 ],
                 [
                   "Villagers",
-                  "51 food, 36 wood, 29 gold, 8 stone"
+                  "47 food, 41 wood, 22 gold, 8 stone"
                 ],
                 [
                   "Weak to",
@@ -15970,34 +15978,34 @@
       "pages": [
         {
           "age": "Feudal",
-          "title": "Italians Arena · Feudal Age armies",
+          "title": "Italians Arena, team · Feudal Age armies",
           "columns": [
             {
-              "title": "No army, straight to Castle",
+              "title": "No army, click Castle",
               "lines": [
                 [
                   "Games",
-                  "31 of 50, won 15"
+                  "125 of 161, won 80"
                 ],
                 [
                   "Best when",
-                  "No early attack coming: click Castle"
+                  "They do not attack early either"
                 ],
                 [
                   "Trained",
-                  "No army"
+                  "None"
                 ],
                 [
                   "Upgrades",
-                  "Double-Bit Axe → Horse Collar → save for Castle"
+                  "Double-Bit Axe → save for Castle"
                 ],
                 [
                   "Villagers",
-                  "12 food, 8 wood, 2 gold"
+                  "11 food, 8 wood, 2 gold"
                 ],
                 [
                   "Weak to",
-                  "A Feudal attack: add spears or skirmishers"
+                  "Feudal armies: answer with spearmen or skirmishers"
                 ]
               ]
             },
@@ -16006,27 +16014,27 @@
               "lines": [
                 [
                   "Games",
-                  "13 of 50, won 7"
+                  "24 of 161, won 13"
                 ],
                 [
                   "Best when",
-                  "They go MAA or spears; vs archers add skirms"
+                  "On the flank, to pressure in Feudal"
                 ],
                 [
                   "Trained",
-                  "44 archers"
+                  "33 archers, Castle click only at 20:30"
                 ],
                 [
                   "Upgrades",
-                  "Double-Bit Axe → Fletching → archer armor I → Horse Collar"
+                  "Double-Bit Axe → Fletching → Horse Collar"
                 ],
                 [
                   "Villagers",
-                  "12 food, 8 wood, 3 gold"
+                  "12 food, 7 wood, 3 gold"
                 ],
                 [
                   "Weak to",
-                  "Massed skirmishers, scouts on your archers"
+                  "Massed skirmishers, or scouts on your archers"
                 ]
               ]
             }
@@ -16034,14 +16042,14 @@
         },
         {
           "age": "Castle",
-          "title": "Italians Arena · Castle Age armies",
+          "title": "Italians Arena, team · Castle Age armies",
           "columns": [
             {
               "title": "Castle first: Genoese",
               "lines": [
                 [
                   "Games",
-                  "12 of 41, won 8"
+                  "42 of 161, won 29"
                 ],
                 [
                   "Best when",
@@ -16049,19 +16057,19 @@
                 ],
                 [
                   "Trained",
-                  "20 Genoese"
+                  "26 Genoese; with 2 mangonels 14 of 15 won"
                 ],
                 [
                   "Upgrades",
-                  "Bow Saw → Fletching → Wheelbarrow → Bodkin"
+                  "Fletching → Bodkin → Ballistics → Imperial 25:20"
                 ],
                 [
                   "Villagers",
-                  "14 food, 10 wood, 7 gold, 3 stone"
+                  "5 min in: 12 food, 12 wood, 7 gold, 3 stone"
                 ],
                 [
                   "Stone",
-                  "4–9 at the click (12:00), castle 15:10"
+                  "5–8 from 11:00 (24 vils), castle 15:00"
                 ],
                 [
                   "Weak to",
@@ -16074,7 +16082,7 @@
               "lines": [
                 [
                   "Games",
-                  "11 of 41, won 5"
+                  "72 of 161, won 43"
                 ],
                 [
                   "Best when",
@@ -16082,52 +16090,52 @@
                 ],
                 [
                   "Trained",
-                  "10 Genoese, 2 monks"
+                  "13 Genoese, 2 monks"
                 ],
                 [
                   "Upgrades",
-                  "Bow Saw → Wheelbarrow → Gold Mining → Hand Cart"
+                  "Bow Saw → Wheelbarrow → Heavy Plow → Imperial 24:45"
                 ],
                 [
                   "Villagers",
-                  "23 food, 13 wood, 3 gold, 2 stone"
+                  "5 min in: 24 food, 16 wood, 2 gold, 2 stone"
                 ],
                 [
                   "Stone",
-                  "7–13 from 19:00, castle 23:25"
+                  "6–10 from 18:15 (39 vils), castle 24:10"
                 ],
                 [
                   "Weak to",
-                  "Early pushes: no castle before 23:00"
+                  "Early pushes: no castle before 24:00"
                 ]
               ]
             },
             {
-              "title": "Crossbows",
+              "title": "Feudal archers into crossbows",
               "lines": [
                 [
                   "Games",
-                  "12 of 41, won 7"
+                  "18 of 161, won 10"
                 ],
                 [
                   "Best when",
-                  "You already have archers from Feudal"
+                  "On the flank with a group of archers"
                 ],
                 [
                   "Trained",
-                  "38 crossbows"
+                  "33 archers, then 35 crossbows"
                 ],
                 [
                   "Upgrades",
-                  "Crossbow + Bodkin → Bow Saw → Ballistics → Wheelbarrow"
+                  "Crossbow + Bodkin → Ballistics → Imperial 33:20"
                 ],
                 [
                   "Villagers",
-                  "16 food, 16 wood, 6 gold"
+                  "5 min in: 21 food, 15 wood, 7 gold"
                 ],
                 [
                   "Stone",
-                  "6–13 from 27:15, castle 32:35"
+                  "Mostly none: 5 of 18, about 40:00"
                 ],
                 [
                   "Weak to",
@@ -16139,30 +16147,34 @@
         },
         {
           "age": "Imperial",
-          "title": "Italians Arena · Imperial Age armies",
+          "title": "Italians Arena, team · Imperial Age armies",
           "columns": [
             {
-              "title": "Genoese + bombard cannons + trebuchets",
+              "title": "Genoese + cannons + trebuchets",
               "lines": [
                 [
                   "Games",
-                  "15 of 36, won 7"
+                  "78 of 119, won 47"
                 ],
                 [
                   "Best when",
-                  "They have cavalry; bombards hit siege"
+                  "They have cavalry; cannons hit siege"
+                ],
+                [
+                  "Timing",
+                  "Imperial 28:05, first trebuchet 29:25"
                 ],
                 [
                   "Trained",
-                  "74 Genoese, 12 bombard cannons, 3 trebuchets"
+                  "32 Genoese, 6 cannons, 3 trebuchets"
                 ],
                 [
                   "Upgrades",
-                  "Bracer → Chemistry → archer armor → Conscription → Elite Genoese Crossbowman"
+                  "Chemistry + Bracer → armor III → Elite Genoese"
                 ],
                 [
                   "Villagers",
-                  "32 food, 30 wood, 18 gold, 12 stone"
+                  "36 food, 34 wood, 19 gold, 10 stone"
                 ],
                 [
                   "Weak to",
@@ -16171,27 +16183,31 @@
               ]
             },
             {
-              "title": "Condottieri + bombard cannons + trebuchets",
+              "title": "Condottieri + Genoese + cannons",
               "lines": [
                 [
                   "Games",
-                  "8 of 36, won 7 · few games"
+                  "36 of 119, won 24"
                 ],
                 [
                   "Best when",
-                  "They have hand cannons, or to push castles fast"
+                  "They have gunpowder, or a fast castle push"
+                ],
+                [
+                  "Timing",
+                  "Imperial 28:45, first trebuchet 30:45"
                 ],
                 [
                   "Trained",
-                  "111 Condottieri, 13 bombard cannons, 4 trebuchets"
+                  "71 Condottieri, 27 Genoese, 5 cannons, 3 trebs"
                 ],
                 [
                   "Upgrades",
-                  "Chemistry → Bracer → infantry armor III → Conscription → Iron Casting"
+                  "Chemistry → Bracer → archer armor III"
                 ],
                 [
                   "Villagers",
-                  "39 food, 44 wood, 30 gold, 9 stone"
+                  "42 food, 37 wood, 19 gold, 10 stone"
                 ],
                 [
                   "Weak to",
@@ -16785,8 +16801,8 @@
                   "Your archers lived: about 15 on arrival"
                 ],
                 [
-                  "Town Centers",
-                  "2nd at 45 s; 3rd at 4 min if safe"
+                  "Buildings",
+                  "2nd TC at 45 s, 3rd at 4 min; 3rd range 30:00"
                 ],
                 [
                   "Trained",
@@ -16798,7 +16814,7 @@
                 ],
                 [
                   "Stone",
-                  "6–9 from 28:15, castle 33:55"
+                  "6–9 from 28:15 (65 vils), castle 33:55"
                 ],
                 [
                   "Weak to",
@@ -16818,8 +16834,8 @@
                   "Open map to hit and run"
                 ],
                 [
-                  "Town Centers",
-                  "2nd TC at 20 s, 3rd TC at 4 min"
+                  "Buildings",
+                  "2nd TC at 20 s, 3rd at 4 min; 3rd range 29:00"
                 ],
                 [
                   "Trained",
@@ -16831,7 +16847,7 @@
                 ],
                 [
                   "Stone",
-                  "5–9 from 28:15, castle 35:40"
+                  "5–9 from 28:15 (68 vils), castle 35:40"
                 ],
                 [
                   "Weak to",
@@ -16851,8 +16867,8 @@
                   "They mass archers or cavalry archers"
                 ],
                 [
-                  "Town Centers",
-                  "2nd TC at 2 min, 3rd TC at 6 min"
+                  "Buildings",
+                  "2nd TC at 2 min, 3rd at 6 min; 3rd range 34:45"
                 ],
                 [
                   "Trained",
@@ -16864,7 +16880,7 @@
                 ],
                 [
                   "Stone",
-                  "5–11 from 28:30, castle 33:00"
+                  "5–11 from 28:30 (59 vils), castle 33:00"
                 ],
                 [
                   "Weak to",
@@ -17087,7 +17103,7 @@
                 ],
                 [
                   "Best when",
-                  "They are not pushing you: pressure and boom"
+                  "Not pushed: 2nd TC at 20 s, 3rd at 5½ min"
                 ],
                 [
                   "Trained",
@@ -17103,7 +17119,7 @@
                 ],
                 [
                   "Stone",
-                  "5–12 from 27:30, castle 33:40"
+                  "5–12 from 27:30 (57 vils), castle 33:40"
                 ],
                 [
                   "Weak to",
@@ -17136,7 +17152,7 @@
                 ],
                 [
                   "Stone",
-                  "7–9 from 32:15, castle 39:15"
+                  "7–9 from 32:15 (58 vils), castle 39:15"
                 ],
                 [
                   "Weak to",
@@ -17944,34 +17960,34 @@
       "pages": [
         {
           "age": "Feudal",
-          "title": "Italians Nomad team games · Feudal Age armies",
+          "title": "Italians Nomad, team · Feudal Age armies",
           "columns": [
             {
-              "title": "No army, straight to Castle",
+              "title": "No army, click Castle",
               "lines": [
                 [
                   "Games",
-                  "33 of 43, won 19"
+                  "140 of 153, won 79"
                 ],
                 [
                   "Best when",
-                  "You hold the fish: food comes from boats"
+                  "You hold fish: food comes from the sea"
                 ],
                 [
                   "Trained",
-                  "No army"
+                  "None"
                 ],
                 [
                   "Upgrades",
-                  "save for Castle"
+                  "Save for Castle"
                 ],
                 [
                   "Villagers",
-                  "4 food, 13 wood, 3 gold, 5 stone"
+                  "5 food, 13 wood, 3 gold, 3 stone"
                 ],
                 [
                   "Weak to",
-                  "Early raids on your wood: add spears"
+                  "Early raids on wood: answer with spearmen"
                 ]
               ]
             },
@@ -17980,11 +17996,11 @@
               "lines": [
                 [
                   "Games",
-                  "5 of 43, won 2 · few games"
+                  "5 of 153, won 3 · few games"
                 ],
                 [
                   "Best when",
-                  "They go MAA or spears; vs archers add skirms"
+                  "vs men-at-arms or spearmen; add skirmishers vs archers"
                 ],
                 [
                   "Trained",
@@ -17996,11 +18012,11 @@
                 ],
                 [
                   "Villagers",
-                  "11 food, 13 wood, 3 gold"
+                  "7 food, 14 wood, 5 gold"
                 ],
                 [
                   "Weak to",
-                  "Massed skirmishers, scouts on your archers"
+                  "Massed skirmishers, or scouts on your archers"
                 ]
               ]
             }
@@ -18008,71 +18024,71 @@
         },
         {
           "age": "Castle",
-          "title": "Italians Nomad team games · Castle Age armies",
+          "title": "Italians Nomad, team · Castle Age armies",
           "columns": [
             {
-              "title": "Genoese + mangonels",
+              "title": "Castle first: Genoese + mangonels",
               "lines": [
                 [
                   "Games",
-                  "32 of 42, won 18"
+                  "70 of 151, won 44"
                 ],
                 [
                   "Best when",
-                  "You have a castle; vs knights, camels, elephants"
+                  "vs knights, camels or elephants"
                 ],
                 [
                   "Trained",
-                  "16 Genoese, 3 mangonels"
+                  "25 Genoese, 3 mangonels"
                 ],
                 [
                   "Upgrades",
-                  "Fletching → Bow Saw → Bodkin → Wheelbarrow → Ballistics"
+                  "Fletching → Bow Saw → Bodkin → Imperial 31:30"
                 ],
                 [
                   "Villagers",
-                  "4 food, 18 wood, 5 gold, 5 stone"
+                  "5 min in: 4 food, 16 wood, 6 gold, 5 stone"
                 ],
                 [
                   "Stone",
-                  "5–6 at the Castle click (14:55), castle 18:40"
+                  "5–7 from 14:20 (23 vils), castle 18:15"
                 ],
                 [
                   "Weak to",
-                  "Mangonels; shorter range than crossbows"
+                  "Mangonels; outranged by crossbows"
                 ]
               ]
             },
             {
-              "title": "Crossbows + Genoese + mangonels",
+              "title": "2 TC first: Genoese + monks",
               "lines": [
                 [
                   "Games",
-                  "3 of 42, won 2 · few games"
+                  "50 of 151, won 24"
                 ],
                 [
                   "Best when",
-                  "They have infantry or pikes"
+                  "Nobody close by: boom first"
                 ],
                 [
                   "Trained",
-                  "7 crossbows, 6 Genoese, 3 mangonels"
+                  "15 Genoese, 2 monks, 3 mangonels"
                 ],
                 [
                   "Upgrades",
-                  "Crossbow + Bodkin → Wheelbarrow → archer armor I"
+                  "Bow Saw → Gold Mining → Wheelbarrow → Imperial 31:50"
                 ],
                 [
                   "Villagers",
-                  "6 food, 15 wood, 7 gold, 8 stone"
+                  "5 min in: 7 food, 22 wood, 6 gold, 2 stone"
                 ],
                 [
                   "Stone",
-                  "8 from 17:30, castle 25:10"
+                  "6–8 from 21:50 (37 vils), castle 28:10"
                 ],
                 [
                   "Weak to",
-                  "Mangonels, Elite Skirmishers: spread out"
+                  "Early pushes: no castle before 28:00"
                 ]
               ]
             }
@@ -18080,30 +18096,34 @@
         },
         {
           "age": "Imperial",
-          "title": "Italians Nomad team games · Imperial Age armies",
+          "title": "Italians Nomad, team · Imperial Age armies",
           "columns": [
             {
               "title": "Genoese + trebuchets",
               "lines": [
                 [
                   "Games",
-                  "12 of 20, won 5"
+                  "48 of 67, won 31"
                 ],
                 [
                   "Best when",
-                  "They have cavalry; bombards hit siege"
+                  "They have cavalry"
+                ],
+                [
+                  "Timing",
+                  "Imperial 33:40, trebuchets at once"
                 ],
                 [
                   "Trained",
-                  "32 Genoese, 4 trebuchets, 5 bombard cannons"
+                  "34 Genoese, 4 trebuchets"
                 ],
                 [
                   "Upgrades",
-                  "Bracer → Chemistry → archer armor → Ballistics"
+                  "Bracer → Chemistry → armor III → Elite Genoese"
                 ],
                 [
                   "Villagers",
-                  "19 food, 28 wood, 10 gold, 12 stone"
+                  "19 food, 34 wood, 19 gold, 9 stone"
                 ],
                 [
                   "Weak to",
@@ -18116,23 +18136,27 @@
               "lines": [
                 [
                   "Games",
-                  "3 of 20, won 3 · few games"
+                  "14 of 67, won 10 · few games"
                 ],
                 [
                   "Best when",
-                  "They have hand cannons, or to push castles fast"
+                  "They have gunpowder, or a fast castle push"
+                ],
+                [
+                  "Timing",
+                  "Imperial 34:30, first trebuchet 36:30"
                 ],
                 [
                   "Trained",
-                  "104 Condottieri, 29 Genoese, 5 trebuchets"
+                  "53 Condottieri, 29 Genoese, 4 trebuchets"
                 ],
                 [
                   "Upgrades",
-                  "Chemistry → Bracer → infantry armor III → Conscription → Blast Furnace"
+                  "Chemistry → Bracer → archer armor III"
                 ],
                 [
                   "Villagers",
-                  "34 food, 39 wood, 19 gold, 9 stone"
+                  "35 food, 38 wood, 21 gold, 11 stone"
                 ],
                 [
                   "Weak to",
