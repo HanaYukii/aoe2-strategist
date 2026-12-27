@@ -89,7 +89,7 @@ class LibraryTests(unittest.TestCase):
         for civ in ('vietnamese', 'khmer'):
             for map_id in (9, 29, 149, 140):
                 self.assertEqual(opening_card(cards, civ, map_id)[0]['civ'], civ)
-        self.assertEqual(opening_card(cards, 'burgundians', 9)[0]['civ'], '')  # their own card is for Arena
+        self.assertEqual(opening_card(cards, 'burgundians', 33)[0]['civ'], '')  # their own Nomad card is for team games
         self.assertEqual(opening_card(cards, 'britons', None), (None, False))
 
     def test_a_card_for_team_games_is_not_shown_in_a_duel(self):
@@ -117,8 +117,8 @@ class LibraryTests(unittest.TestCase):
             for map_id in (140, 149, None):
                 self.assertEqual(army_card(cards, civ, map_id), (None, False))
             self.assertEqual(army_card(cards, civ, 33), (None, False))
-            nomad, same = army_card(cards, civ, 33, 'team')  # counted for Italians in team games only
-            self.assertEqual((same, bool(nomad)), (civ == 'italians',) * 2)
+            nomad, same = army_card(cards, civ, 33, 'team')  # counted in team games only
+            self.assertEqual((same, bool(nomad)), (civ != 'vietnamese',) * 2)
         self.assertEqual(army_card(cards, 'britons', 9), (None, False))
         self.assertEqual(army_card(cards, '', 9), (None, False))
 
