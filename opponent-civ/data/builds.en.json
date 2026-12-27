@@ -16794,11 +16794,7 @@
                 ],
                 [
                   "Upgrades",
-                  "Bodkin + Crossbow → Bow Saw → Ballistics"
-                ],
-                [
-                  "Later",
-                  "Click Imperial 34:00, then Rattans"
+                  "Bodkin + Crossbow → Bow Saw → Ballistics → Imperial 34:00"
                 ],
                 [
                   "Stone",
@@ -16831,11 +16827,7 @@
                 ],
                 [
                   "Upgrades",
-                  "Bodkin → Bow Saw → Husbandry → Ballistics"
-                ],
-                [
-                  "Later",
-                  "Click Imperial 34:50, then Heavy"
+                  "Bodkin → Bow Saw → Husbandry → Ballistics → Imperial 34:50"
                 ],
                 [
                   "Stone",
@@ -16868,11 +16860,7 @@
                 ],
                 [
                   "Upgrades",
-                  "Bodkin + Crossbow → Bow Saw → Elite Skirmisher"
-                ],
-                [
-                  "Later",
-                  "Click Imperial 34:50, then Imp. Skirmisher"
+                  "Bodkin + Crossbow → Bow Saw → Elite Skirmisher → Imperial 34:50"
                 ],
                 [
                   "Stone",
@@ -17103,11 +17091,11 @@
                 ],
                 [
                   "Trained",
-                  "36 archers on arrival, 50 after 5 min; Rattans later"
+                  "36 archers on arrival, 50 after 5 min; no mangonels needed"
                 ],
                 [
                   "Upgrades",
-                  "Crossbow + Bodkin → Bow Saw → Ballistics"
+                  "Crossbow + Bodkin → Bow Saw → Ballistics → Imperial 36:30"
                 ],
                 [
                   "Villagers",
@@ -17136,7 +17124,7 @@
                 ],
                 [
                   "Trained",
-                  "34 archers on arrival, 54 after 5 min; 3 ranges"
+                  "34 archers on arrival, 54 after 5 min; archers only, 3 ranges"
                 ],
                 [
                   "Upgrades",
@@ -17175,7 +17163,7 @@
                 ],
                 [
                   "Trained",
-                  "40 Rattans, 2 trebuchets"
+                  "40 Rattans, 3 trebuchets; push with a forward castle"
                 ],
                 [
                   "Upgrades",
