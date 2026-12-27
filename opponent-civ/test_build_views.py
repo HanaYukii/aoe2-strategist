@@ -235,7 +235,7 @@ class BuildViewTests(unittest.TestCase):
         self.assertEqual(shown(), '羅馬・裝甲開')
         self.assertEqual([heading.cget('text') for heading, _, _ in self.app.opening_columns], ['重要時機', '撒田', '前期升級'])
         self.assertTrue(all(body.grid_size() == (2, 6) for _, body, _ in self.app.opening_columns))
-        for hour, (map_id, title) in enumerate(((33, '義大利游牧・直城'), (29, '義大利競技場・直城城堡')), 3):
+        for hour, (map_id, title) in enumerate(((33, '義大利游牧團戰・直城城堡'), (29, '義大利競技場團戰・直城城堡')), 3):
             self.game(19, map_id, hour=hour)
             self.assertEqual(shown(), title)
         def size_at(width, height):
